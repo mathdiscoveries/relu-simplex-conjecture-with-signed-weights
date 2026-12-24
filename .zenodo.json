@@ -26,6 +26,11 @@
   ],
   "related_identifiers": [
     {
+      "identifier": "https://doi.org/10.5281/zenodo.25616050",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
       "identifier": "https://mathdiscoveries.org/results/relu-simplex-conjecture-with-signed-weights",
       "relation": "isSupplementTo",
       "scheme": "url"

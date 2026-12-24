@@ -23,12 +23,12 @@ classification:
 sources:
   - title: "A sharp simplex bound counting only positive weights in ReLU network compression"
     authors: ["Tyler B. Hughes"]
-    id: "https://mathdiscoveries.org/results/relu-simplex-conjecture-with-signed-weights"
+    id: "https://doi.org/10.5281/zenodo.25616050"
     type: paper
-    location: "https://mathdiscoveries.org/results/relu-simplex-conjecture-with-signed-weights"
+    location: "https://doi.org/10.5281/zenodo.25616050"
     relationship: formalizes
     author_endorsement: participated
-    note: "Discovered by Tyler B. Hughes and AI systems. No human mathematician has yet refereed the proof."
+    note: "Discovered by Tyler B. Hughes and AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/relu-simplex-conjecture-with-signed-weights."
   - title: "Sharp asymptotics on the compression of two-layer neural networks"
     authors: ["Mohammad Hossein Amani", "Simone Bombari", "Marco Mondelli", "Rattana Pukdee", "Stefano Rini"]
     id: "https://arxiv.org/abs/2205.08199v4"
