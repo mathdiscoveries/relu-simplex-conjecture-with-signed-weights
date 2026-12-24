@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "ReLUSimplex.positive_weights",
+    "ReLUSimplex.gaussian_kernel",
+    "ReLUSimplex.gaussian_energy",
+    "ReLUSimplex.signed_bound",
+    "ReLUSimplex.list_equality",
+    "ReLUSimplex.attainment",
+    "ReLUSimplex.strict_decrease",
+    "ReLUSimplex.frame_objective",
+    "ReLUSimplex.clipped_optimum",
+    "ReLUSimplex.finite_targets",
+    "ReLUSimplex.sharp_rates"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

@@ -1,0 +1,260 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "368d7086a4f8e91059f9e0efa6a78681a8f4946d8efa8a137063408460c659c4",
+    "lake-manifest.json": "5a6366c7e7011133d541ef1afa26817b81f8739608afbd2385c39e9763713c7c",
+    "lakefile.toml": "a2ec634138ba826b3f8ae313e6a6f7c8ecc172d663f12692fbffd51a379ff948",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "8720750ed64e218147e7fb36abb700c61b1f441d7bdf8eb7bb2569240c63c12f",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "ReLUSimplex.DirectionLaw",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ReLUSimplex.DirectionLaw",
+        "details": [
+          "InfSet.sInf",
+          "MeasureTheory.integral",
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "ReLUSimplex.Extremal",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ReLUSimplex.InBox",
+        "details": [
+          "ENNReal.toReal"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "ReLUSimplex.Simplex",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ReLUSimplex.attainment",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "ReLUSimplex.bestLoss",
+        "details": [
+          "InfSet.sInf"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "ReLUSimplex.clippedMean",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ReLUSimplex.clippedMean",
+        "details": [
+          "ENNReal.toReal"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "ReLUSimplex.clipped_optimum",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ReLUSimplex.clipped_optimum",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "ReLUSimplex.finite_targets",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ReLUSimplex.finite_targets",
+        "details": [
+          "MeasureTheory.integral",
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "ReLUSimplex.finite_targets",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "ReLUSimplex.frame_objective",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ReLUSimplex.frame_objective",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "ReLUSimplex.gaussian_energy",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "ReLUSimplex.gaussian_kernel",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "ReLUSimplex.kernel",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ReLUSimplex.kernel",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "ReLUSimplex.limitLoss",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ReLUSimplex.loss",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ReLUSimplex.loss",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "ReLUSimplex.positive_weights",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real",
+          "Inv.inv",
+          "Inv.inv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ReLUSimplex.sharp_rates",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ReLUSimplex.signedIntegral",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "ReLUSimplex.signed_bound",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "ReLUSimplex.simplexEnergy",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      }
+    ],
+    "nonvacuity": {
+      "ReLUSimplex.attainment": "∃ (p : ℕ) (d : ℕ) (_ : 1 ≤ p) (_ : 1 ≤ d), True",
+      "ReLUSimplex.clipped_optimum": "∃ (M : ℕ) (p : ℕ) (d : ℕ) (_ : 2 ≤ M) (_ : 1 ≤ p) (_ : p ≤ M) (_ : 1 ≤ d) (_ : p - 1 ≤ d) (C : ℝ) (μ : ℝ) (_ : μ ≠ 0) (B : ENNReal), True",
+      "ReLUSimplex.finite_targets": "True",
+      "ReLUSimplex.frame_objective": "∃ (M : ℕ) (d : ℕ) (_ : 2 ≤ M) (_ : 1 ≤ d) (v : Fin M → EuclideanSpace ℝ (Fin d)) (_ : ∀ (i : Fin M), ‖v i‖ = 1), True",
+      "ReLUSimplex.gaussian_energy": "∃ (n : ℕ) (d : ℕ) (_ : 1 ≤ d) (v : Fin n → EuclideanSpace ℝ (Fin d)) (x : Fin n → ℝ) (_ : ∀ (i : Fin n), ‖v i‖ = 1), True",
+      "ReLUSimplex.gaussian_kernel": "∃ (d : ℕ) (_ : 1 ≤ d) (u : EuclideanSpace ℝ (Fin d)) (v : EuclideanSpace ℝ (Fin d)) (_ : ‖u‖ = 1) (_ : ‖v‖ = 1), True",
+      "ReLUSimplex.list_equality": "∃ (p : ℕ) (n : ℕ) (d : ℕ) (_ : 1 ≤ p) (_ : 1 ≤ d) (v : Fin n → EuclideanSpace ℝ (Fin d)) (x : Fin n → ℝ) (_ : ∀ (i : Fin n), ‖v i‖ = 1) (_ : ∑ i : Fin n, x i = 1) (_ : {i : Fin n | 0 < x i}.card ≤ p), True",
+      "ReLUSimplex.positive_weights": "∃ (p : ℕ) (n : ℕ) (d : ℕ) (_ : 1 ≤ p) (_ : 1 ≤ d) (v : Fin n → EuclideanSpace ℝ (Fin d)) (x : Fin n → ℝ) (_ : ∀ (i : Fin n), ‖v i‖ = 1) (_ : ∑ i : Fin n, x i = 1) (_ : {i : Fin n | 0 < x i}.card ≤ p), True",
+      "ReLUSimplex.sharp_rates": "∃ (M : ℕ) (N : ℕ) (d : ℕ) (_ : 2 ≤ M) (_ : M < N) (_ : Even d) (_ : 2 * M ≤ d), True",
+      "ReLUSimplex.signed_bound": "∃ (p : ℕ) (d : ℕ) (_ : 1 ≤ p) (_ : 1 ≤ d) (ν : MeasureTheory.SignedMeasure (EuclideanSpace ℝ (Fin d))) (_ : ReLUSimplex.Admissible p ν), True",
+      "ReLUSimplex.strict_decrease": "∃ (p : ℕ) (q : ℕ) (_ : 1 ≤ p) (_ : p < q), True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "ReLUSimplex.attainment": "acf92a195ebdc5b40dbab3a04a298d132b9b6de553e1ba3d89a53a6c10827132",
+      "ReLUSimplex.clipped_optimum": "88295e837038e1a0ef07987d70088a5509e8ad0824418f3ebccc42c082537eae",
+      "ReLUSimplex.finite_targets": "7c4c989e811ba23b2d805e700f2b826bb69830f42798cf05a7be4b166f9792e9",
+      "ReLUSimplex.frame_objective": "64bfdd4b6ee7a27b30f9076581f2f0a97cd2bcb076a02dd9b1748e575d9568b6",
+      "ReLUSimplex.gaussian_energy": "9f9497b0518c47351e25f176da860c1a34681b09eed03a5b27c7043882dabfaf",
+      "ReLUSimplex.gaussian_kernel": "4f73387a7a272d8bc31e1168ff401e7aa85d0062772d69638d22ba83daea5de2",
+      "ReLUSimplex.list_equality": "c296aed86d88241774838e7f15592f6aff4a61a23ee2f190b3bc7565b33bd280",
+      "ReLUSimplex.positive_weights": "1f0af6b9b41d6e23ce6bd6c2cf419520f194bc41fc9cfe49e62d294ebdb4aa90",
+      "ReLUSimplex.sharp_rates": "feb5af45e63f6e5d5289fb485001db0a2fddab470bc07f34091c280186f6e013",
+      "ReLUSimplex.signed_bound": "21e5a27ec7a4dba99aded69a2c2222b87a9867e5804c2d36e28863ad8f3305a1",
+      "ReLUSimplex.strict_decrease": "e3621d754c678ca01446dfed13890a6425975e22da38286f0b8a37593fca246e"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "Arxiv220508199SharpAsymptoticsCompre"
+}

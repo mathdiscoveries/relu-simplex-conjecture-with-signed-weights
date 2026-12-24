@@ -1,0 +1,21 @@
+name = "Arxiv220508199SharpAsymptoticsCompre"
+version = "0.1.0"
+defaultTargets = ["Arxiv220508199SharpAsymptoticsCompre", "Challenge", "Solution"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "Arxiv220508199SharpAsymptoticsCompre"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"

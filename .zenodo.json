@@ -1,0 +1,120 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "A sharp simplex bound counting only positive weights in ReLU network compression",
+  "description": "Lean 4 proves the limiting frame objective for M ≥ 2 unit directions in real dimension d ≥ 1, including singular kernel matrices. The upper bound is attained precisely on regular simplices. The package also proves the Gaussian kernel formula, strict decrease of the simplex energies, and the dimension threshold for their attainment among mass-one signed measures with at most p positive support points. The signed bound and equality characterization allow arbitrary finite negative mass on the unit sphere in dimension d ≥ 1 for every positive budget p. For random targets with N > M ≥ 2 neurons in dimension d ≥ M − 1, one event of explicit probability carries bounds for the change of simplex orientation under a bounded coefficient box and for the loss gap to all students in a bounded or unbounded box, with an additional term for arbitrary pairs when M = 2. The lower bounds concern even dimension d ≥ 2M, a chosen finitely supported direction law, target weights all equal to one, and a chosen reference simplex whose coefficients all equal the clipped mean. For every coefficient radius at least one, the loss gap of this reference is at least (1/d + 1/N)/200 for every sample from the support of the law, where the competitors are antipodal pairs when M = 2. When M = 2, the gap against arbitrary pairs of unit vectors is at least (1/d + N^(−3/4))/200 with probability at least 1 − 16/d. All eleven compared theorems are proved. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "theorem proving",
+    "ReLU",
+    "network compression",
+    "signed measures",
+    "spherical energy",
+    "cs.LG",
+    "math.PR",
+    "MSC 2020: 68T07",
+    "MSC 2020: 52A40"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/relu-simplex-conjecture-with-signed-weights",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "arXiv:2205.08199",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:math/0607446",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1103.0485",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1908.10354",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2003.01794",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2107.11718",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2403.07457",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2605.05705",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2610.40475",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1007/978-3-031-95551-8_5",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s10444-019-09726-5",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1109/itw54588.2022.9965870",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1137/25m1739790",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://doi.org/10.1090/S0894-0347-06-00546-7",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1515/dma.1993.3.1.75",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.exmath.2025.125712",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1017/9781108231596",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems."
+}

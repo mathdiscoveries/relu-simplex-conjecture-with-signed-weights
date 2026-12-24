@@ -1,0 +1,248 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "A sharp simplex bound counting only positive weights in ReLU network compression"
+  description: >-
+    The limiting inverse-energy frame objective for M ≥ 2 unit directions in real
+    dimension d ≥ 1 is at most the reciprocal simplex energy, with equality exactly
+    for centered regular simplices. Lean also proves Gaussian identities and the
+    dimension threshold for attaining the specified value among mass-one signed
+    measures with at most p positive sites. The signed bound allows any finite
+    negative mass. For random targets with N > M ≥ 2 neurons and d ≥ M − 1 it bounds
+    the gain from changing the simplex orientation or reoptimizing the student, with
+    lower bounds for a chosen direction law and reference simplex and target weights
+    equal to one in even dimension d ≥ 2M. Lean proves 11 of 11 compared theorems. Generated and checked by AI systems. No human
+    mathematician has yet refereed the proof.
+    https://mathdiscoveries.org/results/relu-simplex-conjecture-with-signed-weights
+  authors: ["Tyler B. Hughes"]
+  license: "Apache-2.0"
+  responsible_maintainers: ["Tyler B. Hughes"]
+classification:
+  arxiv: ["cs.LG", "math.PR"]
+  msc2020: ["68T07", "52A40"]
+sources:
+  - title: "A sharp simplex bound counting only positive weights in ReLU network compression"
+    authors: ["Tyler B. Hughes"]
+    id: "https://mathdiscoveries.org/results/relu-simplex-conjecture-with-signed-weights"
+    type: paper
+    location: "https://mathdiscoveries.org/results/relu-simplex-conjecture-with-signed-weights"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Discovered by Tyler B. Hughes and AI systems. No human mathematician has yet refereed the proof."
+  - title: "Sharp asymptotics on the compression of two-layer neural networks"
+    authors: ["Mohammad Hossein Amani", "Simone Bombari", "Marco Mondelli", "Rattana Pukdee", "Stefano Rini"]
+    id: "https://arxiv.org/abs/2205.08199v4"
+    type: paper
+    location: "Section V, equations (30) and (31)"
+    relationship: background
+    author_endorsement: n/a
+    note: "Source of the frame conjecture and of the limiting objective."
+  - title: "Universally optimal distribution of points on spheres"
+    authors: ["Henry Cohn", "Abhinav Kumar"]
+    id: "https://arxiv.org/abs/math/0607446"
+    type: paper
+    location: "Section 4"
+    relationship: background
+    author_endorsement: n/a
+    note: "Background for the supporting-line comparison with nonnegative weights."
+  - title: "Three-point bounds for energy minimization"
+    id: "arXiv:1103.0485"
+    type: paper
+    location: "https://arxiv.org/abs/1103.0485"
+    relationship: background
+    author_endorsement: n/a
+    note: "Bounds for the energy of point configurations."
+  - title: "Energy on spheres and discreteness of minimizing measures"
+    id: "arXiv:1908.10354"
+    type: paper
+    location: "https://arxiv.org/abs/1908.10354"
+    relationship: background
+    author_endorsement: n/a
+    note: "Energy minimization over probability measures on the sphere."
+  - title: "Good Subnetworks Provably Exist: Pruning via Greedy Forward Selection"
+    id: "arXiv:2003.01794"
+    type: paper
+    location: "https://arxiv.org/abs/2003.01794"
+    relationship: background
+    author_endorsement: n/a
+    note: "Bounds for the empirical loss of greedily selected subnetworks."
+  - title: "Classifying minimum energy states for interacting particles: Spherical Shells"
+    id: "arXiv:2107.11718"
+    type: paper
+    location: "https://arxiv.org/abs/2107.11718"
+    relationship: background
+    author_endorsement: n/a
+    note: "Energy minimization for particles with attractive and repulsive power laws."
+  - title: "Energy bounds for weighted spherical codes and designs via linear programming"
+    authors: ["Sergiy V. Borodachov", "Peter G. Boyvalenkov", "Peter D. Dragnev", "Douglas P. Hardin", "Edward B. Saff", "Maya M. Stoyanova"]
+    id: "arXiv:2403.07457"
+    type: paper
+    location: "https://arxiv.org/abs/2403.07457"
+    relationship: background
+    author_endorsement: n/a
+    note: "Borodachov et al. (2024). Linear programming bounds for the off-diagonal energy with positive weights. The affine case recovers the comparison for positive weights."
+  - title: "Convex-Geometric Error Bounds for Positive-Weight Kernel Quadrature"
+    id: "arXiv:2605.05705"
+    type: paper
+    location: "https://arxiv.org/abs/2605.05705"
+    relationship: background
+    author_endorsement: n/a
+    note: "Upper bounds for the approximation error with positive quadrature weights."
+  - title: "Finite-rank rigidity and Nash-curve discreteness for correlation potentials"
+    id: "arXiv:2610.40475"
+    type: paper
+    location: "https://arxiv.org/abs/2610.40475"
+    relationship: background
+    author_endorsement: n/a
+    note: "Support structure of minimizing measures for powers of polynomial potentials."
+  - title: "Absolute minima of potentials of a certain class of spherical designs"
+    id: "doi:10.1007/978-3-031-95551-8_5"
+    type: paper
+    location: "https://doi.org/10.1007/978-3-031-95551-8_5"
+    relationship: background
+    author_endorsement: n/a
+    note: "Minima of the potential function of a given spherical design."
+  - title: "Generation of energy-minimizing point sets on spheres and their application in mesh-free interpolation and differentiation"
+    id: "doi:10.1007/s10444-019-09726-5"
+    type: paper
+    location: "https://doi.org/10.1007/s10444-019-09726-5"
+    relationship: background
+    author_endorsement: n/a
+    note: "Energy of point sets with equal weights."
+  - title: "Sharp asymptotics on the compression of two-layer neural networks"
+    authors: ["Mohammad Hossein Amani", "Simone Bombari", "Marco Mondelli", "Rattana Pukdee", "Stefano Rini"]
+    id: "doi:10.1109/itw54588.2022.9965870"
+    type: paper
+    location: "https://doi.org/10.1109/itw54588.2022.9965870"
+    relationship: background
+    author_endorsement: n/a
+    note: "Conference version of arXiv:2205.08199, where the simplex conjecture is posed."
+  - title: "Fixed-strength spherical designs"
+    id: "doi:10.1137/25m1739790"
+    type: paper
+    location: "https://doi.org/10.1137/25m1739790"
+    relationship: background
+    author_endorsement: n/a
+    note: "Minimum size of spherical designs."
+  - title: "Problems with a lot of potential: energy optimization on compact spaces"
+    authors: ["Ryan William Matzke"]
+    id: "https://www.ryanmatzke.com/pdfs/Ryan%20William%20Matzke%20Dissertation.pdf"
+    type: paper
+    location: "https://www.ryanmatzke.com/pdfs/Ryan%20William%20Matzke%20Dissertation.pdf"
+    relationship: background
+    author_endorsement: n/a
+    note: "Matzke (2021), Theorem 3.2.5. Comparison of a measure with constant potential against normalized signed measures, without a bound on the number of positive sites."
+  - title: "Universally optimal distribution of points on spheres"
+    authors: ["Henry Cohn", "Abhinav Kumar"]
+    id: "doi:10.1090/S0894-0347-06-00546-7"
+    type: paper
+    location: "https://doi.org/10.1090/S0894-0347-06-00546-7"
+    relationship: background
+    author_endorsement: n/a
+    note: "Cohn and Kumar, J. Amer. Math. Soc. 20 (2007), 99-148. Journal version of arXiv:math/0607446."
+  - title: "Minimum potential energy of a point system of charges"
+    authors: ["V. A. Yudin"]
+    id: "doi:10.1515/dma.1993.3.1.75"
+    type: paper
+    location: "https://doi.org/10.1515/dma.1993.3.1.75"
+    relationship: background
+    author_endorsement: n/a
+    note: "Yudin, Discrete Math. Appl. 3 (1993), 75-81. Unequal charges of one sign, credited through Cohn and Kumar."
+  - title: "Bounds on energy and potentials of discrete measures on the sphere"
+    authors: ["Sergiy V. Borodachov", "Peter G. Boyvalenkov", "Peter D. Dragnev", "Douglas P. Hardin", "Edward B. Saff", "Maya M. Stoyanova"]
+    id: "arXiv:2412.07442"
+    type: paper
+    location: "https://arxiv.org/abs/2412.07442"
+    relationship: background
+    author_endorsement: n/a
+    note: "Borodachov et al., Expo. Math. 44 (2026), 125712. Proposition 7.8 has the simplex bound for kernels f((x.y)^2) with nonnegative weights."
+  - title: "Bounds on energy and potentials of discrete measures on the sphere"
+    authors: ["Sergiy V. Borodachov", "Peter G. Boyvalenkov", "Peter D. Dragnev", "Douglas P. Hardin", "Edward B. Saff", "Maya M. Stoyanova"]
+    id: "doi:10.1016/j.exmath.2025.125712"
+    type: paper
+    location: "https://doi.org/10.1016/j.exmath.2025.125712"
+    relationship: background
+    author_endorsement: n/a
+    note: "Borodachov et al. (2026), journal version of arXiv:2412.07442."
+  - title: "Stochastic domination of Gaussian maxima by the regular simplex"
+    authors: ["Abhijeet Mulgund"]
+    id: "arXiv:2609.28452"
+    type: paper
+    location: "https://arxiv.org/abs/2609.28452"
+    relationship: background
+    author_endorsement: n/a
+    note: "Mulgund (2026). The simplex is extremal for the maximum of standard Gaussian variables."
+  - title: "Kernel methods for deep learning"
+    authors: ["Youngmin Cho", "Lawrence K. Saul"]
+    id: "https://papers.nips.cc/paper/2009/hash/5751ec3e9a4feab575962e78e006250d-Abstract.html"
+    type: paper
+    location: "https://papers.nips.cc/paper/2009/hash/5751ec3e9a4feab575962e78e006250d-Abstract.html"
+    relationship: background
+    author_endorsement: n/a
+    note: "Cho and Saul (2009). Closed form of the arc-cosine kernel."
+  - title: "High-dimensional probability"
+    authors: ["Roman Vershynin"]
+    id: "doi:10.1017/9781108231596"
+    type: paper
+    location: "https://doi.org/10.1017/9781108231596"
+    relationship: background
+    author_endorsement: n/a
+    note: "Vershynin (2018). Hoeffding and bounded differences inequalities."
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-papers-2022/tree/main/arxiv/2205.08199"
+    relationship: independent
+    note: >-
+      EquiangularTightFrame.lean treats the two-site frame comparison.
+      The present proof imports only Mathlib and local modules.
+status:
+  scope: >-
+    All eleven theorems listed in comparator.json are proved in the library, which
+    has no placeholders. Challenge.lean states them with placeholder proofs.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "Lean 4 and Mathlib"
+      tool_setup: "Lean 4 v4.35.0 with Mathlib v4.35.0."
+      prompting_notes: "The agents translated the mathematical statements and developed proofs from the supplied sources."
+  spend_usd: "not tracked"
+  notes: "The human author built and operated the automated workflow and oversees release decisions. AI systems handled mathematical discovery, proof drafting and the Lean 4 formalization. The Lean 4 kernel checks the library through lake build, and Verify.lean reports the axioms of every public theorem of the library and of Sanity.lean. Challenge.lean contains specification placeholders for the Palomar Comparator. No human mathematician has yet refereed the proof. Specific AI model names and versions are not included in this archive."
+fidelity:
+  divergences: >-
+    The frame proof uses a radial comparison of finite moment sums. The dimension
+    obstruction follows from a uniform gap and approximation of the Jordan parts.
+    For random targets, integration of one coordinate at a time replaces the martingale
+    argument, an average over the unit ball replaces the finite cover of the sphere, and
+    a projection onto the student tensors replaces the nuclear norm estimate. The
+    statements agree with the written results. BARRIERS.md records their limits.
+review:
+  status: unchecked
+  reviewers: []
+alignment:
+  namespace: "ReLUSimplex"
+  theorems:
+    - name: positive_weights
+      informal: "For p,d ≥ 1 a finite real list of mass one on unit vectors with at most p positive entries has energy at least E_p. For p slots equality requires and suffices for uniform weights on a simplex."
+    - name: gaussian_kernel
+      informal: "For unit u,v in dimension d ≥ 1 the Gaussian ReLU product expectation is the arc-cosine kernel of their inner product."
+    - name: gaussian_energy
+      informal: "For any finite real weights and unit directions in dimension d ≥ 1 the Gaussian second moment of the ReLU sum equals its kernel quadratic form."
+    - name: signed_bound
+      informal: "For p,d ≥ 1, finite signed measures of mass one on the unit sphere with the positive part supported on at most p sites have Gaussian second moment equal to their kernel energy and at least E_p. Equality holds exactly for the measures specified by Extremal."
+    - name: list_equality
+      informal: "Under the finite positive-entry bound hypotheses, equality holds exactly when the signed atomic measure is Extremal."
+    - name: attainment
+      informal: "For p,d ≥ 1, simplex existence and attainment of E_p by a mass-one signed sphere measure with at most p positive sites are each equivalent to d ≥ p − 1."
+    - name: strict_decrease
+      informal: "The simplex energies satisfy E_q < E_p for 1 ≤ p < q."
+    - name: frame_objective
+      informal: "For M ≥ 2 unit directions in dimension d ≥ 1, the unique Moore–Penrose inverse has positive entry sum equal to the reciprocal mass-one minimum. This sum is at most 1/E_M, with equality precisely on simplices, where only uniform weights minimize."
+    - name: clipped_optimum
+      informal: "For M ≥ 2, 1 ≤ p ≤ M and d ≥ max(1,p−1), nonzero target mean and any extended nonnegative box radius, the clipped optimum is attained under the sign budget p. At positive radius it requires and suffices for the clipped mean and an Extremal normalized measure. At zero radius all feasible pairs tie."
+    - name: finite_targets
+      informal: "For 2 ≤ M < N, d ≥ M − 1, A, σ, t > 0, i.i.d. target directions from a centered law on the unit sphere whose projections on unit vectors have subgaussian norm at most σ/√d, and i.i.d. target weights that are independent of the directions, have mean μ ≠ 0 and are at most A in absolute value almost surely, one event of probability at least 1 − 3exp(−t²/2) − exp(−d) carries all bounds, with one numerical constant C. For finite B ≥ 0 two simplices with the same coefficients in [−B,B] have losses, and attained box minima, within C·A·B·(σ²/d + t(1+σ)/√N). For every B in [0,∞] the loss of a simplex with the clipped mean as each coefficient exceeds the infimum over the box by an amount between 0 and C·A²·(σ²(1/d+1/N) + t²/N), over all unit lists for M ≥ 3 and over antipodal pairs for M = 2. For M = 2 and all unit pairs the upper bound has the extra term C·A²·(t/√N)^(3/2)."
+    - name: sharp_rates
+      informal: "For 2 ≤ M < N and even d ≥ 2M there are a finitely supported direction law satisfying the sampling assumption with σ = 4 and a reference simplex such that, with all target weights equal to one, the following holds for every sample from the support and every B in [1,∞]. Give the reference the clipped mean for μ = 1 and radius B as each coefficient, which lies in the box. Then another simplex with these same coefficients has loss lower by at least (1/d + 1/N)/200, and the gap from the reference to the infimum over the box is at least as large, over all unit lists for M ≥ 3 and over antipodal pairs for M = 2. For M = 2 there is an event of probability at least 1 − 16/d on which, for every B in [1,∞], the gap from this reference to the infimum over the box and all unit pairs is at least (1/d + N^(−3/4))/200."
