@@ -1,0 +1,140 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "e2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "series3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "series4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "face",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "pi",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "square",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "hessian",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "wide_pair",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "orientation",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "tilt",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "bisector": {
+      "auxiliary": false,
+      "key": "bisector",
+      "note": "Weight of the normalized sum at that minimum",
+      "ratio": null,
+      "raw": "-0.6488905182550062",
+      "tex": "-0.649",
+      "word": null
+    },
+    "e2": {
+      "auxiliary": false,
+      "key": "e2",
+      "note": "Energy of an antipodal pair",
+      "ratio": null,
+      "raw": "1/4",
+      "tex": "1/4",
+      "word": null
+    },
+    "e3": {
+      "auxiliary": false,
+      "key": "e3",
+      "note": "Energy of the uniform simplex with 3 vertices",
+      "ratio": null,
+      "raw": "0.20299926034807647",
+      "tex": "0.2030",
+      "word": null
+    },
+    "e4": {
+      "auxiliary": false,
+      "key": "e4",
+      "note": "Energy of the uniform simplex with 4 vertices",
+      "ratio": null,
+      "raw": "0.18856122051581237",
+      "tex": "0.1886",
+      "word": null
+    },
+    "loss10": {
+      "auxiliary": false,
+      "key": "loss10",
+      "note": "Relative excess for 10 units",
+      "ratio": null,
+      "raw": "0.058948346175177746",
+      "tex": "0.059",
+      "word": null
+    },
+    "loss2": {
+      "auxiliary": false,
+      "key": "loss2",
+      "note": "Relative excess for 2 units",
+      "ratio": null,
+      "raw": "0.3633802276324186",
+      "tex": "0.363",
+      "word": null
+    },
+    "signed": {
+      "auxiliary": false,
+      "key": "signed",
+      "note": "Least energy on the three vectors, any signs",
+      "ratio": null,
+      "raw": "0.2983482455998315",
+      "tex": "0.2983",
+      "word": null
+    },
+    "threshold": {
+      "auxiliary": false,
+      "key": "threshold",
+      "note": "Dimension below which the bound is trivial",
+      "ratio": null,
+      "raw": "471",
+      "tex": "471",
+      "word": "four hundred seventy-one"
+    },
+    "unsigned": {
+      "auxiliary": false,
+      "key": "unsigned",
+      "note": "Least energy on the three vectors, nonnegative weights",
+      "ratio": null,
+      "raw": "0.3295774715459477",
+      "tex": "0.3296",
+      "word": null
+    }
+  }
+}
