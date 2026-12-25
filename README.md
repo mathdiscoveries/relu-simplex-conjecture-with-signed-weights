@@ -97,9 +97,12 @@ that no obligation is left open and that no external hypothesis is assumed.
 `Challenge.lean` holds the specifications with placeholder proofs.
 `Solution.lean` imports the implementation, including named sanity tests.
 `Arxiv220508199SharpAsymptoticsCompre/Verify.lean` prints the axioms of
-every public theorem of the library and of `Sanity.lean`, including the eleven
-compared theorems. They use the standard axioms only, namely `propext`,
-`Classical.choice` and `Quot.sound`. The library uses Lean and Mathlib v4.35.0.
+the 359 public theorems declared by name in the library and in `Sanity.lean`,
+including the eleven compared theorems. That list leaves out three private
+theorems in `Sanity.lean`, an instance without a name in `Atoms.lean`, which
+says that the measure `positivePart` is finite, and the theorems that Lean
+generates from the definitions. The listed theorems use the standard axioms
+only, namely `propext`, `Classical.choice` and `Quot.sound`. The library uses Lean and Mathlib v4.35.0.
 
 ## Prior Work and Antecedents
 

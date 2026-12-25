@@ -1,8 +1,7 @@
 {
   "status": "PASS",
   "verify_file": "Arxiv220508199SharpAsymptoticsCompre/Verify.lean",
-  "declarations_verified": 359,
-  "axioms_stdout_sha256": "944feb30644caefbd187629a550b4e634b4e464343316d28ca439ac1b82dc9a2",
+  "print_axioms_statements": 359,
   "kernel_bound": true,
   "spec_footguns": [
     {
@@ -513,6 +512,1469 @@
     },
     "errors": []
   },
+  "target": "Arxiv220508199SharpAsymptoticsCompre",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "Arxiv220508199SharpAsymptoticsCompre/Sanity.lean",
+  "source_files": 62,
+  "sources_sha256": "a10146fd047244a83585cc235eb6ebf1aabb64fc5dae64657e6e277a39c863df",
+  "per_file_sha256": {
+    "Arxiv220508199SharpAsymptoticsCompre.lean": "d310bd2278a39b007829e2aec3f1b5528eded606beb503cf6dec44e9e199ae7f",
+    "Arxiv220508199SharpAsymptoticsCompre/Affine.lean": "43e8a0836ed56db7286d8839a152f1614a47a090307293a3afa1cfebdb5a8b9a",
+    "Arxiv220508199SharpAsymptoticsCompre/Angular.lean": "e934994ef39516361aee4598e4d32d5ac73c03abf7ac83f438754c9dc404861b",
+    "Arxiv220508199SharpAsymptoticsCompre/Approximation.lean": "038e3a43eb71afd4750d34c90562d5aaef04f92f27a8cb743453ec995c32a5f0",
+    "Arxiv220508199SharpAsymptoticsCompre/Atoms.lean": "c4ea22c62a4a9658d55f83c91291ac23e57f76e00e1a1c7155770eb76d591b79",
+    "Arxiv220508199SharpAsymptoticsCompre/Attainment.lean": "33148f2316c2fc55c0fdb1b3929588ee7233275e639c69ba213d9ecc94435937",
+    "Arxiv220508199SharpAsymptoticsCompre/Average.lean": "c23606bc0b3d8fe0a7046b55f67e15bc3a8737efce375de67fb55d54ad261e30",
+    "Arxiv220508199SharpAsymptoticsCompre/Bend.lean": "ac4f5ddedbd6d31db4032c50f6576a793d267aa9ce984d160facd2612e6b1a2e",
+    "Arxiv220508199SharpAsymptoticsCompre/Bounds.lean": "ae5411abcd8b9af88c4fcf8d98f42e813504543a3b17eddd5086ccde807a6e1d",
+    "Arxiv220508199SharpAsymptoticsCompre/Cap.lean": "dbc6924baaeaa576c0ae6757e1ced2dbdccb0b294cafa712fee2f5041ed13cef",
+    "Arxiv220508199SharpAsymptoticsCompre/Clipping.lean": "8c772f8817307c371ad403efbefc57e9ab0821177e8e24904152df194f4b97a5",
+    "Arxiv220508199SharpAsymptoticsCompre/Coercive.lean": "0a90c6372e144c3b49f7de38c8655e558c59d09623dbcba9378ddd6744c6bd43",
+    "Arxiv220508199SharpAsymptoticsCompre/Compare.lean": "2560aa0513309cb79ffac2b7d7ef0667e9a3e4f286ad5427370c42d51ff498e1",
+    "Arxiv220508199SharpAsymptoticsCompre/Comparison.lean": "2c12b6c61fcecd035f834a3dec3525fa661b9e998c839f016134369fcef0e28a",
+    "Arxiv220508199SharpAsymptoticsCompre/Concentration.lean": "9c44bb9194e6158b90a74a6f850c35d19b70470f3899a955adcb6e0c7ad44d3d",
+    "Arxiv220508199SharpAsymptoticsCompre/Congruent.lean": "4f3cdba3dada3f2a6377ade9667d754b68eb305aad5ae94af4bb3fae27a2be46",
+    "Arxiv220508199SharpAsymptoticsCompre/Correlation.lean": "a506cac819abaed3d059a6495a0662b77bbef0c41c78f0ac85fdc5d90c6b5dc2",
+    "Arxiv220508199SharpAsymptoticsCompre/Cross.lean": "365b02189ff23f2a3f440eed298bbd9f345619e566baaf158d341b9309259ea2",
+    "Arxiv220508199SharpAsymptoticsCompre/Curvature.lean": "0a72843f26e1268831aba2943a8d4fdeceae5ecb5042cbfc2f3db7701b98c6d4",
+    "Arxiv220508199SharpAsymptoticsCompre/Deficit.lean": "0284dded31adc7bbdb8f19c4f9a5a0f8349270e81743917a89636cce8432cd90",
+    "Arxiv220508199SharpAsymptoticsCompre/Defs.lean": "fc5e3e2a61baffce076b4030b2f18b70a953b70053590b2ee849a439cc40887a",
+    "Arxiv220508199SharpAsymptoticsCompre/Differentiate.lean": "525f2425e03fabd45719618bb70aa2f32bcf393ad20e9f63ae5358e6a1bf19db",
+    "Arxiv220508199SharpAsymptoticsCompre/Directions.lean": "bbf25c5191df07259e6f81abf7a6e4d132cbf7f3da340f29854b1cecff08c9b4",
+    "Arxiv220508199SharpAsymptoticsCompre/Dual.lean": "2a831ed59a024d31254c3c95e29900af553b20902380ec10a187eeb46aa3ece2",
+    "Arxiv220508199SharpAsymptoticsCompre/Exponential.lean": "0e2858e0c6b701f80fcfe2b2d7f6bdc1fbcb149cc7b7438150d2917a2b224e10",
+    "Arxiv220508199SharpAsymptoticsCompre/Extremal.lean": "21d3b34a50f6b067576d3815688e1ab0eec793ece0445cb678be8a337605ee4e",
+    "Arxiv220508199SharpAsymptoticsCompre/Finite.lean": "6f4eb67dd3542a2bdd0c73000c23b975a6aefdf19a83e4d0a37f99168a957fda",
+    "Arxiv220508199SharpAsymptoticsCompre/FiniteTargets.lean": "e91819122640e2c49e5b7809c7cf6c7b51170f57104e74d6d889dd173459f6d6",
+    "Arxiv220508199SharpAsymptoticsCompre/Frame.lean": "638b6e62736c4f6efa1962d154da601ad0a5e1abe6c477f3c815042a8e57d1a2",
+    "Arxiv220508199SharpAsymptoticsCompre/Gain.lean": "a32ab81c82802e1f3dd4da3a70f4e20f9d14ce98f0d0e896980367d26da1ba08",
+    "Arxiv220508199SharpAsymptoticsCompre/Gaussian.lean": "be5f90a577e2448c0409bf4a2c6888986f37da1740a669bea0ffa0978c863c3a",
+    "Arxiv220508199SharpAsymptoticsCompre/Geometry.lean": "5384c23dd7521aec249d4f43b193b52375f2da3fe8144a591dd44d0f5418b038",
+    "Arxiv220508199SharpAsymptoticsCompre/Iteration.lean": "bc1372849c9c78fad33efd99eacc7574729582a1ba5a62bc7bc1fa6eebabbfb5",
+    "Arxiv220508199SharpAsymptoticsCompre/Kernel.lean": "92025be41517fb6b93f6998a0ef691e9c3d102984eb7e2cf9b915d1066ea2ad0",
+    "Arxiv220508199SharpAsymptoticsCompre/Length.lean": "bf931c9b6fb31b1ffe44b8a07f5cd23eb654455083c1c5d20cd337b33149c9a1",
+    "Arxiv220508199SharpAsymptoticsCompre/LimitLoss.lean": "3b16dd2631c33eaf5b198f0c8676f21ecf7d5cec71d9a67c954c6ac362e1875d",
+    "Arxiv220508199SharpAsymptoticsCompre/Lines.lean": "fc4fd2cfb4fb51c100975e85cc23da26e76752e1490185ab1ccf705040cd3b49",
+    "Arxiv220508199SharpAsymptoticsCompre/Moments.lean": "553f9bdee5ca8047352770c13bd1289071aac8cdb78b8eb3cd2a42beef46d9b2",
+    "Arxiv220508199SharpAsymptoticsCompre/Network.lean": "89bef8d99a8773ef1c31b7c86fce259eb39b465ebe40784a003c4d73020d308e",
+    "Arxiv220508199SharpAsymptoticsCompre/One.lean": "7da331f85b0616eac7ae71af7d222e2e282cd30ee95ffd17f1f1dc3826922064",
+    "Arxiv220508199SharpAsymptoticsCompre/Optimum.lean": "ccbcc33cc8c4af3f8f0383dd713b3ba0255e6a2a51960be11227c619f1823e37",
+    "Arxiv220508199SharpAsymptoticsCompre/Orientation.lean": "a7476899bae12b8f35bfd2b12ca7a3094231bd7535a5c7928bfd592d2e4ad7ba",
+    "Arxiv220508199SharpAsymptoticsCompre/Pair.lean": "e91b4d14e69118c64828ec1d054ad77f21c18359002bad820e52fd49aa19cb5b",
+    "Arxiv220508199SharpAsymptoticsCompre/Penrose.lean": "6d07998c66f7907de16d3fdeddbb671737b1f078d5f17883afdd483d7af14951",
+    "Arxiv220508199SharpAsymptoticsCompre/Positive.lean": "3206e69bf5cfcd4cc3a3d498bbd337d6b3bf2f5d50ab5d453f7809805578ed82",
+    "Arxiv220508199SharpAsymptoticsCompre/Projection.lean": "a24adaeac5b020f37e74ae83fcb2aa1b8807d86916b3f1e1856420b086972263",
+    "Arxiv220508199SharpAsymptoticsCompre/Recovery.lean": "1a81fe81aa54972ebc724ea0a17619ca1c5564c672592688ed7c080c8f88ff08",
+    "Arxiv220508199SharpAsymptoticsCompre/Reflection.lean": "c29397d6ebc7ba04a127411a0cd45b1e8b7de81ef99edc50598d9b6f8d7e2b6f",
+    "Arxiv220508199SharpAsymptoticsCompre/Regression.lean": "e4e8fdfcb394d62f2aae60a34d784abe3e3cc3a650ef8bb75aff01787c4c0f12",
+    "Arxiv220508199SharpAsymptoticsCompre/Rigidity.lean": "79674f9f01e9c95544f8749659f2de24e2a0f7c2a59f86b219ca385f4f72dff8",
+    "Arxiv220508199SharpAsymptoticsCompre/Root.lean": "ddfac6cab646c2e44d13f9c5e9909c15d7a9478e8bb14d5961d1bdc769c0fc0d",
+    "Arxiv220508199SharpAsymptoticsCompre/Sanity.lean": "feb7a51b00b38f2c4a7854c4df1fb43ef9d89b681aeb5c29e589db02b402e1a2",
+    "Arxiv220508199SharpAsymptoticsCompre/SharpRates.lean": "53cac419ecacc26922c8af717b6f32cda24b486bed96eb31bbacf2fb89defe65",
+    "Arxiv220508199SharpAsymptoticsCompre/Signed.lean": "f020f1be841d3c3344e90674ee522e784c0b124d282a5009eae725a77fb6ddd6",
+    "Arxiv220508199SharpAsymptoticsCompre/SignedGaussian.lean": "f545a5872677852166ae6d3502c0541a860a7f5ff2fe635d3f87e21deb6599a6",
+    "Arxiv220508199SharpAsymptoticsCompre/Signs.lean": "5cf59e9450d9cd8f7ef0b5ba1d6cca94c62826b782ed7d4284e6c1b61e6a8a09",
+    "Arxiv220508199SharpAsymptoticsCompre/Support.lean": "c08d4bd574de4e6b648df82c5dc39f5553af6ea2d1db79bdb2066659b2f43376",
+    "Arxiv220508199SharpAsymptoticsCompre/Tails.lean": "a2b82831ef17344674e4bb59d7bf81f32003a2adfcb2feb98aa9de902ee8c592",
+    "Arxiv220508199SharpAsymptoticsCompre/Tensor.lean": "ea9ec6f0a890eca09c04a95cdb91481732fa812b6cbeaf2f8cd831e8ae945cfe",
+    "Arxiv220508199SharpAsymptoticsCompre/Tight.lean": "a200d3937c3457b86394ed4288ca046ed91eae51247ab8f5f7d115091b973410",
+    "Arxiv220508199SharpAsymptoticsCompre/Two.lean": "7f2af560a395bc5cc659b607535b22edf1d1627de263740adebf3cdf61887aef",
+    "Arxiv220508199SharpAsymptoticsCompre/Verify.lean": "fbf216da2c206819a04d540b295d33fb15738d0643ad8ed7aee0b2f1c20f440a"
+  },
+  "inputs_sha256": {
+    "Arxiv220508199SharpAsymptoticsCompre/Verify.lean": "fbf216da2c206819a04d540b295d33fb15738d0643ad8ed7aee0b2f1c20f440a",
+    "Arxiv220508199SharpAsymptoticsCompre.lean": "d310bd2278a39b007829e2aec3f1b5528eded606beb503cf6dec44e9e199ae7f",
+    "Arxiv220508199SharpAsymptoticsCompre/Affine.lean": "43e8a0836ed56db7286d8839a152f1614a47a090307293a3afa1cfebdb5a8b9a",
+    "Arxiv220508199SharpAsymptoticsCompre/Angular.lean": "e934994ef39516361aee4598e4d32d5ac73c03abf7ac83f438754c9dc404861b",
+    "Arxiv220508199SharpAsymptoticsCompre/Approximation.lean": "038e3a43eb71afd4750d34c90562d5aaef04f92f27a8cb743453ec995c32a5f0",
+    "Arxiv220508199SharpAsymptoticsCompre/Atoms.lean": "c4ea22c62a4a9658d55f83c91291ac23e57f76e00e1a1c7155770eb76d591b79",
+    "Arxiv220508199SharpAsymptoticsCompre/Attainment.lean": "33148f2316c2fc55c0fdb1b3929588ee7233275e639c69ba213d9ecc94435937",
+    "Arxiv220508199SharpAsymptoticsCompre/Average.lean": "c23606bc0b3d8fe0a7046b55f67e15bc3a8737efce375de67fb55d54ad261e30",
+    "Arxiv220508199SharpAsymptoticsCompre/Bend.lean": "ac4f5ddedbd6d31db4032c50f6576a793d267aa9ce984d160facd2612e6b1a2e",
+    "Arxiv220508199SharpAsymptoticsCompre/Bounds.lean": "ae5411abcd8b9af88c4fcf8d98f42e813504543a3b17eddd5086ccde807a6e1d",
+    "Arxiv220508199SharpAsymptoticsCompre/Cap.lean": "dbc6924baaeaa576c0ae6757e1ced2dbdccb0b294cafa712fee2f5041ed13cef",
+    "Arxiv220508199SharpAsymptoticsCompre/Clipping.lean": "8c772f8817307c371ad403efbefc57e9ab0821177e8e24904152df194f4b97a5",
+    "Arxiv220508199SharpAsymptoticsCompre/Coercive.lean": "0a90c6372e144c3b49f7de38c8655e558c59d09623dbcba9378ddd6744c6bd43",
+    "Arxiv220508199SharpAsymptoticsCompre/Compare.lean": "2560aa0513309cb79ffac2b7d7ef0667e9a3e4f286ad5427370c42d51ff498e1",
+    "Arxiv220508199SharpAsymptoticsCompre/Comparison.lean": "2c12b6c61fcecd035f834a3dec3525fa661b9e998c839f016134369fcef0e28a",
+    "Arxiv220508199SharpAsymptoticsCompre/Concentration.lean": "9c44bb9194e6158b90a74a6f850c35d19b70470f3899a955adcb6e0c7ad44d3d",
+    "Arxiv220508199SharpAsymptoticsCompre/Congruent.lean": "4f3cdba3dada3f2a6377ade9667d754b68eb305aad5ae94af4bb3fae27a2be46",
+    "Arxiv220508199SharpAsymptoticsCompre/Correlation.lean": "a506cac819abaed3d059a6495a0662b77bbef0c41c78f0ac85fdc5d90c6b5dc2",
+    "Arxiv220508199SharpAsymptoticsCompre/Cross.lean": "365b02189ff23f2a3f440eed298bbd9f345619e566baaf158d341b9309259ea2",
+    "Arxiv220508199SharpAsymptoticsCompre/Curvature.lean": "0a72843f26e1268831aba2943a8d4fdeceae5ecb5042cbfc2f3db7701b98c6d4",
+    "Arxiv220508199SharpAsymptoticsCompre/Deficit.lean": "0284dded31adc7bbdb8f19c4f9a5a0f8349270e81743917a89636cce8432cd90",
+    "Arxiv220508199SharpAsymptoticsCompre/Defs.lean": "fc5e3e2a61baffce076b4030b2f18b70a953b70053590b2ee849a439cc40887a",
+    "Arxiv220508199SharpAsymptoticsCompre/Differentiate.lean": "525f2425e03fabd45719618bb70aa2f32bcf393ad20e9f63ae5358e6a1bf19db",
+    "Arxiv220508199SharpAsymptoticsCompre/Directions.lean": "bbf25c5191df07259e6f81abf7a6e4d132cbf7f3da340f29854b1cecff08c9b4",
+    "Arxiv220508199SharpAsymptoticsCompre/Dual.lean": "2a831ed59a024d31254c3c95e29900af553b20902380ec10a187eeb46aa3ece2",
+    "Arxiv220508199SharpAsymptoticsCompre/Exponential.lean": "0e2858e0c6b701f80fcfe2b2d7f6bdc1fbcb149cc7b7438150d2917a2b224e10",
+    "Arxiv220508199SharpAsymptoticsCompre/Extremal.lean": "21d3b34a50f6b067576d3815688e1ab0eec793ece0445cb678be8a337605ee4e",
+    "Arxiv220508199SharpAsymptoticsCompre/Finite.lean": "6f4eb67dd3542a2bdd0c73000c23b975a6aefdf19a83e4d0a37f99168a957fda",
+    "Arxiv220508199SharpAsymptoticsCompre/FiniteTargets.lean": "e91819122640e2c49e5b7809c7cf6c7b51170f57104e74d6d889dd173459f6d6",
+    "Arxiv220508199SharpAsymptoticsCompre/Frame.lean": "638b6e62736c4f6efa1962d154da601ad0a5e1abe6c477f3c815042a8e57d1a2",
+    "Arxiv220508199SharpAsymptoticsCompre/Gain.lean": "a32ab81c82802e1f3dd4da3a70f4e20f9d14ce98f0d0e896980367d26da1ba08",
+    "Arxiv220508199SharpAsymptoticsCompre/Gaussian.lean": "be5f90a577e2448c0409bf4a2c6888986f37da1740a669bea0ffa0978c863c3a",
+    "Arxiv220508199SharpAsymptoticsCompre/Geometry.lean": "5384c23dd7521aec249d4f43b193b52375f2da3fe8144a591dd44d0f5418b038",
+    "Arxiv220508199SharpAsymptoticsCompre/Iteration.lean": "bc1372849c9c78fad33efd99eacc7574729582a1ba5a62bc7bc1fa6eebabbfb5",
+    "Arxiv220508199SharpAsymptoticsCompre/Kernel.lean": "92025be41517fb6b93f6998a0ef691e9c3d102984eb7e2cf9b915d1066ea2ad0",
+    "Arxiv220508199SharpAsymptoticsCompre/Length.lean": "bf931c9b6fb31b1ffe44b8a07f5cd23eb654455083c1c5d20cd337b33149c9a1",
+    "Arxiv220508199SharpAsymptoticsCompre/LimitLoss.lean": "3b16dd2631c33eaf5b198f0c8676f21ecf7d5cec71d9a67c954c6ac362e1875d",
+    "Arxiv220508199SharpAsymptoticsCompre/Lines.lean": "fc4fd2cfb4fb51c100975e85cc23da26e76752e1490185ab1ccf705040cd3b49",
+    "Arxiv220508199SharpAsymptoticsCompre/Moments.lean": "553f9bdee5ca8047352770c13bd1289071aac8cdb78b8eb3cd2a42beef46d9b2",
+    "Arxiv220508199SharpAsymptoticsCompre/Network.lean": "89bef8d99a8773ef1c31b7c86fce259eb39b465ebe40784a003c4d73020d308e",
+    "Arxiv220508199SharpAsymptoticsCompre/One.lean": "7da331f85b0616eac7ae71af7d222e2e282cd30ee95ffd17f1f1dc3826922064",
+    "Arxiv220508199SharpAsymptoticsCompre/Optimum.lean": "ccbcc33cc8c4af3f8f0383dd713b3ba0255e6a2a51960be11227c619f1823e37",
+    "Arxiv220508199SharpAsymptoticsCompre/Orientation.lean": "a7476899bae12b8f35bfd2b12ca7a3094231bd7535a5c7928bfd592d2e4ad7ba",
+    "Arxiv220508199SharpAsymptoticsCompre/Pair.lean": "e91b4d14e69118c64828ec1d054ad77f21c18359002bad820e52fd49aa19cb5b",
+    "Arxiv220508199SharpAsymptoticsCompre/Penrose.lean": "6d07998c66f7907de16d3fdeddbb671737b1f078d5f17883afdd483d7af14951",
+    "Arxiv220508199SharpAsymptoticsCompre/Positive.lean": "3206e69bf5cfcd4cc3a3d498bbd337d6b3bf2f5d50ab5d453f7809805578ed82",
+    "Arxiv220508199SharpAsymptoticsCompre/Projection.lean": "a24adaeac5b020f37e74ae83fcb2aa1b8807d86916b3f1e1856420b086972263",
+    "Arxiv220508199SharpAsymptoticsCompre/Recovery.lean": "1a81fe81aa54972ebc724ea0a17619ca1c5564c672592688ed7c080c8f88ff08",
+    "Arxiv220508199SharpAsymptoticsCompre/Reflection.lean": "c29397d6ebc7ba04a127411a0cd45b1e8b7de81ef99edc50598d9b6f8d7e2b6f",
+    "Arxiv220508199SharpAsymptoticsCompre/Regression.lean": "e4e8fdfcb394d62f2aae60a34d784abe3e3cc3a650ef8bb75aff01787c4c0f12",
+    "Arxiv220508199SharpAsymptoticsCompre/Rigidity.lean": "79674f9f01e9c95544f8749659f2de24e2a0f7c2a59f86b219ca385f4f72dff8",
+    "Arxiv220508199SharpAsymptoticsCompre/Root.lean": "ddfac6cab646c2e44d13f9c5e9909c15d7a9478e8bb14d5961d1bdc769c0fc0d",
+    "Arxiv220508199SharpAsymptoticsCompre/Sanity.lean": "feb7a51b00b38f2c4a7854c4df1fb43ef9d89b681aeb5c29e589db02b402e1a2",
+    "Arxiv220508199SharpAsymptoticsCompre/SharpRates.lean": "53cac419ecacc26922c8af717b6f32cda24b486bed96eb31bbacf2fb89defe65",
+    "Arxiv220508199SharpAsymptoticsCompre/Signed.lean": "f020f1be841d3c3344e90674ee522e784c0b124d282a5009eae725a77fb6ddd6",
+    "Arxiv220508199SharpAsymptoticsCompre/SignedGaussian.lean": "f545a5872677852166ae6d3502c0541a860a7f5ff2fe635d3f87e21deb6599a6",
+    "Arxiv220508199SharpAsymptoticsCompre/Signs.lean": "5cf59e9450d9cd8f7ef0b5ba1d6cca94c62826b782ed7d4284e6c1b61e6a8a09",
+    "Arxiv220508199SharpAsymptoticsCompre/Support.lean": "c08d4bd574de4e6b648df82c5dc39f5553af6ea2d1db79bdb2066659b2f43376",
+    "Arxiv220508199SharpAsymptoticsCompre/Tails.lean": "a2b82831ef17344674e4bb59d7bf81f32003a2adfcb2feb98aa9de902ee8c592",
+    "Arxiv220508199SharpAsymptoticsCompre/Tensor.lean": "ea9ec6f0a890eca09c04a95cdb91481732fa812b6cbeaf2f8cd831e8ae945cfe",
+    "Arxiv220508199SharpAsymptoticsCompre/Tight.lean": "a200d3937c3457b86394ed4288ca046ed91eae51247ab8f5f7d115091b973410",
+    "Arxiv220508199SharpAsymptoticsCompre/Two.lean": "7f2af560a395bc5cc659b607535b22edf1d1627de263740adebf3cdf61887aef",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "5a6366c7e7011133d541ef1afa26817b81f8739608afbd2385c39e9763713c7c"
+  },
+  "per_file_code_signatures": {
+    "Arxiv220508199SharpAsymptoticsCompre.lean": {
+      "code_sha256": "8feddce6baf224333a73470f61e4a3145637503451a04587dc42e2178dd459d8",
+      "code_lines": 8,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Affine.lean": {
+      "code_sha256": "1c439ca8de8178290ad6dafe7bff62f84d1bb3971229e3aa37099f4eb93297a6",
+      "code_lines": 91,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Angular.lean": {
+      "code_sha256": "f64e931736b9856e884348e8d357eaaa448cd4e7a185ad37da47a5f9e7a911d4",
+      "code_lines": 83,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Approximation.lean": {
+      "code_sha256": "6472e1c0ff80aebca35c401871257d5345db5e6f3bf5d04719de87993c2791ab",
+      "code_lines": 101,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Atoms.lean": {
+      "code_sha256": "8d70c9ca84c8a7d3ff8d027e8429cec1c8e43df6199f3d76eaa92484c5d18f30",
+      "code_lines": 110,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Attainment.lean": {
+      "code_sha256": "119c6584ab5355262d58ac50c6a7d204b06cddf99043dc581b584d9fd091087b",
+      "code_lines": 129,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          112,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Average.lean": {
+      "code_sha256": "4e60a54a8ad771b5921e6d2911fbbfdce2b45a6e06b2a822e87ed98795e16cda",
+      "code_lines": 90,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Bend.lean": {
+      "code_sha256": "665dcb3e019cc08f38ecf918c1806cea2835e1bbe50a1b9bc2e775d1dca1db11",
+      "code_lines": 102,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Bounds.lean": {
+      "code_sha256": "75b080cf5030f213a4ee668cd1b79a8f10f31e4a3d723be4ae88368ba4c05912",
+      "code_lines": 151,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          131,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Cap.lean": {
+      "code_sha256": "c1d94015fb61a00bf3cb345423977c81ea3fb792bc8ccfd848f170812b7d1e0f",
+      "code_lines": 151,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Clipping.lean": {
+      "code_sha256": "a9cd1414c9e6051d8a4b6ad403b744dcf4df6488a95cb5a7986923594e6804fc",
+      "code_lines": 131,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Coercive.lean": {
+      "code_sha256": "e5c76eecf2fbe1d0195b88a8fadf95dedef03eca74ebbcd1e31a758a8f908606",
+      "code_lines": 183,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          153,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Compare.lean": {
+      "code_sha256": "404bea6ce5ddf8151a181ee55ba9c19b058ad7ed05ea1fda34616c3268de8247",
+      "code_lines": 318,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Comparison.lean": {
+      "code_sha256": "aea9ebe41f8b8ee0ea9365b1f9e44a8d6a2e8b1146e18eb5ba70ab7350d79653",
+      "code_lines": 89,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Concentration.lean": {
+      "code_sha256": "442ee02504de85e3224f8421b1f019b094fb96ed54f53337bdacf0a5153e655a",
+      "code_lines": 133,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Congruent.lean": {
+      "code_sha256": "25caa1b6e5f4b575fb204431efc4d59ad6d3e02937cede6521d32fc997ecc34e",
+      "code_lines": 46,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Correlation.lean": {
+      "code_sha256": "0604c3525cbad295682ea0ffccfd199a7d90da45f8604123d1edd0e6cfb694c8",
+      "code_lines": 125,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Cross.lean": {
+      "code_sha256": "cc2987135d70068123062f837866e7bdd67b2231eeeb19b1271d1d297e2194d3",
+      "code_lines": 124,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Curvature.lean": {
+      "code_sha256": "1e0900e79823481ee195e010cdf8997774b74919e8f2f92ebea571f48de8c430",
+      "code_lines": 109,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Deficit.lean": {
+      "code_sha256": "5c30f91f18b7ba9f693463722ee5f75c7830c2a49c77bcd26f39f00d587ba6c3",
+      "code_lines": 74,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Defs.lean": {
+      "code_sha256": "879bd819a14530a5f02bb4d038ed79c20d7a372815e75fec6b1a3eb7bd68632b",
+      "code_lines": 58,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Differentiate.lean": {
+      "code_sha256": "c77f5bbbf64e9b1581b214c66b707dca7dd02a38fe84bf43a467e7ab0e580b8b",
+      "code_lines": 74,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Directions.lean": {
+      "code_sha256": "54cffe346305ce49dbf54db5bbd882c3bfc4314851bf6db02be762282f2b68b8",
+      "code_lines": 149,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Dual.lean": {
+      "code_sha256": "7d027e3c13d8cf7d7d154a9180367becd1675360a84762160aa5cf9551ed94ec",
+      "code_lines": 145,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Exponential.lean": {
+      "code_sha256": "0f1d7988b91f948c236fa915e3f0c65601b8c23d964b326ce6a507ff88381cb0",
+      "code_lines": 140,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Extremal.lean": {
+      "code_sha256": "bd94cbc8756bf0b2a484a1e50edc5f453140474c5193de49bb9aa3cb397b6cf6",
+      "code_lines": 62,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Finite.lean": {
+      "code_sha256": "b2a465fe0a3657278783159bf214dd6613e9903b66e4fbd9ca09dec4fb470656",
+      "code_lines": 123,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/FiniteTargets.lean": {
+      "code_sha256": "238ec302f2c242bbc8c9bb4b20c1ce9661fa54c56b2ce1c3accb7bc98587cfcc",
+      "code_lines": 269,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          98,
+          false,
+          "decl_doc"
+        ],
+        [
+          147,
+          false,
+          "decl_doc"
+        ],
+        [
+          159,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Frame.lean": {
+      "code_sha256": "ad2da5f67c392d65233fad4b11f6b234ceddc19ca627c57e7f8ca0f8e128e0cf",
+      "code_lines": 127,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Gain.lean": {
+      "code_sha256": "abd34d43a0e966ead80a712139c12f2a963d0d9c93a1dde1bca584edc3919dc2",
+      "code_lines": 108,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Gaussian.lean": {
+      "code_sha256": "9062cf83630ed37699d9b62d1d1558b60048098bf7970f6545fa395526bbaeba",
+      "code_lines": 85,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Geometry.lean": {
+      "code_sha256": "19b99af5f9301f24f0dfc75c306922cce4397e80ed4c4bdbd9f865f12f63aa96",
+      "code_lines": 113,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Iteration.lean": {
+      "code_sha256": "41656b7e00e5361073c4105a226baf5102db9f5832218f8b722a05140973b68a",
+      "code_lines": 121,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Kernel.lean": {
+      "code_sha256": "c86734541499339955088f2f4290bb6c299b4f1e90fe339377bf98e16fd9d20b",
+      "code_lines": 123,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          95,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Length.lean": {
+      "code_sha256": "99c82275e9e3d5df8cc7b04515d129805d22ebb9fef5101261c3a4292aceea6d",
+      "code_lines": 102,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/LimitLoss.lean": {
+      "code_sha256": "cd48cba88c5f520cf220308e5aca4b626275d34b6ab2c1fa4b57c396c75ddf4d",
+      "code_lines": 92,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Lines.lean": {
+      "code_sha256": "2a2290a0a80c25f3a5bac1f3a501c797b8b1add2418e4387e8ea8a3293e43466",
+      "code_lines": 115,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Moments.lean": {
+      "code_sha256": "82a41f4d36b52cf8b1a368c4cb972c58bd46745a337118be22f1f6e8e5c34ea3",
+      "code_lines": 114,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Network.lean": {
+      "code_sha256": "712c9cd896245f8f0d850d1dfc03d14c5da07a84b395f647b23d6d68506ef9c2",
+      "code_lines": 85,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/One.lean": {
+      "code_sha256": "f665ea516daea79c6a4f1a068c2c2e4c45cbcab0127b6d4d37916237d94a15e1",
+      "code_lines": 113,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Optimum.lean": {
+      "code_sha256": "9f8eefac778601ce8a5ac076cf946c5605dd0bcf513be945ff463fd875cdba90",
+      "code_lines": 139,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Orientation.lean": {
+      "code_sha256": "1104eae0a6bb20999710b5e9266cdf45ec7fe3cdd82b01c77d51dabdb8f2b690",
+      "code_lines": 86,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Pair.lean": {
+      "code_sha256": "1904c9ef6689016423eaf1e92becd4692ee71fd538c44642b04841602cbbc99b",
+      "code_lines": 77,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Penrose.lean": {
+      "code_sha256": "3416f638c523b164352f53416cc6c7031db27cd087fa531e823884e933b18484",
+      "code_lines": 54,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Positive.lean": {
+      "code_sha256": "4bf6cbd0c75e399acb079ff45719e504d9be1cdd82515847274b4be8710c059b",
+      "code_lines": 105,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Projection.lean": {
+      "code_sha256": "24c4eac8796adbadd3e1e845e8ff3c7606a45a00f6943554e87ece97e6e6b8c9",
+      "code_lines": 67,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Recovery.lean": {
+      "code_sha256": "f38c8b967a56d09c18b26b094ab1c7191098bdb1ab955f09e49d060c7943ad3c",
+      "code_lines": 80,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Reflection.lean": {
+      "code_sha256": "18861c0dcd9fc04970d31fd9ee9c0ed5bf10082bd47beff84853d771b8857acf",
+      "code_lines": 100,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Regression.lean": {
+      "code_sha256": "4763c61263b87c88f084aa1699b134bf2d45f41580a1dac36630e0b57ede3deb",
+      "code_lines": 163,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          109,
+          false,
+          "decl_doc"
+        ],
+        [
+          135,
+          false,
+          "decl_doc"
+        ],
+        [
+          153,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Rigidity.lean": {
+      "code_sha256": "052e965fd452546d045811b8573daa7367bb549107e7388309d722a76e1db13e",
+      "code_lines": 87,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Root.lean": {
+      "code_sha256": "8b94c39339e54fb0b7a36fef816299cd39fd65ef597952df533e533d575ad4b1",
+      "code_lines": 84,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Sanity.lean": {
+      "code_sha256": "e7efd522845a39f6cb0880f4092b117e6043b676915a7897fb0581dbcaf1f1b9",
+      "code_lines": 184,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          135,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/SharpRates.lean": {
+      "code_sha256": "898b262900647953ec84207d1a69fe6245d77ffdc652020f05d180caf4db4782",
+      "code_lines": 167,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Signed.lean": {
+      "code_sha256": "e9be8bb3f69353e58c2760fd8307fd3d32b93d11548a4e902f6aa1e1f1ab783d",
+      "code_lines": 49,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/SignedGaussian.lean": {
+      "code_sha256": "999569012e5b6c75f00e47e14b376e8fc523e2ecfa008fb67e833369b604bf7b",
+      "code_lines": 79,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Signs.lean": {
+      "code_sha256": "1da82b23e54a851ef63847844390e598d50ccd64880ade6a236970635fb0cf87",
+      "code_lines": 165,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Support.lean": {
+      "code_sha256": "72b448edf5cc2a0e74f4a8dea147d50542bb92ac2ec9f20525c5205744326ca6",
+      "code_lines": 87,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Tails.lean": {
+      "code_sha256": "9470918ef94f62a8baa4c103696a3f6f5ad1c011b958af971d2444f0a9b5b9b7",
+      "code_lines": 158,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Tensor.lean": {
+      "code_sha256": "e5271d9c4e7b63d28e8cf36157f92326e50becbe3aef23059052ab9c27c404d6",
+      "code_lines": 134,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Tight.lean": {
+      "code_sha256": "f3ac67423cfdbc8d9e684885fe286533b3f3677cd09f69459fd02c4239b7a95c",
+      "code_lines": 81,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Two.lean": {
+      "code_sha256": "93a39fc65266ec0c456c95eb88219346c5ece8198a648f39d929595d4739e8f0",
+      "code_lines": 113,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv220508199SharpAsymptoticsCompre/Verify.lean": {
+      "code_sha256": "b306b1dafaf0a40a2ee03e6e38dd8c6fb1917484218291a59baa8d5b82cd133b",
+      "code_lines": 361,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "5a6366c7e7011133d541ef1afa26817b81f8739608afbd2385c39e9763713c7c",
+    "lakefile.toml": "a2ec634138ba826b3f8ae313e6a6f7c8ecc172d663f12692fbffd51a379ff948"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "ReLUSimplex.Sanity.point_atoms_nonzero",
+      "ReLUSimplex.Sanity.list_equality_nonvacuous",
+      "ReLUSimplex.Sanity.point_energy_ne_zero",
+      "ReLUSimplex.Sanity.energy_two",
+      "ReLUSimplex.Sanity.gaussian_kernel_nonvacuous",
+      "ReLUSimplex.Sanity.zero_not_direction_law",
+      "ReLUSimplex.Sanity.frame_objective_nonvacuous",
+      "ReLUSimplex.Sanity.sharp_rates_nonvacuous",
+      "ReLUSimplex.Sanity.integral_point",
+      "ReLUSimplex.Sanity.integral_point_nonzero",
+      "ReLUSimplex.Sanity.attainment_nonvacuous",
+      "ReLUSimplex.Sanity.point_atoms",
+      "ReLUSimplex.Sanity.mean_zero_box",
+      "ReLUSimplex.Sanity.signed_bound_nonvacuous",
+      "ReLUSimplex.Sanity.gaussian_energy_nonvacuous",
+      "ReLUSimplex.Sanity.extremal_point",
+      "ReLUSimplex.Sanity.same_network_ne_one",
+      "ReLUSimplex.Sanity.kernel_antipodes",
+      "ReLUSimplex.Sanity.zero_not_identity_inverse",
+      "ReLUSimplex.Sanity.unbounded_box",
+      "ReLUSimplex.Sanity.zero_box_best",
+      "ReLUSimplex.Sanity.coincident_not_simplex",
+      "ReLUSimplex.Sanity.limit_nonzero",
+      "ReLUSimplex.Sanity.same_network",
+      "ReLUSimplex.Sanity.strict_decrease_nonvacuous",
+      "ReLUSimplex.Sanity.mean_no_box",
+      "ReLUSimplex.Sanity.point_simplex",
+      "ReLUSimplex.Sanity.antipodal_simplex",
+      "ReLUSimplex.Sanity.kernel_one",
+      "ReLUSimplex.Sanity.identity_penrose",
+      "ReLUSimplex.Sanity.zero_box_best_ne_one",
+      "ReLUSimplex.Sanity.zero_not_admissible",
+      "ReLUSimplex.Sanity.limit_zero_coefficients",
+      "ReLUSimplex.Sanity.zero_not_extremal",
+      "ReLUSimplex.Sanity.direction_signs",
+      "ReLUSimplex.Sanity.point_energy",
+      "ReLUSimplex.Sanity.zero_box_excludes_one",
+      "ReLUSimplex.Sanity.admissible_point",
+      "ReLUSimplex.Sanity.energy_one",
+      "ReLUSimplex.Sanity.clipped_optimum_nonvacuous",
+      "ReLUSimplex.Sanity.finite_targets_nonvacuous",
+      "ReLUSimplex.Sanity.positive_weights_nonvacuous"
+    ],
+    "nonvacuous_witnesses": 10,
+    "positive_tests": 17,
+    "negative_tests": 15,
+    "errors": []
+  },
+  "declarations_verified": 359,
+  "axioms_stdout_sha256": "944feb30644caefbd187629a550b4e634b4e464343316d28ca439ac1b82dc9a2",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -2006,1466 +3468,5 @@
         "ReLUSimplex.Sanity.zero_not_identity_inverse"
       ]
     }
-  },
-  "target": "Arxiv220508199SharpAsymptoticsCompre",
-  "spec_file": "Challenge.lean",
-  "sanity_file": "Arxiv220508199SharpAsymptoticsCompre/Sanity.lean",
-  "source_files": 62,
-  "sources_sha256": "a10146fd047244a83585cc235eb6ebf1aabb64fc5dae64657e6e277a39c863df",
-  "per_file_sha256": {
-    "Arxiv220508199SharpAsymptoticsCompre.lean": "d310bd2278a39b007829e2aec3f1b5528eded606beb503cf6dec44e9e199ae7f",
-    "Arxiv220508199SharpAsymptoticsCompre/Affine.lean": "43e8a0836ed56db7286d8839a152f1614a47a090307293a3afa1cfebdb5a8b9a",
-    "Arxiv220508199SharpAsymptoticsCompre/Angular.lean": "e934994ef39516361aee4598e4d32d5ac73c03abf7ac83f438754c9dc404861b",
-    "Arxiv220508199SharpAsymptoticsCompre/Approximation.lean": "038e3a43eb71afd4750d34c90562d5aaef04f92f27a8cb743453ec995c32a5f0",
-    "Arxiv220508199SharpAsymptoticsCompre/Atoms.lean": "c4ea22c62a4a9658d55f83c91291ac23e57f76e00e1a1c7155770eb76d591b79",
-    "Arxiv220508199SharpAsymptoticsCompre/Attainment.lean": "33148f2316c2fc55c0fdb1b3929588ee7233275e639c69ba213d9ecc94435937",
-    "Arxiv220508199SharpAsymptoticsCompre/Average.lean": "c23606bc0b3d8fe0a7046b55f67e15bc3a8737efce375de67fb55d54ad261e30",
-    "Arxiv220508199SharpAsymptoticsCompre/Bend.lean": "ac4f5ddedbd6d31db4032c50f6576a793d267aa9ce984d160facd2612e6b1a2e",
-    "Arxiv220508199SharpAsymptoticsCompre/Bounds.lean": "ae5411abcd8b9af88c4fcf8d98f42e813504543a3b17eddd5086ccde807a6e1d",
-    "Arxiv220508199SharpAsymptoticsCompre/Cap.lean": "dbc6924baaeaa576c0ae6757e1ced2dbdccb0b294cafa712fee2f5041ed13cef",
-    "Arxiv220508199SharpAsymptoticsCompre/Clipping.lean": "8c772f8817307c371ad403efbefc57e9ab0821177e8e24904152df194f4b97a5",
-    "Arxiv220508199SharpAsymptoticsCompre/Coercive.lean": "0a90c6372e144c3b49f7de38c8655e558c59d09623dbcba9378ddd6744c6bd43",
-    "Arxiv220508199SharpAsymptoticsCompre/Compare.lean": "2560aa0513309cb79ffac2b7d7ef0667e9a3e4f286ad5427370c42d51ff498e1",
-    "Arxiv220508199SharpAsymptoticsCompre/Comparison.lean": "2c12b6c61fcecd035f834a3dec3525fa661b9e998c839f016134369fcef0e28a",
-    "Arxiv220508199SharpAsymptoticsCompre/Concentration.lean": "9c44bb9194e6158b90a74a6f850c35d19b70470f3899a955adcb6e0c7ad44d3d",
-    "Arxiv220508199SharpAsymptoticsCompre/Congruent.lean": "4f3cdba3dada3f2a6377ade9667d754b68eb305aad5ae94af4bb3fae27a2be46",
-    "Arxiv220508199SharpAsymptoticsCompre/Correlation.lean": "a506cac819abaed3d059a6495a0662b77bbef0c41c78f0ac85fdc5d90c6b5dc2",
-    "Arxiv220508199SharpAsymptoticsCompre/Cross.lean": "365b02189ff23f2a3f440eed298bbd9f345619e566baaf158d341b9309259ea2",
-    "Arxiv220508199SharpAsymptoticsCompre/Curvature.lean": "0a72843f26e1268831aba2943a8d4fdeceae5ecb5042cbfc2f3db7701b98c6d4",
-    "Arxiv220508199SharpAsymptoticsCompre/Deficit.lean": "0284dded31adc7bbdb8f19c4f9a5a0f8349270e81743917a89636cce8432cd90",
-    "Arxiv220508199SharpAsymptoticsCompre/Defs.lean": "fc5e3e2a61baffce076b4030b2f18b70a953b70053590b2ee849a439cc40887a",
-    "Arxiv220508199SharpAsymptoticsCompre/Differentiate.lean": "525f2425e03fabd45719618bb70aa2f32bcf393ad20e9f63ae5358e6a1bf19db",
-    "Arxiv220508199SharpAsymptoticsCompre/Directions.lean": "bbf25c5191df07259e6f81abf7a6e4d132cbf7f3da340f29854b1cecff08c9b4",
-    "Arxiv220508199SharpAsymptoticsCompre/Dual.lean": "2a831ed59a024d31254c3c95e29900af553b20902380ec10a187eeb46aa3ece2",
-    "Arxiv220508199SharpAsymptoticsCompre/Exponential.lean": "0e2858e0c6b701f80fcfe2b2d7f6bdc1fbcb149cc7b7438150d2917a2b224e10",
-    "Arxiv220508199SharpAsymptoticsCompre/Extremal.lean": "21d3b34a50f6b067576d3815688e1ab0eec793ece0445cb678be8a337605ee4e",
-    "Arxiv220508199SharpAsymptoticsCompre/Finite.lean": "6f4eb67dd3542a2bdd0c73000c23b975a6aefdf19a83e4d0a37f99168a957fda",
-    "Arxiv220508199SharpAsymptoticsCompre/FiniteTargets.lean": "e91819122640e2c49e5b7809c7cf6c7b51170f57104e74d6d889dd173459f6d6",
-    "Arxiv220508199SharpAsymptoticsCompre/Frame.lean": "638b6e62736c4f6efa1962d154da601ad0a5e1abe6c477f3c815042a8e57d1a2",
-    "Arxiv220508199SharpAsymptoticsCompre/Gain.lean": "a32ab81c82802e1f3dd4da3a70f4e20f9d14ce98f0d0e896980367d26da1ba08",
-    "Arxiv220508199SharpAsymptoticsCompre/Gaussian.lean": "be5f90a577e2448c0409bf4a2c6888986f37da1740a669bea0ffa0978c863c3a",
-    "Arxiv220508199SharpAsymptoticsCompre/Geometry.lean": "5384c23dd7521aec249d4f43b193b52375f2da3fe8144a591dd44d0f5418b038",
-    "Arxiv220508199SharpAsymptoticsCompre/Iteration.lean": "bc1372849c9c78fad33efd99eacc7574729582a1ba5a62bc7bc1fa6eebabbfb5",
-    "Arxiv220508199SharpAsymptoticsCompre/Kernel.lean": "92025be41517fb6b93f6998a0ef691e9c3d102984eb7e2cf9b915d1066ea2ad0",
-    "Arxiv220508199SharpAsymptoticsCompre/Length.lean": "bf931c9b6fb31b1ffe44b8a07f5cd23eb654455083c1c5d20cd337b33149c9a1",
-    "Arxiv220508199SharpAsymptoticsCompre/LimitLoss.lean": "3b16dd2631c33eaf5b198f0c8676f21ecf7d5cec71d9a67c954c6ac362e1875d",
-    "Arxiv220508199SharpAsymptoticsCompre/Lines.lean": "fc4fd2cfb4fb51c100975e85cc23da26e76752e1490185ab1ccf705040cd3b49",
-    "Arxiv220508199SharpAsymptoticsCompre/Moments.lean": "553f9bdee5ca8047352770c13bd1289071aac8cdb78b8eb3cd2a42beef46d9b2",
-    "Arxiv220508199SharpAsymptoticsCompre/Network.lean": "89bef8d99a8773ef1c31b7c86fce259eb39b465ebe40784a003c4d73020d308e",
-    "Arxiv220508199SharpAsymptoticsCompre/One.lean": "7da331f85b0616eac7ae71af7d222e2e282cd30ee95ffd17f1f1dc3826922064",
-    "Arxiv220508199SharpAsymptoticsCompre/Optimum.lean": "ccbcc33cc8c4af3f8f0383dd713b3ba0255e6a2a51960be11227c619f1823e37",
-    "Arxiv220508199SharpAsymptoticsCompre/Orientation.lean": "a7476899bae12b8f35bfd2b12ca7a3094231bd7535a5c7928bfd592d2e4ad7ba",
-    "Arxiv220508199SharpAsymptoticsCompre/Pair.lean": "e91b4d14e69118c64828ec1d054ad77f21c18359002bad820e52fd49aa19cb5b",
-    "Arxiv220508199SharpAsymptoticsCompre/Penrose.lean": "6d07998c66f7907de16d3fdeddbb671737b1f078d5f17883afdd483d7af14951",
-    "Arxiv220508199SharpAsymptoticsCompre/Positive.lean": "3206e69bf5cfcd4cc3a3d498bbd337d6b3bf2f5d50ab5d453f7809805578ed82",
-    "Arxiv220508199SharpAsymptoticsCompre/Projection.lean": "a24adaeac5b020f37e74ae83fcb2aa1b8807d86916b3f1e1856420b086972263",
-    "Arxiv220508199SharpAsymptoticsCompre/Recovery.lean": "1a81fe81aa54972ebc724ea0a17619ca1c5564c672592688ed7c080c8f88ff08",
-    "Arxiv220508199SharpAsymptoticsCompre/Reflection.lean": "c29397d6ebc7ba04a127411a0cd45b1e8b7de81ef99edc50598d9b6f8d7e2b6f",
-    "Arxiv220508199SharpAsymptoticsCompre/Regression.lean": "e4e8fdfcb394d62f2aae60a34d784abe3e3cc3a650ef8bb75aff01787c4c0f12",
-    "Arxiv220508199SharpAsymptoticsCompre/Rigidity.lean": "79674f9f01e9c95544f8749659f2de24e2a0f7c2a59f86b219ca385f4f72dff8",
-    "Arxiv220508199SharpAsymptoticsCompre/Root.lean": "ddfac6cab646c2e44d13f9c5e9909c15d7a9478e8bb14d5961d1bdc769c0fc0d",
-    "Arxiv220508199SharpAsymptoticsCompre/Sanity.lean": "feb7a51b00b38f2c4a7854c4df1fb43ef9d89b681aeb5c29e589db02b402e1a2",
-    "Arxiv220508199SharpAsymptoticsCompre/SharpRates.lean": "53cac419ecacc26922c8af717b6f32cda24b486bed96eb31bbacf2fb89defe65",
-    "Arxiv220508199SharpAsymptoticsCompre/Signed.lean": "f020f1be841d3c3344e90674ee522e784c0b124d282a5009eae725a77fb6ddd6",
-    "Arxiv220508199SharpAsymptoticsCompre/SignedGaussian.lean": "f545a5872677852166ae6d3502c0541a860a7f5ff2fe635d3f87e21deb6599a6",
-    "Arxiv220508199SharpAsymptoticsCompre/Signs.lean": "5cf59e9450d9cd8f7ef0b5ba1d6cca94c62826b782ed7d4284e6c1b61e6a8a09",
-    "Arxiv220508199SharpAsymptoticsCompre/Support.lean": "c08d4bd574de4e6b648df82c5dc39f5553af6ea2d1db79bdb2066659b2f43376",
-    "Arxiv220508199SharpAsymptoticsCompre/Tails.lean": "a2b82831ef17344674e4bb59d7bf81f32003a2adfcb2feb98aa9de902ee8c592",
-    "Arxiv220508199SharpAsymptoticsCompre/Tensor.lean": "ea9ec6f0a890eca09c04a95cdb91481732fa812b6cbeaf2f8cd831e8ae945cfe",
-    "Arxiv220508199SharpAsymptoticsCompre/Tight.lean": "a200d3937c3457b86394ed4288ca046ed91eae51247ab8f5f7d115091b973410",
-    "Arxiv220508199SharpAsymptoticsCompre/Two.lean": "7f2af560a395bc5cc659b607535b22edf1d1627de263740adebf3cdf61887aef",
-    "Arxiv220508199SharpAsymptoticsCompre/Verify.lean": "fbf216da2c206819a04d540b295d33fb15738d0643ad8ed7aee0b2f1c20f440a"
-  },
-  "inputs_sha256": {
-    "Arxiv220508199SharpAsymptoticsCompre/Verify.lean": "fbf216da2c206819a04d540b295d33fb15738d0643ad8ed7aee0b2f1c20f440a",
-    "Arxiv220508199SharpAsymptoticsCompre.lean": "d310bd2278a39b007829e2aec3f1b5528eded606beb503cf6dec44e9e199ae7f",
-    "Arxiv220508199SharpAsymptoticsCompre/Affine.lean": "43e8a0836ed56db7286d8839a152f1614a47a090307293a3afa1cfebdb5a8b9a",
-    "Arxiv220508199SharpAsymptoticsCompre/Angular.lean": "e934994ef39516361aee4598e4d32d5ac73c03abf7ac83f438754c9dc404861b",
-    "Arxiv220508199SharpAsymptoticsCompre/Approximation.lean": "038e3a43eb71afd4750d34c90562d5aaef04f92f27a8cb743453ec995c32a5f0",
-    "Arxiv220508199SharpAsymptoticsCompre/Atoms.lean": "c4ea22c62a4a9658d55f83c91291ac23e57f76e00e1a1c7155770eb76d591b79",
-    "Arxiv220508199SharpAsymptoticsCompre/Attainment.lean": "33148f2316c2fc55c0fdb1b3929588ee7233275e639c69ba213d9ecc94435937",
-    "Arxiv220508199SharpAsymptoticsCompre/Average.lean": "c23606bc0b3d8fe0a7046b55f67e15bc3a8737efce375de67fb55d54ad261e30",
-    "Arxiv220508199SharpAsymptoticsCompre/Bend.lean": "ac4f5ddedbd6d31db4032c50f6576a793d267aa9ce984d160facd2612e6b1a2e",
-    "Arxiv220508199SharpAsymptoticsCompre/Bounds.lean": "ae5411abcd8b9af88c4fcf8d98f42e813504543a3b17eddd5086ccde807a6e1d",
-    "Arxiv220508199SharpAsymptoticsCompre/Cap.lean": "dbc6924baaeaa576c0ae6757e1ced2dbdccb0b294cafa712fee2f5041ed13cef",
-    "Arxiv220508199SharpAsymptoticsCompre/Clipping.lean": "8c772f8817307c371ad403efbefc57e9ab0821177e8e24904152df194f4b97a5",
-    "Arxiv220508199SharpAsymptoticsCompre/Coercive.lean": "0a90c6372e144c3b49f7de38c8655e558c59d09623dbcba9378ddd6744c6bd43",
-    "Arxiv220508199SharpAsymptoticsCompre/Compare.lean": "2560aa0513309cb79ffac2b7d7ef0667e9a3e4f286ad5427370c42d51ff498e1",
-    "Arxiv220508199SharpAsymptoticsCompre/Comparison.lean": "2c12b6c61fcecd035f834a3dec3525fa661b9e998c839f016134369fcef0e28a",
-    "Arxiv220508199SharpAsymptoticsCompre/Concentration.lean": "9c44bb9194e6158b90a74a6f850c35d19b70470f3899a955adcb6e0c7ad44d3d",
-    "Arxiv220508199SharpAsymptoticsCompre/Congruent.lean": "4f3cdba3dada3f2a6377ade9667d754b68eb305aad5ae94af4bb3fae27a2be46",
-    "Arxiv220508199SharpAsymptoticsCompre/Correlation.lean": "a506cac819abaed3d059a6495a0662b77bbef0c41c78f0ac85fdc5d90c6b5dc2",
-    "Arxiv220508199SharpAsymptoticsCompre/Cross.lean": "365b02189ff23f2a3f440eed298bbd9f345619e566baaf158d341b9309259ea2",
-    "Arxiv220508199SharpAsymptoticsCompre/Curvature.lean": "0a72843f26e1268831aba2943a8d4fdeceae5ecb5042cbfc2f3db7701b98c6d4",
-    "Arxiv220508199SharpAsymptoticsCompre/Deficit.lean": "0284dded31adc7bbdb8f19c4f9a5a0f8349270e81743917a89636cce8432cd90",
-    "Arxiv220508199SharpAsymptoticsCompre/Defs.lean": "fc5e3e2a61baffce076b4030b2f18b70a953b70053590b2ee849a439cc40887a",
-    "Arxiv220508199SharpAsymptoticsCompre/Differentiate.lean": "525f2425e03fabd45719618bb70aa2f32bcf393ad20e9f63ae5358e6a1bf19db",
-    "Arxiv220508199SharpAsymptoticsCompre/Directions.lean": "bbf25c5191df07259e6f81abf7a6e4d132cbf7f3da340f29854b1cecff08c9b4",
-    "Arxiv220508199SharpAsymptoticsCompre/Dual.lean": "2a831ed59a024d31254c3c95e29900af553b20902380ec10a187eeb46aa3ece2",
-    "Arxiv220508199SharpAsymptoticsCompre/Exponential.lean": "0e2858e0c6b701f80fcfe2b2d7f6bdc1fbcb149cc7b7438150d2917a2b224e10",
-    "Arxiv220508199SharpAsymptoticsCompre/Extremal.lean": "21d3b34a50f6b067576d3815688e1ab0eec793ece0445cb678be8a337605ee4e",
-    "Arxiv220508199SharpAsymptoticsCompre/Finite.lean": "6f4eb67dd3542a2bdd0c73000c23b975a6aefdf19a83e4d0a37f99168a957fda",
-    "Arxiv220508199SharpAsymptoticsCompre/FiniteTargets.lean": "e91819122640e2c49e5b7809c7cf6c7b51170f57104e74d6d889dd173459f6d6",
-    "Arxiv220508199SharpAsymptoticsCompre/Frame.lean": "638b6e62736c4f6efa1962d154da601ad0a5e1abe6c477f3c815042a8e57d1a2",
-    "Arxiv220508199SharpAsymptoticsCompre/Gain.lean": "a32ab81c82802e1f3dd4da3a70f4e20f9d14ce98f0d0e896980367d26da1ba08",
-    "Arxiv220508199SharpAsymptoticsCompre/Gaussian.lean": "be5f90a577e2448c0409bf4a2c6888986f37da1740a669bea0ffa0978c863c3a",
-    "Arxiv220508199SharpAsymptoticsCompre/Geometry.lean": "5384c23dd7521aec249d4f43b193b52375f2da3fe8144a591dd44d0f5418b038",
-    "Arxiv220508199SharpAsymptoticsCompre/Iteration.lean": "bc1372849c9c78fad33efd99eacc7574729582a1ba5a62bc7bc1fa6eebabbfb5",
-    "Arxiv220508199SharpAsymptoticsCompre/Kernel.lean": "92025be41517fb6b93f6998a0ef691e9c3d102984eb7e2cf9b915d1066ea2ad0",
-    "Arxiv220508199SharpAsymptoticsCompre/Length.lean": "bf931c9b6fb31b1ffe44b8a07f5cd23eb654455083c1c5d20cd337b33149c9a1",
-    "Arxiv220508199SharpAsymptoticsCompre/LimitLoss.lean": "3b16dd2631c33eaf5b198f0c8676f21ecf7d5cec71d9a67c954c6ac362e1875d",
-    "Arxiv220508199SharpAsymptoticsCompre/Lines.lean": "fc4fd2cfb4fb51c100975e85cc23da26e76752e1490185ab1ccf705040cd3b49",
-    "Arxiv220508199SharpAsymptoticsCompre/Moments.lean": "553f9bdee5ca8047352770c13bd1289071aac8cdb78b8eb3cd2a42beef46d9b2",
-    "Arxiv220508199SharpAsymptoticsCompre/Network.lean": "89bef8d99a8773ef1c31b7c86fce259eb39b465ebe40784a003c4d73020d308e",
-    "Arxiv220508199SharpAsymptoticsCompre/One.lean": "7da331f85b0616eac7ae71af7d222e2e282cd30ee95ffd17f1f1dc3826922064",
-    "Arxiv220508199SharpAsymptoticsCompre/Optimum.lean": "ccbcc33cc8c4af3f8f0383dd713b3ba0255e6a2a51960be11227c619f1823e37",
-    "Arxiv220508199SharpAsymptoticsCompre/Orientation.lean": "a7476899bae12b8f35bfd2b12ca7a3094231bd7535a5c7928bfd592d2e4ad7ba",
-    "Arxiv220508199SharpAsymptoticsCompre/Pair.lean": "e91b4d14e69118c64828ec1d054ad77f21c18359002bad820e52fd49aa19cb5b",
-    "Arxiv220508199SharpAsymptoticsCompre/Penrose.lean": "6d07998c66f7907de16d3fdeddbb671737b1f078d5f17883afdd483d7af14951",
-    "Arxiv220508199SharpAsymptoticsCompre/Positive.lean": "3206e69bf5cfcd4cc3a3d498bbd337d6b3bf2f5d50ab5d453f7809805578ed82",
-    "Arxiv220508199SharpAsymptoticsCompre/Projection.lean": "a24adaeac5b020f37e74ae83fcb2aa1b8807d86916b3f1e1856420b086972263",
-    "Arxiv220508199SharpAsymptoticsCompre/Recovery.lean": "1a81fe81aa54972ebc724ea0a17619ca1c5564c672592688ed7c080c8f88ff08",
-    "Arxiv220508199SharpAsymptoticsCompre/Reflection.lean": "c29397d6ebc7ba04a127411a0cd45b1e8b7de81ef99edc50598d9b6f8d7e2b6f",
-    "Arxiv220508199SharpAsymptoticsCompre/Regression.lean": "e4e8fdfcb394d62f2aae60a34d784abe3e3cc3a650ef8bb75aff01787c4c0f12",
-    "Arxiv220508199SharpAsymptoticsCompre/Rigidity.lean": "79674f9f01e9c95544f8749659f2de24e2a0f7c2a59f86b219ca385f4f72dff8",
-    "Arxiv220508199SharpAsymptoticsCompre/Root.lean": "ddfac6cab646c2e44d13f9c5e9909c15d7a9478e8bb14d5961d1bdc769c0fc0d",
-    "Arxiv220508199SharpAsymptoticsCompre/Sanity.lean": "feb7a51b00b38f2c4a7854c4df1fb43ef9d89b681aeb5c29e589db02b402e1a2",
-    "Arxiv220508199SharpAsymptoticsCompre/SharpRates.lean": "53cac419ecacc26922c8af717b6f32cda24b486bed96eb31bbacf2fb89defe65",
-    "Arxiv220508199SharpAsymptoticsCompre/Signed.lean": "f020f1be841d3c3344e90674ee522e784c0b124d282a5009eae725a77fb6ddd6",
-    "Arxiv220508199SharpAsymptoticsCompre/SignedGaussian.lean": "f545a5872677852166ae6d3502c0541a860a7f5ff2fe635d3f87e21deb6599a6",
-    "Arxiv220508199SharpAsymptoticsCompre/Signs.lean": "5cf59e9450d9cd8f7ef0b5ba1d6cca94c62826b782ed7d4284e6c1b61e6a8a09",
-    "Arxiv220508199SharpAsymptoticsCompre/Support.lean": "c08d4bd574de4e6b648df82c5dc39f5553af6ea2d1db79bdb2066659b2f43376",
-    "Arxiv220508199SharpAsymptoticsCompre/Tails.lean": "a2b82831ef17344674e4bb59d7bf81f32003a2adfcb2feb98aa9de902ee8c592",
-    "Arxiv220508199SharpAsymptoticsCompre/Tensor.lean": "ea9ec6f0a890eca09c04a95cdb91481732fa812b6cbeaf2f8cd831e8ae945cfe",
-    "Arxiv220508199SharpAsymptoticsCompre/Tight.lean": "a200d3937c3457b86394ed4288ca046ed91eae51247ab8f5f7d115091b973410",
-    "Arxiv220508199SharpAsymptoticsCompre/Two.lean": "7f2af560a395bc5cc659b607535b22edf1d1627de263740adebf3cdf61887aef",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "5a6366c7e7011133d541ef1afa26817b81f8739608afbd2385c39e9763713c7c"
-  },
-  "per_file_code_signatures": {
-    "Arxiv220508199SharpAsymptoticsCompre.lean": {
-      "code_sha256": "8feddce6baf224333a73470f61e4a3145637503451a04587dc42e2178dd459d8",
-      "code_lines": 8,
-      "doc_slots": [
-        [
-          8,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Affine.lean": {
-      "code_sha256": "1c439ca8de8178290ad6dafe7bff62f84d1bb3971229e3aa37099f4eb93297a6",
-      "code_lines": 91,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Angular.lean": {
-      "code_sha256": "f64e931736b9856e884348e8d357eaaa448cd4e7a185ad37da47a5f9e7a911d4",
-      "code_lines": 83,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          61,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Approximation.lean": {
-      "code_sha256": "6472e1c0ff80aebca35c401871257d5345db5e6f3bf5d04719de87993c2791ab",
-      "code_lines": 101,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Atoms.lean": {
-      "code_sha256": "8d70c9ca84c8a7d3ff8d027e8429cec1c8e43df6199f3d76eaa92484c5d18f30",
-      "code_lines": 110,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Attainment.lean": {
-      "code_sha256": "119c6584ab5355262d58ac50c6a7d204b06cddf99043dc581b584d9fd091087b",
-      "code_lines": 129,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          112,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Average.lean": {
-      "code_sha256": "4e60a54a8ad771b5921e6d2911fbbfdce2b45a6e06b2a822e87ed98795e16cda",
-      "code_lines": 90,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Bend.lean": {
-      "code_sha256": "665dcb3e019cc08f38ecf918c1806cea2835e1bbe50a1b9bc2e775d1dca1db11",
-      "code_lines": 102,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Bounds.lean": {
-      "code_sha256": "75b080cf5030f213a4ee668cd1b79a8f10f31e4a3d723be4ae88368ba4c05912",
-      "code_lines": 151,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          131,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Cap.lean": {
-      "code_sha256": "c1d94015fb61a00bf3cb345423977c81ea3fb792bc8ccfd848f170812b7d1e0f",
-      "code_lines": 151,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          8,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Clipping.lean": {
-      "code_sha256": "a9cd1414c9e6051d8a4b6ad403b744dcf4df6488a95cb5a7986923594e6804fc",
-      "code_lines": 131,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Coercive.lean": {
-      "code_sha256": "e5c76eecf2fbe1d0195b88a8fadf95dedef03eca74ebbcd1e31a758a8f908606",
-      "code_lines": 183,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          153,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Compare.lean": {
-      "code_sha256": "404bea6ce5ddf8151a181ee55ba9c19b058ad7ed05ea1fda34616c3268de8247",
-      "code_lines": 318,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Comparison.lean": {
-      "code_sha256": "aea9ebe41f8b8ee0ea9365b1f9e44a8d6a2e8b1146e18eb5ba70ab7350d79653",
-      "code_lines": 89,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Concentration.lean": {
-      "code_sha256": "442ee02504de85e3224f8421b1f019b094fb96ed54f53337bdacf0a5153e655a",
-      "code_lines": 133,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Congruent.lean": {
-      "code_sha256": "25caa1b6e5f4b575fb204431efc4d59ad6d3e02937cede6521d32fc997ecc34e",
-      "code_lines": 46,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Correlation.lean": {
-      "code_sha256": "0604c3525cbad295682ea0ffccfd199a7d90da45f8604123d1edd0e6cfb694c8",
-      "code_lines": 125,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          78,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Cross.lean": {
-      "code_sha256": "cc2987135d70068123062f837866e7bdd67b2231eeeb19b1271d1d297e2194d3",
-      "code_lines": 124,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          56,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Curvature.lean": {
-      "code_sha256": "1e0900e79823481ee195e010cdf8997774b74919e8f2f92ebea571f48de8c430",
-      "code_lines": 109,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Deficit.lean": {
-      "code_sha256": "5c30f91f18b7ba9f693463722ee5f75c7830c2a49c77bcd26f39f00d587ba6c3",
-      "code_lines": 74,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Defs.lean": {
-      "code_sha256": "879bd819a14530a5f02bb4d038ed79c20d7a372815e75fec6b1a3eb7bd68632b",
-      "code_lines": 58,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ],
-        [
-          19,
-          false,
-          "decl_doc"
-        ],
-        [
-          22,
-          false,
-          "decl_doc"
-        ],
-        [
-          26,
-          false,
-          "decl_doc"
-        ],
-        [
-          29,
-          false,
-          "decl_doc"
-        ],
-        [
-          33,
-          false,
-          "decl_doc"
-        ],
-        [
-          35,
-          false,
-          "decl_doc"
-        ],
-        [
-          37,
-          false,
-          "decl_doc"
-        ],
-        [
-          41,
-          false,
-          "decl_doc"
-        ],
-        [
-          43,
-          false,
-          "decl_doc"
-        ],
-        [
-          47,
-          false,
-          "decl_doc"
-        ],
-        [
-          52,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Differentiate.lean": {
-      "code_sha256": "c77f5bbbf64e9b1581b214c66b707dca7dd02a38fe84bf43a467e7ab0e580b8b",
-      "code_lines": 74,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Directions.lean": {
-      "code_sha256": "54cffe346305ce49dbf54db5bbd882c3bfc4314851bf6db02be762282f2b68b8",
-      "code_lines": 149,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Dual.lean": {
-      "code_sha256": "7d027e3c13d8cf7d7d154a9180367becd1675360a84762160aa5cf9551ed94ec",
-      "code_lines": 145,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          13,
-          false,
-          "decl_doc"
-        ],
-        [
-          92,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Exponential.lean": {
-      "code_sha256": "0f1d7988b91f948c236fa915e3f0c65601b8c23d964b326ce6a507ff88381cb0",
-      "code_lines": 140,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Extremal.lean": {
-      "code_sha256": "bd94cbc8756bf0b2a484a1e50edc5f453140474c5193de49bb9aa3cb397b6cf6",
-      "code_lines": 62,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Finite.lean": {
-      "code_sha256": "b2a465fe0a3657278783159bf214dd6613e9903b66e4fbd9ca09dec4fb470656",
-      "code_lines": 123,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/FiniteTargets.lean": {
-      "code_sha256": "238ec302f2c242bbc8c9bb4b20c1ce9661fa54c56b2ce1c3accb7bc98587cfcc",
-      "code_lines": 269,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          98,
-          false,
-          "decl_doc"
-        ],
-        [
-          147,
-          false,
-          "decl_doc"
-        ],
-        [
-          159,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Frame.lean": {
-      "code_sha256": "ad2da5f67c392d65233fad4b11f6b234ceddc19ca627c57e7f8ca0f8e128e0cf",
-      "code_lines": 127,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          88,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Gain.lean": {
-      "code_sha256": "abd34d43a0e966ead80a712139c12f2a963d0d9c93a1dde1bca584edc3919dc2",
-      "code_lines": 108,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Gaussian.lean": {
-      "code_sha256": "9062cf83630ed37699d9b62d1d1558b60048098bf7970f6545fa395526bbaeba",
-      "code_lines": 85,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          42,
-          false,
-          "decl_doc"
-        ],
-        [
-          64,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Geometry.lean": {
-      "code_sha256": "19b99af5f9301f24f0dfc75c306922cce4397e80ed4c4bdbd9f865f12f63aa96",
-      "code_lines": 113,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          34,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Iteration.lean": {
-      "code_sha256": "41656b7e00e5361073c4105a226baf5102db9f5832218f8b722a05140973b68a",
-      "code_lines": 121,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Kernel.lean": {
-      "code_sha256": "c86734541499339955088f2f4290bb6c299b4f1e90fe339377bf98e16fd9d20b",
-      "code_lines": 123,
-      "doc_slots": [
-        [
-          8,
-          false,
-          "mod_doc"
-        ],
-        [
-          19,
-          false,
-          "decl_doc"
-        ],
-        [
-          85,
-          false,
-          "decl_doc"
-        ],
-        [
-          95,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Length.lean": {
-      "code_sha256": "99c82275e9e3d5df8cc7b04515d129805d22ebb9fef5101261c3a4292aceea6d",
-      "code_lines": 102,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/LimitLoss.lean": {
-      "code_sha256": "cd48cba88c5f520cf220308e5aca4b626275d34b6ab2c1fa4b57c396c75ddf4d",
-      "code_lines": 92,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Lines.lean": {
-      "code_sha256": "2a2290a0a80c25f3a5bac1f3a501c797b8b1add2418e4387e8ea8a3293e43466",
-      "code_lines": 115,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Moments.lean": {
-      "code_sha256": "82a41f4d36b52cf8b1a368c4cb972c58bd46745a337118be22f1f6e8e5c34ea3",
-      "code_lines": 114,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          8,
-          false,
-          "decl_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ],
-        [
-          90,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Network.lean": {
-      "code_sha256": "712c9cd896245f8f0d850d1dfc03d14c5da07a84b395f647b23d6d68506ef9c2",
-      "code_lines": 85,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/One.lean": {
-      "code_sha256": "f665ea516daea79c6a4f1a068c2c2e4c45cbcab0127b6d4d37916237d94a15e1",
-      "code_lines": 113,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          59,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Optimum.lean": {
-      "code_sha256": "9f8eefac778601ce8a5ac076cf946c5605dd0bcf513be945ff463fd875cdba90",
-      "code_lines": 139,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          59,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Orientation.lean": {
-      "code_sha256": "1104eae0a6bb20999710b5e9266cdf45ec7fe3cdd82b01c77d51dabdb8f2b690",
-      "code_lines": 86,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Pair.lean": {
-      "code_sha256": "1904c9ef6689016423eaf1e92becd4692ee71fd538c44642b04841602cbbc99b",
-      "code_lines": 77,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Penrose.lean": {
-      "code_sha256": "3416f638c523b164352f53416cc6c7031db27cd087fa531e823884e933b18484",
-      "code_lines": 54,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Positive.lean": {
-      "code_sha256": "4bf6cbd0c75e399acb079ff45719e504d9be1cdd82515847274b4be8710c059b",
-      "code_lines": 105,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          43,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Projection.lean": {
-      "code_sha256": "24c4eac8796adbadd3e1e845e8ff3c7606a45a00f6943554e87ece97e6e6b8c9",
-      "code_lines": 67,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          31,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Recovery.lean": {
-      "code_sha256": "f38c8b967a56d09c18b26b094ab1c7191098bdb1ab955f09e49d060c7943ad3c",
-      "code_lines": 80,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Reflection.lean": {
-      "code_sha256": "18861c0dcd9fc04970d31fd9ee9c0ed5bf10082bd47beff84853d771b8857acf",
-      "code_lines": 100,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Regression.lean": {
-      "code_sha256": "4763c61263b87c88f084aa1699b134bf2d45f41580a1dac36630e0b57ede3deb",
-      "code_lines": 163,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          33,
-          false,
-          "decl_doc"
-        ],
-        [
-          109,
-          false,
-          "decl_doc"
-        ],
-        [
-          135,
-          false,
-          "decl_doc"
-        ],
-        [
-          153,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Rigidity.lean": {
-      "code_sha256": "052e965fd452546d045811b8573daa7367bb549107e7388309d722a76e1db13e",
-      "code_lines": 87,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Root.lean": {
-      "code_sha256": "8b94c39339e54fb0b7a36fef816299cd39fd65ef597952df533e533d575ad4b1",
-      "code_lines": 84,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          37,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Sanity.lean": {
-      "code_sha256": "e7efd522845a39f6cb0880f4092b117e6043b676915a7897fb0581dbcaf1f1b9",
-      "code_lines": 184,
-      "doc_slots": [
-        [
-          9,
-          false,
-          "mod_doc"
-        ],
-        [
-          135,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/SharpRates.lean": {
-      "code_sha256": "898b262900647953ec84207d1a69fe6245d77ffdc652020f05d180caf4db4782",
-      "code_lines": 167,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          77,
-          false,
-          "decl_doc"
-        ],
-        [
-          94,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Signed.lean": {
-      "code_sha256": "e9be8bb3f69353e58c2760fd8307fd3d32b93d11548a4e902f6aa1e1f1ab783d",
-      "code_lines": 49,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          28,
-          false,
-          "decl_doc"
-        ],
-        [
-          41,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/SignedGaussian.lean": {
-      "code_sha256": "999569012e5b6c75f00e47e14b376e8fc523e2ecfa008fb67e833369b604bf7b",
-      "code_lines": 79,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Signs.lean": {
-      "code_sha256": "1da82b23e54a851ef63847844390e598d50ccd64880ade6a236970635fb0cf87",
-      "code_lines": 165,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          13,
-          false,
-          "decl_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          25,
-          false,
-          "decl_doc"
-        ],
-        [
-          34,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Support.lean": {
-      "code_sha256": "72b448edf5cc2a0e74f4a8dea147d50542bb92ac2ec9f20525c5205744326ca6",
-      "code_lines": 87,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          42,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Tails.lean": {
-      "code_sha256": "9470918ef94f62a8baa4c103696a3f6f5ad1c011b958af971d2444f0a9b5b9b7",
-      "code_lines": 158,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Tensor.lean": {
-      "code_sha256": "e5271d9c4e7b63d28e8cf36157f92326e50becbe3aef23059052ab9c27c404d6",
-      "code_lines": 134,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Tight.lean": {
-      "code_sha256": "f3ac67423cfdbc8d9e684885fe286533b3f3677cd09f69459fd02c4239b7a95c",
-      "code_lines": 81,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Two.lean": {
-      "code_sha256": "93a39fc65266ec0c456c95eb88219346c5ece8198a648f39d929595d4739e8f0",
-      "code_lines": 113,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "Arxiv220508199SharpAsymptoticsCompre/Verify.lean": {
-      "code_sha256": "b306b1dafaf0a40a2ee03e6e38dd8c6fb1917484218291a59baa8d5b82cd133b",
-      "code_lines": 361,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "5a6366c7e7011133d541ef1afa26817b81f8739608afbd2385c39e9763713c7c",
-    "lakefile.toml": "a2ec634138ba826b3f8ae313e6a6f7c8ecc172d663f12692fbffd51a379ff948"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Challenge.lean",
-    "theorems": [
-      "ReLUSimplex.Sanity.point_atoms_nonzero",
-      "ReLUSimplex.Sanity.list_equality_nonvacuous",
-      "ReLUSimplex.Sanity.point_energy_ne_zero",
-      "ReLUSimplex.Sanity.energy_two",
-      "ReLUSimplex.Sanity.gaussian_kernel_nonvacuous",
-      "ReLUSimplex.Sanity.zero_not_direction_law",
-      "ReLUSimplex.Sanity.frame_objective_nonvacuous",
-      "ReLUSimplex.Sanity.sharp_rates_nonvacuous",
-      "ReLUSimplex.Sanity.integral_point",
-      "ReLUSimplex.Sanity.integral_point_nonzero",
-      "ReLUSimplex.Sanity.attainment_nonvacuous",
-      "ReLUSimplex.Sanity.point_atoms",
-      "ReLUSimplex.Sanity.mean_zero_box",
-      "ReLUSimplex.Sanity.signed_bound_nonvacuous",
-      "ReLUSimplex.Sanity.gaussian_energy_nonvacuous",
-      "ReLUSimplex.Sanity.extremal_point",
-      "ReLUSimplex.Sanity.same_network_ne_one",
-      "ReLUSimplex.Sanity.kernel_antipodes",
-      "ReLUSimplex.Sanity.zero_not_identity_inverse",
-      "ReLUSimplex.Sanity.unbounded_box",
-      "ReLUSimplex.Sanity.zero_box_best",
-      "ReLUSimplex.Sanity.coincident_not_simplex",
-      "ReLUSimplex.Sanity.limit_nonzero",
-      "ReLUSimplex.Sanity.same_network",
-      "ReLUSimplex.Sanity.strict_decrease_nonvacuous",
-      "ReLUSimplex.Sanity.mean_no_box",
-      "ReLUSimplex.Sanity.point_simplex",
-      "ReLUSimplex.Sanity.antipodal_simplex",
-      "ReLUSimplex.Sanity.kernel_one",
-      "ReLUSimplex.Sanity.identity_penrose",
-      "ReLUSimplex.Sanity.zero_box_best_ne_one",
-      "ReLUSimplex.Sanity.zero_not_admissible",
-      "ReLUSimplex.Sanity.limit_zero_coefficients",
-      "ReLUSimplex.Sanity.zero_not_extremal",
-      "ReLUSimplex.Sanity.direction_signs",
-      "ReLUSimplex.Sanity.point_energy",
-      "ReLUSimplex.Sanity.zero_box_excludes_one",
-      "ReLUSimplex.Sanity.admissible_point",
-      "ReLUSimplex.Sanity.energy_one",
-      "ReLUSimplex.Sanity.clipped_optimum_nonvacuous",
-      "ReLUSimplex.Sanity.finite_targets_nonvacuous",
-      "ReLUSimplex.Sanity.positive_weights_nonvacuous"
-    ],
-    "nonvacuous_witnesses": 10,
-    "positive_tests": 17,
-    "negative_tests": 15,
-    "errors": []
   }
 }

@@ -396,7 +396,7 @@
     {
       "decl": "ReLUSimplex.Penrose",
       "discipline": "stat-ml",
-      "canonical_reference": "Roger Penrose, 'A generalized inverse for matrices', Mathematical Proceedings of the Cambridge Philosophical Society 51(3) (1955), pp. 406-413; used in Amani, Bombari, Mondelli, Pukdee, and Rini, 'Sharp asymptotics on the compression of two-layer neural networks', arXiv:2205.08199v4 (2022), Section V, eq. (30), and Section 2 (Corollary 2) of this write-up.",
+      "canonical_reference": "Roger Penrose, 'A generalized inverse for matrices', Mathematical Proceedings of the Cambridge Philosophical Society 51(3) (1955), pp. 406-413; used in Amani, Bombari, Mondelli, Pukdee, and Rini, 'Sharp asymptotics on the compression of two-layer neural networks', arXiv:2205.08199v4 (2022), eq. (30) in Section IV, the objective of the conjecture in Section V.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
@@ -423,11 +423,11 @@
     {
       "decl": "ReLUSimplex.InBox",
       "discipline": "stat-ml",
-      "canonical_reference": "Mohammad Hossein Amani, Simone Bombari, Marco Mondelli, Rattana Pukdee, and Stefano Rini, 'Sharp asymptotics on the compression of two-layer neural networks', arXiv:2205.08199v4 (2022), Assumption (A-b) (bounded second-layer weights); generalized to B in [0, infinity] by this work in Sections 2 and 3.",
+      "canonical_reference": "Mohammad Hossein Amani, Simone Bombari, Marco Mondelli, Rattana Pukdee, and Stefano Rini, 'Sharp asymptotics on the compression of two-layer neural networks', arXiv:2205.08199v4 (2022), Assumption (A-b) (bounded second-layer weights); generalized to B in [0, infinity] by this work.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact symmetric box constraint |b_i| <= B for finite B >= 0, with B = infinity removing the box constraint cleanly."
+      "notes": "Exact symmetric box constraint |b_i| <= B for finite B >= 0, with B = infinity removing the box constraint cleanly. The definition of bestLoss requires this constraint, so every statement about bestLoss uses it too."
     },
     {
       "decl": "ReLUSimplex.bestLoss",

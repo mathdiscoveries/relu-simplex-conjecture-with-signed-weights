@@ -209,7 +209,7 @@ automation:
       tool_setup: "Lean 4 v4.35.0 with Mathlib v4.35.0."
       prompting_notes: "The agents translated the mathematical statements and developed proofs from the supplied sources."
   spend_usd: "not tracked"
-  notes: "The human author built and operated the automated workflow and oversees release decisions. AI systems handled mathematical discovery, proof drafting and the Lean 4 formalization. The Lean 4 kernel checks the library through lake build, and Verify.lean reports the axioms of every public theorem of the library and of Sanity.lean. Challenge.lean contains specification placeholders for the Palomar Comparator. No human mathematician has yet refereed the proof. Specific AI model names and versions are not included in this archive."
+  notes: "The human author built and operated the automated workflow and oversees release decisions. AI systems handled mathematical discovery, proof drafting and the Lean 4 formalization. The Lean 4 kernel checks the library through lake build, and Verify.lean reports the axioms of the 359 public theorems declared by name in the library and in Sanity.lean. Challenge.lean contains specification placeholders for the Palomar Comparator. No human mathematician has yet refereed the proof. Specific AI model names and versions are not included in this archive."
 fidelity:
   divergences: >-
     The frame proof uses a radial comparison of finite moment sums. The dimension

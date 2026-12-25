@@ -186,13 +186,13 @@ H=
 [2C+(\pi+2\alpha)W]\sin\beta+(\pi-2\beta)U\cos\beta,&\beta\ge\alpha .
 \end{cases}
 $$
-At $\beta=\alpha$ its derivative vanishes by $\langle Z,F'\rangle=0$ and symmetry. Below $\alpha$, $H'/\sin\beta$ is a constant plus $W(\pi+2\beta)\cot\beta$, strictly decreasing since $2\sin\beta\cos\beta<\pi+2\beta$. Above $\alpha$, $H'/\cos\beta$ is a constant minus $U(\pi-2\beta)\tan\beta$, strictly decreasing since $\sin(\pi-2\beta)<\pi-2\beta$. Hence the maximum is at $\alpha$.
+At $\beta=\alpha$ its derivative vanishes by $\langle Z,F'\rangle=0$ and symmetry. For $0<\beta\le\alpha$, $H'/\sin\beta$ is a constant plus $W(\pi+2\beta)\cot\beta$, strictly decreasing since $2\sin\beta\cos\beta<\pi+2\beta$. For $\alpha\le\beta<\pi/2$, $H'/\cos\beta$ is a constant minus $U(\pi-2\beta)\tan\beta$, strictly decreasing since $\sin(\pi-2\beta)<\pi-2\beta$. So $H'>0$ on $(0,\alpha)$ and $H'<0$ on $(\alpha,\pi/2)$. Since $H$ is continuous on $[0,\pi/2]$, its maximum there is at $\alpha$.
 
 Integrating the resulting upper bound against the negative part and using equality on the positive atoms gives $\langle Z,\int\phi_v\,d\nu\rangle\ge\|Z\|^2$. Cauchy–Schwarz and (7) give $Q\ge\|Z\|^2>1/4$, completing the two-atom case.
 
 ## 6. Budgets, equality and the published objective
 
-For $p\ge2$ the expression for $E_p$ is $c+\sum A_k(1+(p-1)^{1-2k})/p$. Each summand decreases strictly, and $E_1>E_2$. Thus the theorem for exactly $p$ positive atoms implies the version for at most $p$, with no additional equalities. A simplex Gram matrix is $p(I-\mathbf1\mathbf1^\top/p)/(p-1)$, positive semidefinite of rank $p-1$. Its spectral factorization gives precisely the asserted feasibility condition. Two lists with that Gram matrix are related by an orthogonal map since matching the columns preserves all norms of linear combinations. This completes Theorem 1.
+For $p\ge2$ the expression for $E_p$ is $c+\sum A_k(1+(p-1)^{1-2k})/p$. Each summand decreases strictly, and $E_1>E_2$. Thus the theorem for exactly $p$ positive atoms implies the version for at most $p$, with no additional equalities. For $p=1$ a simplex is a single unit vector, which exists because $d\ge1$. For $p\ge2$ a simplex Gram matrix is $p(I-\mathbf1\mathbf1^\top/p)/(p-1)$, positive semidefinite of rank $p-1$. Its spectral factorization gives precisely the asserted feasibility condition. Two lists with that Gram matrix are related by an orthogonal map since matching the columns preserves all norms of linear combinations. This completes Theorem 1.
 
 For a finite list, $G\succeq c\mathbf1\mathbf1^\top$ by the expansion, so every null vector is orthogonal to $\mathbf1$. Hence $y=G^+\mathbf1$ satisfies $Gy=\mathbf1$ and $R=\mathbf1^\top y=y^\top Gy>0$. When $\mathbf1^\top x=1$, completing the square gives
 $$
