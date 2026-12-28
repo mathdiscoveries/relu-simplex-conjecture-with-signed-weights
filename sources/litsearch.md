@@ -3,7 +3,7 @@
 > This package omits the external script described here.
 
 Claim: A sharp simplex bound counting only positive weights in ReLU network compression
-Pod: arxiv-2205-08199-sharp-asymptotics-on-the-compre-synthesis; role: novelty.
+Role: novelty.
 Written with the external script (the literature-search skill).
 
 ## Budget
@@ -16,10 +16,10 @@ Written with the external script (the literature-search skill).
 | 2026-12-24T14:20:16Z | hexagon |  |  | ReLU compression simplex equiangular tight frame | 0 | 0 | records/20261224T142016Z-hexagon-relu-compression-simplex-equiangular-tig.json |
 | 2026-12-24T14:20:18Z | datacite |  |  | Amani AND (conjecture OR ReLU OR "equiangular tight frame") |  | 0 | error: HTTP 502: <h1>Incomplete response received from application</h1> |
 | 2026-12-24T14:21:03Z | oeis |  |  | regular simplex energy | 1 | 1 | records/20261224T142103Z-oeis-regular-simplex-energy.json |
-| 2026-12-24T14:21:04Z | scholar | arxiv-2205-08199-sharp-asymptotics-on-the-compre-synthesis | novelty | spherical energy minimization regular simplex signed measures positive weights positive definite potential |  | 10 | records/20261224T142104Z-scholar-spherical-energy-minimization-regular-si.json |
-| 2026-12-24T14:21:09Z | core | arxiv-2205-08199-sharp-asymptotics-on-the-compre-synthesis | novelty | Gaussian quadrature minimum variance correlated rectified Gaussian variables signed weights | 9059158 | 10 | records/20261224T142109Z-core-gaussian-quadrature-minimum-variance-cor.json |
+| 2026-12-24T14:21:04Z | scholar |  | novelty | spherical energy minimization regular simplex signed measures positive weights positive definite potential |  | 10 | records/20261224T142104Z-scholar-spherical-energy-minimization-regular-si.json |
+| 2026-12-24T14:21:09Z | core |  | novelty | Gaussian quadrature minimum variance correlated rectified Gaussian variables signed weights | 9059158 | 10 | records/20261224T142109Z-core-gaussian-quadrature-minimum-variance-cor.json |
 | 2026-12-24T14:21:15Z | datacite |  |  | Bombari AND (ReLU OR conjecture OR compression) | 3 | 3 | records/20261224T142115Z-datacite-bombari-and-relu-or-conjecture-or-compre.json |
-| 2026-12-24T14:21:52Z | scholar | arxiv-2205-08199-sharp-asymptotics-on-the-compre-synthesis | novelty | "Sharp asymptotics on the compression of two-layer neural networks" Amani ReLU |  | 1 | records/20261224T142151Z-scholar-sharp-asymptotics-on-the-compression-of.json |
+| 2026-12-24T14:21:52Z | scholar |  | novelty | "Sharp asymptotics on the compression of two-layer neural networks" Amani ReLU |  | 1 | records/20261224T142151Z-scholar-sharp-asymptotics-on-the-compression-of.json |
 | 2026-12-24T14:20:55Z | s2 |  |  | cites:arXiv:2205.08199 | 1 | 1 | records/20261224T142055Z-s2-cites-arxiv-2205-08199.json |
 | 2026-12-24T14:21:26Z | datacite |  |  | A153054 OR "ReLU compression" OR "2205.08199" | 0 | 0 | records/20261224T142126Z-datacite-a153054-or-relu-compression-or-2205-0819.json |
 | 2026-12-24T14:21:54Z | openalex |  |  | Sharp asymptotics on the compression of two-layer neural networks | 6537 | 10 | records/20261224T142154Z-openalex-sharp-asymptotics-on-the-compression-of.json |

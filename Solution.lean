@@ -5,4 +5,4 @@ Authors: Tyler B. Hughes
 -/
 module
 
-public import Arxiv220508199SharpAsymptoticsCompre
+public import ReluSimplexConjectureWithSignedWeights
