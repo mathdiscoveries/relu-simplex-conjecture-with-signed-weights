@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
 version: "v0.4"
 project:
-  name: "A sharp simplex bound counting only positive weights in ReLU network compression"
+  name: "The ReLU simplex conjecture with signed weights"
   description: >-
     The limiting inverse-energy frame objective for M ≥ 2 unit directions in real
     dimension d ≥ 1 is at most the reciprocal simplex energy, with equality exactly
@@ -21,7 +21,7 @@ classification:
   arxiv: ["cs.LG", "math.PR"]
   msc2020: ["68T07", "52A40"]
 sources:
-  - title: "A sharp simplex bound counting only positive weights in ReLU network compression"
+  - title: "The ReLU simplex conjecture with signed weights"
     authors: ["Tyler B. Hughes"]
     id: "https://doi.org/10.5281/zenodo.25616050"
     type: paper
