@@ -10,7 +10,8 @@ public import ReluSimplexConjectureWithSignedWeights.Kernel
 /-!
 # Dimension and centering of regular simplices
 
-The coordinate vectors centered in their sum-zero hyperplane give a simplex.
+For p ≥ 2, center the coordinate vectors in the sum-zero hyperplane and scale by
+√(p/(p−1)) to obtain a unit simplex. For p = 1 take a unit vector.
 The converse uses linear independence of the differences with a fixed vertex.
 -/
 

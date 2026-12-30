@@ -91,34 +91,19 @@
       "scheme": "doi"
     },
     {
-      "identifier": "10.1109/itw54588.2022.9965870",
-      "relation": "references",
-      "scheme": "doi"
-    },
-    {
       "identifier": "10.1137/25m1739790",
       "relation": "references",
       "scheme": "doi"
     },
     {
-      "identifier": "https://doi.org/10.1090/S0894-0347-06-00546-7",
+      "identifier": "10.1017/9781108231596",
       "relation": "references",
-      "resource_type": "publication-article"
+      "scheme": "doi"
     },
     {
-      "identifier": "https://doi.org/10.1515/dma.1993.3.1.75",
+      "identifier": "10.1515/dma.1993.3.1.75",
       "relation": "references",
-      "resource_type": "publication-article"
-    },
-    {
-      "identifier": "https://doi.org/10.1016/j.exmath.2025.125712",
-      "relation": "references",
-      "resource_type": "publication-article"
-    },
-    {
-      "identifier": "https://doi.org/10.1017/9781108231596",
-      "relation": "references",
-      "resource_type": "publication-article"
+      "scheme": "doi"
     }
   ],
   "notes": "Unrefereed. Generated and checked by AI systems."

@@ -14,8 +14,9 @@ public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Series
 
 In dimension 2k the law places independent uniform signs, divided by the
 square root of k, on the first k coordinates and zero on the others. It is a
-finite average of unit point masses. A Gaussian average of the exponential
-moments gives the projection bound with constant four.
+finite average of unit point masses. This module proves the subgaussian
+exponential moment bound used in SharpRates.lean to obtain the projection
+bound with constant four.
 -/
 
 @[expose] public section
@@ -49,7 +50,7 @@ theorem high_inner (y : Euc (k+k)) (x : Fin k → ℝ) :
   simp only [highHalf, Fin.append_left, Fin.append_right, Pi.zero_apply, Real.inner_apply,
     mul_zero, Finset.sum_const_zero, zero_add]
 
-/-- Unit vector attached to a list of signs. -/
+/-- Vector attached to a list of signs, of unit norm when k ≥ 1 and zero for the empty list. -/
 def signVec (s : Fin k → Bool) : Euc (k+k) := lowHalf fun i => signVal (s i)/√k
 
 theorem signVec_norm (hk : 1 ≤ k) (s : Fin k → Bool) : ‖signVec s‖ = 1 := by

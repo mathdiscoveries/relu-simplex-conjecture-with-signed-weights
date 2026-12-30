@@ -10,9 +10,9 @@ public import ReluSimplexConjectureWithSignedWeights.Tight
 /-!
 # Finding a favorable simplex for a finite target
 
-If the width is smaller than the ambient dimension, include the first M−1
-sample directions in the span. Otherwise select M−1 coordinate directions
-whose total sample energy is at least the proportional share.
+When N ≤ d one may span any M−1 sample directions. When d ≤ N one may instead
+select M−1 coordinate directions whose total sample energy is at least the
+proportional share.
 -/
 
 @[expose] public section

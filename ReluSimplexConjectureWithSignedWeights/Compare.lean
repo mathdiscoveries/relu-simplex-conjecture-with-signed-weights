@@ -25,7 +25,7 @@ open scoped ENNReal
 local notation "Euc" d:arg => EuclideanSpace ℝ (Fin d)
 variable {N M d : ℕ} {w : Fin N → Euc d} {a : Fin N → ℝ} {A δ μ : ℝ}
 
-/-- Even part of the correlation of a normalized target with one direction. -/
+/-- Even remainder of the normalized target correlation after subtracting its constant term. -/
 def evenScore (w : Fin N → Euc d) (a : Fin N → ℝ) (v : Euc d) : ℝ :=
   ∑ n, scaled a n*remK (inner ℝ (w n) v)
 

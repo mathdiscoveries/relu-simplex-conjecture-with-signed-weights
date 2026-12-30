@@ -34,17 +34,17 @@ sources:
     id: "https://arxiv.org/abs/2205.08199v4"
     type: paper
     location: "Section V, equations (30) and (31)"
-    relationship: background
+    relationship: adapts
     author_endorsement: n/a
-    note: "Source of the frame conjecture and of the limiting objective."
+    note: "Poses the frame conjecture in Section V and equations (30) and (31), computes the simplex value (Lemma 5), proves the M = 2 case (Lemma 6), and bounds the finite-target loss at a fixed box (equation (21)). C7 (frame_objective) extends Lemma 6 to all M ≥ 2 and d ≥ 1 including singular Gram matrices, and C9-C10 (finite_targets) prove and extend the finite-target bound independently of their concentration lemmas, with supporting theorem source_confidence dominating the confidence in (21). Conference version: doi:10.1109/itw54588.2022.9965870."
   - title: "Universally optimal distribution of points on spheres"
     authors: ["Henry Cohn", "Abhinav Kumar"]
     id: "https://arxiv.org/abs/math/0607446"
     type: paper
     location: "Section 4"
-    relationship: background
+    relationship: adapts
     author_endorsement: n/a
-    note: "Background for the supporting-line comparison with nonnegative weights."
+    note: "Adapts the supporting-line linear programming method of Section 4 (p. 121) for nonnegative weights in positive_energy, used in full_slots (for C1 positive_weights and C7 frame_objective) and centroid_bound_large (for C10 finite_targets). Journal version: J. Amer. Math. Soc. 20 (2007), 99-148; doi:10.1090/S0894-0347-06-00546-7."
   - title: "Three-point bounds for energy minimization"
     id: "arXiv:1103.0485"
     type: paper
@@ -78,9 +78,9 @@ sources:
     id: "arXiv:2403.07457"
     type: paper
     location: "https://arxiv.org/abs/2403.07457"
-    relationship: background
+    relationship: adapts
     author_endorsement: n/a
-    note: "Borodachov et al. (2024). Linear programming bounds for the off-diagonal energy with positive weights. The affine case recovers the comparison for positive weights."
+    note: "Borodachov et al. (2024), Theorem 2.1. Linear programming bounds for the off-diagonal energy with positive weights; its affine case recovers the positive-weight simplex comparison proved for nonnegative weights (p ≥ 2) in positive_energy, and C1 (positive_weights) extends the comparison to signed weights with at most p positive entries (using the Cohn-Kumar supporting-line argument directly in positive_energy)."
   - title: "Convex-Geometric Error Bounds for Positive-Weight Kernel Quadrature"
     id: "arXiv:2605.05705"
     type: paper
@@ -109,14 +109,6 @@ sources:
     relationship: background
     author_endorsement: n/a
     note: "Energy of point sets with equal weights."
-  - title: "Sharp asymptotics on the compression of two-layer neural networks"
-    authors: ["Mohammad Hossein Amani", "Simone Bombari", "Marco Mondelli", "Rattana Pukdee", "Stefano Rini"]
-    id: "doi:10.1109/itw54588.2022.9965870"
-    type: paper
-    location: "https://doi.org/10.1109/itw54588.2022.9965870"
-    relationship: background
-    author_endorsement: n/a
-    note: "Conference version of arXiv:2205.08199, where the simplex conjecture is posed."
   - title: "Fixed-strength spherical designs"
     id: "doi:10.1137/25m1739790"
     type: paper
@@ -132,22 +124,14 @@ sources:
     relationship: background
     author_endorsement: n/a
     note: "Matzke (2021), Theorem 3.2.5. Comparison of a measure with constant potential against normalized signed measures, without a bound on the number of positive sites."
-  - title: "Universally optimal distribution of points on spheres"
-    authors: ["Henry Cohn", "Abhinav Kumar"]
-    id: "doi:10.1090/S0894-0347-06-00546-7"
-    type: paper
-    location: "https://doi.org/10.1090/S0894-0347-06-00546-7"
-    relationship: background
-    author_endorsement: n/a
-    note: "Cohn and Kumar, J. Amer. Math. Soc. 20 (2007), 99-148. Journal version of arXiv:math/0607446."
   - title: "Minimum potential energy of a point system of charges"
     authors: ["V. A. Yudin"]
     id: "doi:10.1515/dma.1993.3.1.75"
     type: paper
     location: "https://doi.org/10.1515/dma.1993.3.1.75"
-    relationship: background
+    relationship: adapts
     author_endorsement: n/a
-    note: "Yudin, Discrete Math. Appl. 3 (1993), 75-81. Unequal charges of one sign, credited through Cohn and Kumar."
+    note: "Yudin, Discrete Math. Appl. 3 (1993), 75-81. Linear programming energy bound for unequal charges of one sign, as quoted in Henry Cohn and Abhinav Kumar, Section 4 (p. 121; original not read); adapted in positive_energy and used in full_slots (for C1 positive_weights and C7 frame_objective) and centroid_bound_large (for C10 finite_targets)."
   - title: "Bounds on energy and potentials of discrete measures on the sphere"
     authors: ["Sergiy V. Borodachov", "Peter G. Boyvalenkov", "Peter D. Dragnev", "Douglas P. Hardin", "Edward B. Saff", "Maya M. Stoyanova"]
     id: "arXiv:2412.07442"
@@ -155,15 +139,7 @@ sources:
     location: "https://arxiv.org/abs/2412.07442"
     relationship: background
     author_endorsement: n/a
-    note: "Borodachov et al., Expo. Math. 44 (2026), 125712. Proposition 7.8 has the simplex bound for kernels f((x.y)^2) with nonnegative weights."
-  - title: "Bounds on energy and potentials of discrete measures on the sphere"
-    authors: ["Sergiy V. Borodachov", "Peter G. Boyvalenkov", "Peter D. Dragnev", "Douglas P. Hardin", "Edward B. Saff", "Maya M. Stoyanova"]
-    id: "doi:10.1016/j.exmath.2025.125712"
-    type: paper
-    location: "https://doi.org/10.1016/j.exmath.2025.125712"
-    relationship: background
-    author_endorsement: n/a
-    note: "Borodachov et al. (2026), journal version of arXiv:2412.07442."
+    note: "Borodachov et al., Expo. Math. 44 (2026), 125712 (doi:10.1016/j.exmath.2025.125712). Proposition 7.8 has the simplex bound for kernels f((x.y)^2) with nonnegative weights."
   - title: "Stochastic domination of Gaussian maxima by the regular simplex"
     authors: ["Abhijeet Mulgund"]
     id: "arXiv:2609.28452"
@@ -177,17 +153,17 @@ sources:
     id: "https://papers.nips.cc/paper/2009/hash/5751ec3e9a4feab575962e78e006250d-Abstract.html"
     type: paper
     location: "https://papers.nips.cc/paper/2009/hash/5751ec3e9a4feab575962e78e006250d-Abstract.html"
-    relationship: background
+    relationship: formalizes
     author_endorsement: n/a
-    note: "Cho and Saul (2009). Closed form of the arc-cosine kernel."
+    note: "Cho and Saul (2009). C2 (gaussian_kernel) formalizes their closed form of the degree-1 (ReLU) arc-cosine kernel for unit vectors in dimension d ≥ 1."
   - title: "High-dimensional probability"
     authors: ["Roman Vershynin"]
     id: "doi:10.1017/9781108231596"
     type: paper
     location: "https://doi.org/10.1017/9781108231596"
-    relationship: background
+    relationship: adapts
     author_endorsement: n/a
-    note: "Vershynin (2018). Hoeffding and bounded differences inequalities."
+    note: "Vershynin (2018). Hoeffding and bounded differences inequalities are used in the written proof (§7) for C9-C10 (finite_targets); Lean proves these steps by coordinate-wise integration using Mathlib's Hoeffding lemma in hoeffding_one, bounded_mgf, bounded_tail, weight_tail, and norm_tail."
 related_formalizations:
   - id: "https://github.com/google-deepmind/formal-papers-2022/tree/main/arxiv/2205.08199"
     relationship: independent

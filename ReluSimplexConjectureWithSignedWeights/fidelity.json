@@ -1,15 +1,14 @@
 {
   "schema_version": 2,
   "discipline": "stat-ml",
-  "sources_sha256": "17120ad8c746be51ad4a8ac28c391dc19450dacb1152d49b0291609cd63b8ebb",
+  "sources_sha256": "5f2a890af3fa53d52c5a4158579fce00f0e9d44f3dbda2cc205388659c6efffe",
   "verdict": "PASS",
   "blocking_reds": 0,
   "scope": {
     "axiom_reports": 359,
-    "specification_definitions": 15,
     "compared_theorems": 11,
     "supporting": 348,
-    "note": "Verify.lean executes standalone #print axioms on all 359 public theorems (11 compared theorems in Challenge.lean, 42 sanity theorems in Sanity.lean, and 306 supporting library theorems), confirming only standard Lean axioms (propext, Classical.choice, Quot.sound). The 54 public definitions and structures (15 specification definitions in Challenge.lean/Defs.lean plus 39 internal helper definitions), 1 typeclass instance, and 3 private theorems lack standalone #print axioms queries, though every definition and helper used by the 359 queried theorems is transitively checked by the kernel."
+    "note": "ReluSimplexConjectureWithSignedWeights/Verify.lean runs #print axioms on 359 declarations: the 11 library theorems that prove the statements compared in Challenge.lean and 348 other declarations. Verify.lean queries no other declaration, and a program wrote these counts from Lean's own list after the audit."
   },
   "claims": [
     {
@@ -21,29 +20,32 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "required",
-      "nonvacuous_witness": "ReLUSimplex.Sanity.positive_weights_nonvacuous"
+      "nonvacuous_witness": "ReLUSimplex.Sanity.positive_weights_nonvacuous",
+      "justification": "ReLUSimplex.positive_weights proves that for all natural numbers p >= 1, d >= 1, arbitrary list length n, unit directions v, and real weights x summing to 1 with at most p strictly positive entries (and unrestricted negative weights), ReLUSimplex.simplexEnergy p <= ReLUSimplex.energy v x, and when n = p equality holds iff x_i = 1 / p and all distinct pairs have inner product -1 / (p - 1) (vacuous at p = 1). Combined with ReLUSimplex.gaussian_energy, ReLUSimplex.frame_objective, and ReLUSimplex.attainment, this also establishes the full abstract statement of C1."
     },
     {
       "id": "C2a",
-      "is_main": true,
+      "is_main": false,
       "informal_statement": "For unit u,v in dimension d ≥ 1 the Gaussian ReLU product expectation is the arc-cosine kernel of their inner product.",
       "lean_theorem": "ReLUSimplex.gaussian_kernel",
       "lean_statement_sha256": "4f73387a7a272d8bc31e1168ff401e7aa85d0062772d69638d22ba83daea5de2",
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "required",
-      "nonvacuous_witness": "ReLUSimplex.Sanity.gaussian_kernel_nonvacuous"
+      "nonvacuous_witness": "ReLUSimplex.Sanity.gaussian_kernel_nonvacuous",
+      "justification": "ReLUSimplex.gaussian_kernel proves that for every d >= 1 and all unit vectors u, v in EuclideanSpace Real (Fin d), the Bochner integral of max (inner u X) 0 * max (inner v X) 0 under ProbabilityTheory.stdGaussian (EuclideanSpace Real (Fin d)) equals ReLUSimplex.kernel (inner u v), matching the formula for g(t) including parallel and antipodal pairs."
     },
     {
       "id": "C2b",
-      "is_main": true,
+      "is_main": false,
       "informal_statement": "The second statement gives the full double sum for any finite list of unit directions and arbitrary real weights.",
       "lean_theorem": "ReLUSimplex.gaussian_energy",
       "lean_statement_sha256": "9f9497b0518c47351e25f176da860c1a34681b09eed03a5b27c7043882dabfaf",
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "required",
-      "nonvacuous_witness": "ReLUSimplex.Sanity.gaussian_energy_nonvacuous"
+      "nonvacuous_witness": "ReLUSimplex.Sanity.gaussian_energy_nonvacuous",
+      "justification": "ReLUSimplex.gaussian_energy proves that for every n and d >= 1, every n-tuple of unit vectors v, and every real weight vector x (with no sign or sum constraint), the Gaussian second moment of the weighted sum of ReLU features equals ReLUSimplex.energy v x."
     },
     {
       "id": "C3",
@@ -54,40 +56,44 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "required",
-      "nonvacuous_witness": "ReLUSimplex.Sanity.signed_bound_nonvacuous"
+      "nonvacuous_witness": "ReLUSimplex.Sanity.signed_bound_nonvacuous",
+      "justification": "ReLUSimplex.signed_bound proves for all p >= 1, d >= 1, and every finite signed Borel measure satisfying ReLUSimplex.Admissible p (total mass 1, unit norm a.e. under total variation, and positive Jordan part concentrated on a finite set of cardinality <= p, with unrestricted negative part including diffuse measures) that the iterated ReLUSimplex.signedIntegral of ReLUSimplex.kernel equals the standard Gaussian second moment, is at least ReLUSimplex.simplexEnergy p, and attains equality iff ReLUSimplex.Extremal p holds (which enforces tau = 0 for p <= 2 and allows all tau >= 0 for p >= 3)."
     },
     {
       "id": "C4",
-      "is_main": true,
+      "is_main": false,
       "informal_statement": "In particular any real weights summing to one with at most $p$ positive entries satisfy the bound regardless of the length of the list. Equality is tested on the measure after adding weights at identical directions.",
       "lean_theorem": "ReLUSimplex.list_equality",
       "lean_statement_sha256": "c296aed86d88241774838e7f15592f6aff4a61a23ee2f190b3bc7565b33bd280",
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "required",
-      "nonvacuous_witness": "ReLUSimplex.Sanity.list_equality_nonvacuous"
+      "nonvacuous_witness": "ReLUSimplex.Sanity.list_equality_nonvacuous",
+      "justification": "ReLUSimplex.list_equality proves that for all p >= 1, d >= 1, arbitrary finite list length n, unit directions v, and real weights x summing to 1 with at most p strictly positive entries, ReLUSimplex.energy v x = ReLUSimplex.simplexEnergy p holds iff ReLUSimplex.Extremal p (ReLUSimplex.atoms v x), where ReLUSimplex.atoms automatically sums weights at coincident directions."
     },
     {
       "id": "C5",
-      "is_main": true,
+      "is_main": false,
       "informal_statement": "For p,d ≥ 1, simplex existence and attainment of E_p by a mass-one signed sphere measure with at most p positive sites are each equivalent to d ≥ p − 1.",
       "lean_theorem": "ReLUSimplex.attainment",
       "lean_statement_sha256": "acf92a195ebdc5b40dbab3a04a298d132b9b6de553e1ba3d89a53a6c10827132",
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "required",
-      "nonvacuous_witness": "ReLUSimplex.Sanity.attainment_nonvacuous"
+      "nonvacuous_witness": "ReLUSimplex.Sanity.attainment_nonvacuous",
+      "justification": "ReLUSimplex.attainment proves for all p >= 1 and d >= 1 both that a p-tuple satisfying ReLUSimplex.Simplex exists iff p - 1 <= d and that a signed measure satisfying ReLUSimplex.Admissible p with kernel energy equal to ReLUSimplex.simplexEnergy p exists iff p - 1 <= d."
     },
     {
       "id": "C6",
-      "is_main": true,
+      "is_main": false,
       "informal_statement": "The constants $E_p$ decrease strictly.",
       "lean_theorem": "ReLUSimplex.strict_decrease",
       "lean_statement_sha256": "e3621d754c678ca01446dfed13890a6425975e22da38286f0b8a37593fca246e",
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "required",
-      "nonvacuous_witness": "ReLUSimplex.Sanity.strict_decrease_nonvacuous"
+      "nonvacuous_witness": "ReLUSimplex.Sanity.strict_decrease_nonvacuous",
+      "justification": "ReLUSimplex.strict_decrease proves ReLUSimplex.simplexEnergy q < ReLUSimplex.simplexEnergy p for all natural numbers p and q with 1 <= p and p < q."
     },
     {
       "id": "C7",
@@ -98,7 +104,8 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "required",
-      "nonvacuous_witness": "ReLUSimplex.Sanity.frame_objective_nonvacuous"
+      "nonvacuous_witness": "ReLUSimplex.Sanity.frame_objective_nonvacuous",
+      "justification": "ReLUSimplex.frame_objective proves for all M >= 2, d >= 1, and every ordered M-tuple of unit vectors v (including singular Gram matrices G) that a unique Moore-Penrose pseudoinverse satisfying ReLUSimplex.Penrose G H exists, its entry sum R is strictly positive, R^(-1) is the attained minimum of ReLUSimplex.energy v x over real vectors x summing to 1, R <= (ReLUSimplex.simplexEnergy M)^(-1) with equality iff ReLUSimplex.Simplex v, strict inequality whenever d < M - 1, and uniqueness of the uniform minimizer x_i = 1 / M on every simplex. Existence for d >= M - 1 is supplied by ReLUSimplex.attainment."
     },
     {
       "id": "C8",
@@ -109,27 +116,30 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "required",
-      "nonvacuous_witness": "ReLUSimplex.Sanity.clipped_optimum_nonvacuous"
+      "nonvacuous_witness": "ReLUSimplex.Sanity.clipped_optimum_nonvacuous",
+      "justification": "ReLUSimplex.clipped_optimum proves for all M >= 2, 1 <= p <= M, d >= 1 with p - 1 <= d, real C and mu != 0, and B : ENNReal (covering B = 0, finite B > 0, and B = top) that the optimal value with z_0 = ReLUSimplex.clippedMean M p mu B is attained by a feasible pair under ReLUSimplex.InBox B and the sign count 0 < mu * b i <= p, bounds ReLUSimplex.limitLoss C mu v b below for all feasible pairs, characterizes equality for both B = 0 (all unit directions tie) and B > 0 (z = z_0, z != 0, and ReLUSimplex.Extremal p on the normalized ReLUSimplex.atoms measure), and proves for p = M and 0 < B that equality holds iff ReLUSimplex.Simplex v and b_i = z_0 for all i."
     },
     {
       "id": "C9",
       "is_main": true,
-      "informal_statement": "> 1. For all $M$-simplices $U,U'$, all finite $B\\ge0$ and the same $b\\in[-B,B]^M$,\n> $$\n> |L(U,b)-L(U',b)|\\le C AB\\left(\\frac{\\sigma_W^2}d+\\frac{t(1+\\sigma_W)}{\\sqrt N}\\right).\n> $$\n> The same bound holds for the absolute difference of minima over that same box. This gives the orientation clause at the scale and confidence of (21). [Theorem context: For 2 ≤ M < N, d ≥ M − 1, A, σ, t > 0, i.i.d. target directions from a centered law on the unit sphere whose projections on unit vectors have subgaussian norm at most σ/√d, and i.i.d. target weights that are independent of the directions, have mean μ ≠ 0 and are at most A in absolute value almost surely, one event of probability at least 1 − 3exp(−t²/2) − exp(−d) carries all bounds, with one numerical constant C. For finite B ≥ 0 two simplices with the same coefficients in [−B,B] have losses, and attained box minima, within C·A·B·(σ²/d + t(1+σ)/√N). For every B in [0,∞] the loss of a simplex with the clipped mean as each coefficient exceeds the infimum over the box by an amount between 0 and C·A²·(σ²(1/d+1/N) + t²/N), over all unit lists for M ≥ 3 and over antipodal pairs for M = 2. For M = 2 and all unit pairs the upper bound has the extra term C·A²·(t/√N)^(3/2).]",
+      "informal_statement": "1. For all $M$-simplices $U,U'$, all finite $B\\ge0$ and the same $b\\in[-B,B]^M$,\n> $$\n> |L(U,b)-L(U',b)|\\le C AB\\left(\\frac{\\sigma_W^2}d+\\frac{t(1+\\sigma_W)}{\\sqrt N}\\right).\n> $$\n> The same bound holds for the absolute difference of minima over that same box. This gives the orientation clause at the scale and confidence of (21). [Theorem context: For 2 ≤ M < N, d ≥ M − 1, A, σ, t > 0, i.i.d. target directions from a centered law on the unit sphere whose projections on unit vectors have subgaussian norm at most σ/√d, and i.i.d. target weights that are independent of the directions, have mean μ ≠ 0 and are at most A in absolute value almost surely, one event of probability at least 1 − 3exp(−t²/2) − exp(−d) carries all bounds, with one numerical constant C. For finite B ≥ 0 two simplices with the same coefficients in [−B,B] have losses, and attained box minima, within C·A·B·(σ²/d + t(1+σ)/√N). For every B in [0,∞] the loss of a simplex with the clipped mean as each coefficient exceeds the infimum over the box by an amount between 0 and C·A²·(σ²(1/d+1/N) + t²/N), over all unit lists for M ≥ 3 and over antipodal pairs for M = 2. For M = 2 and all unit pairs the upper bound has the extra term C·A²·(t/√N)^(3/2).]",
       "lean_theorem": "ReLUSimplex.finite_targets",
       "lean_statement_sha256": "7c4c989e811ba23b2d805e700f2b826bb69830f42798cf05a7be4b166f9792e9",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "witness_coverage": "inapplicable"
+      "witness_coverage": "inapplicable",
+      "justification": "ReLUSimplex.finite_targets establishes a single universal constant C > 0 and a common measurable event of product-measure probability at least 1 - 3 * exp(-t^2 / 2) - exp(-d) under ReLUSimplex.DirectionLaw W sigma and bounded independent weight law P on which, for all M-simplices u, u' and all finite B >= 0, both |ReLUSimplex.loss w a u b - ReLUSimplex.loss w a u' b| for every b in [-B, B]^M and the difference of attained box minima (IsLeast) are bounded by C * A * B * (sigma^2 / d + t * (1 + sigma) / sqrt N). The supporting theorem ReLUSimplex.source_confidence verifies that the confidence dominates 1 - 4 * exp(-t^2 / 16) - 2 * exp(-d). Outer-binder witness coverage is inapplicable because the theorem starts with an existential quantifier; ReLUSimplex.Sanity.finite_targets_nonvacuous additionally witnesses all inner universal hypotheses."
     },
     {
       "id": "C10",
       "is_main": true,
-      "informal_statement": "> 2. For all $M$-simplices $U$ and $0\\le B\\le\\infty$, use $z_M$ from Corollary 2 with this $B$. Let $\\mathcal V$ be **all** ordered $M$-tuples of directions if $M\\ge3$, and all ordered antipodal pairs if $M=2$. Then\n> $$\n> 0\\le L(U,z_M\\mathbf1)-\\inf_{V\\in\\mathcal V,\\ |b_i|\\le B} L(V,b)\n> \\le C A^2\\left[\\sigma_W^2\\left(\\frac1d+\\frac1N\\right)+\\frac{t^2}{N}\\right].\n> $$\n> This includes reoptimization over unrestricted real coefficients when $B=\\infty$.\n>\n> 3. For $M=2$ the estimate in part 2 extends to **all** ordered pairs, with the additional term $C A^2(t/\\sqrt N)^{3/2}$ on the right. [Theorem context: For 2 ≤ M < N, d ≥ M − 1, A, σ, t > 0, i.i.d. target directions from a centered law on the unit sphere whose projections on unit vectors have subgaussian norm at most σ/√d, and i.i.d. target weights that are independent of the directions, have mean μ ≠ 0 and are at most A in absolute value almost surely, one event of probability at least 1 − 3exp(−t²/2) − exp(−d) carries all bounds, with one numerical constant C. For finite B ≥ 0 two simplices with the same coefficients in [−B,B] have losses, and attained box minima, within C·A·B·(σ²/d + t(1+σ)/√N). For every B in [0,∞] the loss of a simplex with the clipped mean as each coefficient exceeds the infimum over the box by an amount between 0 and C·A²·(σ²(1/d+1/N) + t²/N), over all unit lists for M ≥ 3 and over antipodal pairs for M = 2. For M = 2 and all unit pairs the upper bound has the extra term C·A²·(t/√N)^(3/2).]",
+      "informal_statement": "2. For all $M$-simplices $U$ and $0\\le B\\le\\infty$, use $z_M$ from Corollary 2 with this $B$. Let $\\mathcal V$ be **all** ordered $M$-tuples of directions if $M\\ge3$, and all ordered antipodal pairs if $M=2$. Then\n> $$\n> 0\\le L(U,z_M\\mathbf1)-\\inf_{V\\in\\mathcal V,\\ |b_i|\\le B} L(V,b)\n> \\le C A^2\\left[\\sigma_W^2\\left(\\frac1d+\\frac1N\\right)+\\frac{t^2}{N}\\right].\n> $$\n> This includes reoptimization over unrestricted real coefficients when $B=\\infty$.\n>\n> 3. For $M=2$ the estimate in part 2 extends to **all** ordered pairs, with the additional term $C A^2(t/\\sqrt N)^{3/2}$ on the right. [Theorem context: For 2 ≤ M < N, d ≥ M − 1, A, σ, t > 0, i.i.d. target directions from a centered law on the unit sphere whose projections on unit vectors have subgaussian norm at most σ/√d, and i.i.d. target weights that are independent of the directions, have mean μ ≠ 0 and are at most A in absolute value almost surely, one event of probability at least 1 − 3exp(−t²/2) − exp(−d) carries all bounds, with one numerical constant C. For finite B ≥ 0 two simplices with the same coefficients in [−B,B] have losses, and attained box minima, within C·A·B·(σ²/d + t(1+σ)/√N). For every B in [0,∞] the loss of a simplex with the clipped mean as each coefficient exceeds the infimum over the box by an amount between 0 and C·A²·(σ²(1/d+1/N) + t²/N), over all unit lists for M ≥ 3 and over antipodal pairs for M = 2. For M = 2 and all unit pairs the upper bound has the extra term C·A²·(t/√N)^(3/2).]",
       "lean_theorem": "ReLUSimplex.finite_targets",
       "lean_statement_sha256": "7c4c989e811ba23b2d805e700f2b826bb69830f42798cf05a7be4b166f9792e9",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "witness_coverage": "inapplicable"
+      "witness_coverage": "inapplicable",
+      "justification": "On the same measurable event and with the same universal constant C > 0 as C9, ReLUSimplex.finite_targets proves for every M-simplex u and every B : ENNReal (including B = top for unrestricted real coefficients) that the gap between ReLUSimplex.loss w a u (fun _ => ReLUSimplex.clippedMean M M mu B) and ReLUSimplex.bestLoss M w a B (decide (M = 2)) is nonnegative and at most C * A^2 * (sigma^2 * (1 / d + 1 / N) + t^2 / N), and when M = 2 the gap against ReLUSimplex.bestLoss M w a B false (over all ordered unit pairs) is nonnegative and adds at most C * A^2 * (t / sqrt N)^(3 / 2). Outer-binder witness coverage is inapplicable because the theorem starts with an existential quantifier; ReLUSimplex.Sanity.finite_targets_nonvacuous additionally witnesses all inner universal hypotheses."
     },
     {
       "id": "C11",
@@ -140,321 +150,322 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "required",
-      "nonvacuous_witness": "ReLUSimplex.Sanity.sharp_rates_nonvacuous"
-    }
-  ],
-  "footgun_signoffs": [
-    {
-      "declaration": "ReLUSimplex.DirectionLaw",
-      "kind": "division_operator",
-      "justification": "Division by q^2 is guarded by 0 < q inside the set comprehension; division by Real.sqrt d is guarded by 1 <= d (from M - 1 <= d with 2 <= M in finite_targets and 2 * M <= d in sharp_rates), so both denominators are strictly positive."
-    },
-    {
-      "declaration": "ReLUSimplex.DirectionLaw",
-      "kind": "junk_value_api",
-      "justification": "Bochner integrals are over probability measure W concentrated on the unit sphere (‖w‖ = 1 a.e.), where w and exp(<u, w>^2 / q^2) are bounded continuous and hence integrable (proved in Directions.lean). For sInf, q = 2 lies in the set for every unit vector u, so the set is nonempty and bounded below by 0. Real.sqrt d is applied to natural d >= 1."
-    },
-    {
-      "declaration": "ReLUSimplex.Extremal",
-      "kind": "division_operator",
-      "justification": "Inversion (p : R)^-1 is always evaluated under 1 <= p in signed_bound, list_equality, and clipped_optimum, so p != 0."
-    },
-    {
-      "declaration": "ReLUSimplex.Extremal",
-      "kind": "nat_truncating_sub",
-      "justification": "Static false positive: the minus operator in Extremal is SignedMeasure subtraction, not Nat truncating subtraction."
-    },
-    {
-      "declaration": "ReLUSimplex.InBox",
-      "kind": "junk_value_api",
-      "justification": "The disjunction B = top or (forall i, |b i| <= B.toReal) short-circuits when B = infinity, so B.toReal is only evaluated on finite B where ENNReal.toReal is exact."
-    },
-    {
-      "declaration": "ReLUSimplex.Simplex",
-      "kind": "division_operator",
-      "justification": "Division by ((p : R) - 1) is guarded by i != j for i, j : Fin p, which is vacuous for p <= 1 and has (p : R) - 1 >= 1 for p >= 2."
-    },
-    {
-      "declaration": "ReLUSimplex.Simplex",
-      "kind": "nat_truncating_sub",
-      "justification": "Static false positive: ((p : R) - 1) is real subtraction, not Nat truncating subtraction."
-    },
-    {
-      "declaration": "ReLUSimplex.attainment",
-      "kind": "nat_truncating_sub",
-      "justification": "Explicit hypothesis hp : 1 <= p guarantees Nat subtraction p - 1 never truncates."
-    },
-    {
-      "declaration": "ReLUSimplex.bestLoss",
-      "kind": "junk_value_api",
-      "justification": "In every caller (finite_targets, sharp_rates), M - 1 <= d guarantees existence of a simplex u and clippedMean/zero lies in InBox B, so the feasible set is nonempty; loss_nonneg bounds the set below by 0, so sInf is genuine."
-    },
-    {
-      "declaration": "ReLUSimplex.clippedMean",
-      "kind": "division_operator",
-      "justification": "2 * Real.pi > 0; simplexEnergy p > 0 for all 1 <= p (simplexEnergy_pos); and M >= 2 in all callers (clipped_optimum, finite_targets, sharp_rates), so all denominators are strictly positive."
-    },
-    {
-      "declaration": "ReLUSimplex.clippedMean",
-      "kind": "junk_value_api",
-      "justification": "The branch `if B = top then y else max (-r) (min r y)` avoids using B.toReal when B = infinity; for finite B, ENNReal.toReal is exact."
-    },
-    {
-      "declaration": "ReLUSimplex.clipped_optimum",
-      "kind": "division_operator",
-      "justification": "2 * Real.pi > 0 and M >= 2; the normalization b i / (M * z) is explicitly guarded by the conjunct z != 0 (and clipped_ne_zero shows z_0 != 0 whenever B > 0 and mu != 0)."
-    },
-    {
-      "declaration": "ReLUSimplex.clipped_optimum",
-      "kind": "nat_truncating_sub",
-      "justification": "Explicit hypothesis hp : 1 <= p guarantees Nat subtraction p - 1 in p - 1 <= d never truncates."
-    },
-    {
-      "declaration": "ReLUSimplex.finite_targets",
-      "kind": "division_operator",
-      "justification": "Hypotheses 2 <= M, M < N, and M - 1 <= d imply d >= 1, N >= 3, and Real.sqrt N > 0, so all denominators (2, d, N, Real.sqrt N) are strictly positive."
-    },
-    {
-      "declaration": "ReLUSimplex.finite_targets",
-      "kind": "junk_value_api",
-      "justification": "Real.sqrt N is applied to natural N >= 3. The Bochner integral integral a dP is over probability measure P with |a| <= A a.e., so a is bounded and integrable."
-    },
-    {
-      "declaration": "ReLUSimplex.finite_targets",
-      "kind": "nat_truncating_sub",
-      "justification": "Explicit hypothesis 2 <= M guarantees Nat subtraction M - 1 in M - 1 <= d never truncates."
-    },
-    {
-      "declaration": "ReLUSimplex.frame_objective",
-      "kind": "division_operator",
-      "justification": "Hypotheses 2 <= M and simplexEnergy_pos ensure M > 0 and simplexEnergy M > 0; the theorem itself proves 0 < R, guarding R^-1."
-    },
-    {
-      "declaration": "ReLUSimplex.frame_objective",
-      "kind": "nat_truncating_sub",
-      "justification": "Explicit hypothesis hM : 2 <= M guarantees Nat subtraction M - 1 in d < M - 1 never truncates."
-    },
-    {
-      "declaration": "ReLUSimplex.gaussian_energy",
-      "kind": "junk_value_api",
-      "justification": "Bochner integrability of (sum_i x_i max(<v_i, X>, 0))^2 under stdGaussian is proved via relu_product_integrable and gaussian_energy."
-    },
-    {
-      "declaration": "ReLUSimplex.gaussian_kernel",
-      "kind": "junk_value_api",
-      "justification": "Bochner integrability of max(<u, X>, 0) * max(<v, X>, 0) under stdGaussian is proved in relu_product_integrable (Gaussian.lean)."
-    },
-    {
-      "declaration": "ReLUSimplex.kernel",
-      "kind": "division_operator",
-      "justification": "Denominator 2 * Real.pi is strictly positive."
-    },
-    {
-      "declaration": "ReLUSimplex.kernel",
-      "kind": "junk_value_api",
-      "justification": "kernel is only evaluated at inner products of unit vectors (or scaled by r in (0, 1]), where t in [-1, 1] and 1 - t^2 >= 0, so Real.sqrt never hits its negative-argument junk branch."
-    },
-    {
-      "declaration": "ReLUSimplex.limitLoss",
-      "kind": "division_operator",
-      "justification": "2 * Real.pi > 0 and M >= 2 in clipped_optimum (M >= 1 in limit_min_norm), so all denominators are strictly positive."
-    },
-    {
-      "declaration": "ReLUSimplex.limitLoss",
-      "kind": "nat_truncating_sub",
-      "justification": "Static false positive: subtraction in limitLoss is on R, not Nat."
-    },
-    {
-      "declaration": "ReLUSimplex.loss",
-      "kind": "division_operator",
-      "justification": "In all theorems (finite_targets, sharp_rates, realized_min_norm), M >= 1 and N >= 1 (specifically 2 <= M < N), so denominators N and M are strictly positive."
-    },
-    {
-      "declaration": "ReLUSimplex.loss",
-      "kind": "junk_value_api",
-      "justification": "The squared difference of finite linear combinations of ReLU features is proved L^1-integrable under stdGaussian via output_mem and loss_expand (Network.lean)."
-    },
-    {
-      "declaration": "ReLUSimplex.loss",
-      "kind": "nat_truncating_sub",
-      "justification": "Static false positive: subtraction in loss is on R, not Nat."
-    },
-    {
-      "declaration": "ReLUSimplex.positive_weights",
-      "kind": "division_operator",
-      "justification": "Hypothesis hp : 1 <= p guards (p : R)^-1; the inner-product condition is guarded by i != j on Fin n (with n = p), which is vacuous for p = 1 and has (p : R) - 1 >= 1 for p >= 2."
-    },
-    {
-      "declaration": "ReLUSimplex.positive_weights",
-      "kind": "nat_truncating_sub",
-      "justification": "Static false positive: ((p : R) - 1) is real subtraction, not Nat."
-    },
-    {
-      "declaration": "ReLUSimplex.sharp_rates",
-      "kind": "division_operator",
-      "justification": "Hypotheses 2 <= M, M < N, and 2 * M <= d imply d >= 4 and N >= 3, so all denominators (200, d, N, 4) are strictly positive."
-    },
-    {
-      "declaration": "ReLUSimplex.sharp_rates",
-      "kind": "nat_truncating_sub",
-      "justification": "Static false positive: all subtractions in sharp_rates are on R, not Nat."
-    },
-    {
-      "declaration": "ReLUSimplex.signedIntegral",
-      "kind": "junk_value_api",
-      "justification": "Under Admissible p nu, both Jordan parts posPart and negPart are finite measures concentrated on the unit sphere; kernel_integrable, relu_norm_le, and feature_memLp prove genuine Bochner integrability of every integrand evaluated through signedIntegral."
-    },
-    {
-      "declaration": "ReLUSimplex.signed_bound",
-      "kind": "junk_value_api",
-      "justification": "Integrability of the ReLU feature and its square under stdGaussian and of the kernel under the Jordan parts of any Admissible measure is proved in SignedGaussian.lean (relu_norm_le, feature_memLp, kernel_integrable, signed_gaussian)."
-    },
-    {
-      "declaration": "ReLUSimplex.simplexEnergy",
-      "kind": "division_operator",
-      "justification": "The branch `if p = 1 then 1 / 2` handles p = 1 directly; for p >= 2 (all callers assume 1 <= p), both (p : R) - 1 >= 1 and (p : R) >= 2 are strictly positive."
-    },
-    {
-      "declaration": "ReLUSimplex.simplexEnergy",
-      "kind": "nat_truncating_sub",
-      "justification": "Static false positive: ((p : R) - 1) is real subtraction, not Nat."
+      "nonvacuous_witness": "ReLUSimplex.Sanity.sharp_rates_nonvacuous",
+      "justification": "ReLUSimplex.sharp_rates proves with explicit universal constant 1 / 200 for all even d >= 2 * M and 2 <= M < N that there exist a direction law W satisfying ReLUSimplex.DirectionLaw W 4 supported on a finite set S with W S = 1 and a fixed M-simplex u such that, with constant unit target weights a = 1 (corresponding to the point-mass law at 1 with A = mu_a = 1), for every sample in S^N and every B : ENNReal with 1 <= B (including B = top), the clipped constant vector lies in ReLUSimplex.InBox B and both an orientation change to another simplex v and the infimum ReLUSimplex.bestLoss M w a B (decide (M = 2)) achieve loss reduction at least (1 / 200) * (1 / d + 1 / N); and when M = 2, there is a measurable event of product-measure probability at least 1 - 16 / d on which for every B >= 1 the gap against ReLUSimplex.bestLoss M w a B false is at least (1 / 200) * (1 / d + N^(-(3 / 4))). The asymptotic dominance of N^(-(3 / 4)) over 1 / d + 1 / N along d >= N -> infinity is additionally formalized by the supporting theorem ReLUSimplex.extra_term."
     }
   ],
   "domain_model_checks": [
     {
       "decl": "ReLUSimplex.energy",
       "discipline": "stat-ml",
-      "canonical_reference": "Defined by this work in Section 1 (quadratic form x^T G x of the ReLU Gram matrix in Amani, Bombari, Mondelli, Pukdee, and Rini, 'Sharp asymptotics on the compression of two-layer neural networks', arXiv:2205.08199v4, Section V, eq. (30)).",
+      "canonical_reference": "Defined by this work (§1–§2) as the finite quadratic form of the ReLU kernel of Mohammad Hossein Amani, Simone Bombari, Marco Mondelli, Rattana Pukdee and Stefano Rini, Sharp asymptotics on the compression of two-layer neural networks, arXiv:2205.08199v4, (4a), (8), and (9).",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact double sum sum_{i,j} x_i x_j g(<v_i, v_j>) including diagonal terms, for arbitrary finite lists and arbitrary real weights."
+      "notes": "Computes the full finite double sum over i, j in Fin n of x i * x j * ReLUSimplex.kernel (inner (v i) (v j)), including diagonal terms. The definition itself assumes nothing about n, d, vector norms, or weights x (for n = 0 the empty sum is 0, and v is not constrained to unit vectors). Unit-norm and weight hypotheses are imposed by ReLUSimplex.gaussian_energy, ReLUSimplex.positive_weights, ReLUSimplex.list_equality, and ReLUSimplex.frame_objective."
     },
     {
       "decl": "ReLUSimplex.kernel",
       "discipline": "stat-ml",
-      "canonical_reference": "Youngmin Cho and Lawrence K. Saul, 'Kernel Methods for Deep Learning', Advances in Neural Information Processing Systems (NeurIPS) 22 (2009), Section 2 (first-order arc-cosine kernel); Mohammad Hossein Amani, Simone Bombari, Marco Mondelli, Rattana Pukdee, and Stefano Rini, 'Sharp asymptotics on the compression of two-layer neural networks', arXiv:2205.08199v4 (2022), eqs. (4a), (8)-(9); stated in Section 1 of this write-up.",
+      "canonical_reference": "Mohammad Hossein Amani, Simone Bombari, Marco Mondelli, Rattana Pukdee and Stefano Rini, Sharp asymptotics on the compression of two-layer neural networks, arXiv:2205.08199v4, (4a), (8), and (9); stated in §1 of this work.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact closed-form Gaussian ReLU correlation kernel g(t) = (sqrt(1 - t^2) + t*(pi - arccos t)) / (2*pi); matches the published arc-cosine kernel with zero domain narrowing."
+      "notes": "Evaluates (Real.sqrt (1 - t ^ 2) + t * (Real.pi - Real.arccos t)) / (2 * Real.pi) for an arbitrary real number t. The definition itself does not restrict t to [-1, 1]; for |t| > 1, Lean's Real.sqrt (1 - t ^ 2) returns 0 and Real.arccos t evaluates via Mathlib's totalized definition. Unit-norm hypotheses ensuring inner products lie in [-1, 1] are imposed by ReLUSimplex.gaussian_kernel, ReLUSimplex.gaussian_energy, ReLUSimplex.signed_bound, ReLUSimplex.positive_weights, ReLUSimplex.list_equality, and ReLUSimplex.frame_objective."
     },
     {
       "decl": "ReLUSimplex.simplexEnergy",
       "discipline": "stat-ml",
-      "canonical_reference": "Defined by this work in Section 1 (and matching the reciprocal of the candidate ETF value in Amani, Bombari, Mondelli, Pukdee, and Rini, 'Sharp asymptotics on the compression of two-layer neural networks', arXiv:2205.08199v4, Section V, Lemma 5, for p >= 2).",
+      "canonical_reference": "Defined by this work (§1), extending the candidate simplex value of Mohammad Hossein Amani, Simone Bombari, Marco Mondelli, Rattana Pukdee and Stefano Rini, Sharp asymptotics on the compression of two-layer neural networks, arXiv:2205.08199v4, §V, Lemma 5.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact energy E_p of a uniform p-simplex (1/2 for p = 1, (g(1) + (p - 1)*g(-1/(p - 1)))/p for p >= 2); no narrowing restrictions."
+      "notes": "Returns 1 / 2 when p = 1 and (ReLUSimplex.kernel 1 + ((p : Real) - 1) * ReLUSimplex.kernel (-1 / ((p : Real) - 1))) / (p : Real) otherwise. The definition itself assumes nothing about p : Nat; at p = 0, Lean's real division by 0 evaluates the quotient to 0. The hypothesis 1 <= p is imposed by ReLUSimplex.positive_weights, ReLUSimplex.signed_bound, ReLUSimplex.list_equality, ReLUSimplex.attainment, ReLUSimplex.strict_decrease, and ReLUSimplex.clipped_optimum, and 2 <= M is imposed by ReLUSimplex.frame_objective."
     },
     {
       "decl": "ReLUSimplex.Extremal",
       "discipline": "stat-ml",
-      "canonical_reference": "Defined by this work in Section 1 (Theorem 1 equality characterization).",
+      "canonical_reference": "Defined by this work (§1, Theorem 1).",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact characterization of all equality measures in Theorem 1: unit point mass for p = 1, uniform antipodal pair for p = 2 (tau = 0 forced), and (1 + tau) omega_U - tau omega_{-U} (tau >= 0) for p >= 3."
+      "notes": "Asserts that a signed measure nu equals (1 + tau) • ReLUSimplex.atoms u (fun _ => (p : Real)^(-1)) - tau • ReLUSimplex.atoms (fun i => -u i) (fun _ => (p : Real)^(-1)) for some u satisfying ReLUSimplex.Simplex u and some real tau >= 0 with p <= 2 -> tau = 0. The definition itself assumes nothing about p or d; at p = 0, Lean's real inverse 0^(-1) = 0 and the empty sum over Fin 0 make ReLUSimplex.Extremal 0 0 true. The hypotheses 1 <= p and 1 <= d are imposed by ReLUSimplex.signed_bound, ReLUSimplex.list_equality, and ReLUSimplex.clipped_optimum."
     },
     {
       "decl": "ReLUSimplex.atoms",
       "discipline": "stat-ml",
-      "canonical_reference": "Defined by this work in Section 1 (Theorem 1 and finite-list specialization).",
+      "canonical_reference": "Folland, Real Analysis, §1.3 and §3.1 (Dirac point masses and finite signed measures); stated in §1–§2 of this work.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact finite signed linear combination of Dirac point masses sum_i x_i delta_{v_i}, automatically combining weights at repeated directions."
+      "notes": "Forms the finite signed Borel measure sum over i in Fin n of x i • (MeasureTheory.Measure.dirac (v i)).toSignedMeasure on EuclideanSpace Real (Fin d). Coincident vectors in v automatically combine their weights in the sum; at n = 0 the result is the zero signed measure. The definition itself assumes no unit-norm, total-mass, or positive-entry constraints on v or x; those are imposed by ReLUSimplex.list_equality and ReLUSimplex.clipped_optimum."
     },
     {
       "decl": "ReLUSimplex.Simplex",
       "discipline": "stat-ml",
-      "canonical_reference": "Henry Cohn and Abhinav Kumar, 'Universally optimal distribution of points on spheres', Journal of the American Mathematical Society 20(1) (2007), pp. 99-148; Mohammad Hossein Amani, Simone Bombari, Marco Mondelli, Rattana Pukdee, and Stefano Rini, 'Sharp asymptotics on the compression of two-layer neural networks', arXiv:2205.08199v4 (2022), Section V (equiangular tight frame / centered regular simplex); stated in Section 1 of this write-up.",
+      "canonical_reference": "Mohammad Hossein Amani, Simone Bombari, Marco Mondelli, Rattana Pukdee and Stefano Rini, Sharp asymptotics on the compression of two-layer neural networks, arXiv:2205.08199v4, §V, p. 5 (equiangular tight frame condition); stated in §1 of this work.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact unit-norm and pairwise inner-product condition <u_i, u_j> = -1/(p - 1) for i != j (vacuous for p = 1, antipodal pair for p = 2, centered regular simplex for p >= 3)."
+      "notes": "Asserts that every vector u i has norm 1 and that for all distinct indices i != j in Fin p, inner (u i) (u j) = -1 / ((p : Real) - 1). The definition itself assumes nothing about p or d; for p = 0 both quantifiers over Fin 0 hold vacuously, and for p = 1 the off-diagonal condition i != j is vacuous so any single unit vector qualifies without dividing by 0. The theorems ReLUSimplex.attainment, ReLUSimplex.frame_objective, ReLUSimplex.clipped_optimum, ReLUSimplex.finite_targets, and ReLUSimplex.sharp_rates impose 1 <= p (or 2 <= M) and 1 <= d (directly or via M - 1 <= d or 2 * M <= d)."
     },
     {
       "decl": "ReLUSimplex.signedIntegral",
       "discipline": "stat-ml",
-      "canonical_reference": "Gerald B. Folland, 'Real Analysis: Modern Techniques and Their Applications', 2nd ed., Wiley (1999), Section 3.1 (integration with respect to a signed measure via its Jordan decomposition); used in Section 1 (Theorem 1) of this write-up.",
+      "canonical_reference": "Folland, Real Analysis, §3.1 (Jordan decomposition and integration against a signed measure); stated in §1 (Theorem 1) of this work.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact Jordan-decomposition integral int f d(nu^+) - int f d(nu^-), with genuine Bochner integrability proved for all integrands used in the theorems."
+      "notes": "Computes the difference of Bochner integrals of f against nu.toJordanDecomposition.posPart and nu.toJordanDecomposition.negPart on EuclideanSpace Real (Fin d). The definition itself assumes no integrability hypothesis on f or support condition on nu; in Lean, either Bochner integral returns 0 if f is not integrable with respect to that Jordan part. Integrability for sphere-supported signed measures is proved in ReLUSimplex.signed_bound and ReLUSimplex.signed_gaussian."
     },
     {
       "decl": "ReLUSimplex.Admissible",
       "discipline": "stat-ml",
-      "canonical_reference": "Defined by this work in Section 1 (Theorem 1), using the standard Jordan decomposition of finite signed Borel measures (Gerald B. Folland, 'Real Analysis: Modern Techniques and Their Applications', 2nd ed., Wiley, 1999, Section 3.1).",
+      "canonical_reference": "Defined by this work (§1, Theorem 1).",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact class of finite real signed Borel measures on R^d of total mass 1 whose total variation is concentrated on S^{d-1} and whose positive Jordan part is carried by at most p points, with arbitrary (including diffuse) negative part."
+      "notes": "Asserts for a finite signed Borel measure nu on EuclideanSpace Real (Fin d) that nu Set.univ = 1, norm v = 1 holds almost everywhere under nu.totalVariation, and there exists a finite set S of cardinality at most p such that v in S holds almost everywhere under nu.toJordanDecomposition.posPart, placing no finiteness or discreteness restriction on the negative part. The definition itself assumes nothing about p or d (at p = 0, S must be empty and the positive part vanishes, making total mass 1 impossible). The theorems ReLUSimplex.signed_bound and ReLUSimplex.attainment impose 1 <= p and 1 <= d."
     },
     {
       "decl": "ReLUSimplex.Penrose",
       "discipline": "stat-ml",
-      "canonical_reference": "Roger Penrose, 'A generalized inverse for matrices', Mathematical Proceedings of the Cambridge Philosophical Society 51(3) (1955), pp. 406-413; used in Amani, Bombari, Mondelli, Pukdee, and Rini, 'Sharp asymptotics on the compression of two-layer neural networks', arXiv:2205.08199v4 (2022), eq. (30) in Section IV, the objective of the conjecture in Section V.",
+      "canonical_reference": "Penrose, A generalized inverse for matrices, Proc. Cambridge Philos. Soc. 51 (1955), 406–413, §1, Theorem 1; stated in §2 (Corollary 2) of this work.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact four Moore-Penrose equations GHG = G, HGH = H, (GH)^T = GH, (HG)^T = HG for arbitrary real M x M matrices, including singular Gram matrices."
+      "notes": "Asserts the four real Moore-Penrose matrix equations G * H * G = G, H * G * H = H, (G * H).transpose = G * H, and (H * G).transpose = H * G for square real matrices G and H indexed by Fin M. The definition itself assumes nothing about M, symmetry, or invertibility of G. The theorem ReLUSimplex.frame_objective imposes 2 <= M and applies it to the kernel Gram matrix of unit vectors."
     },
     {
       "decl": "ReLUSimplex.limitLoss",
       "discipline": "stat-ml",
-      "canonical_reference": "Mohammad Hossein Amani, Simone Bombari, Marco Mondelli, Rattana Pukdee, and Stefano Rini, 'Sharp asymptotics on the compression of two-layer neural networks', arXiv:2205.08199v4 (2022), eq. (10); stated in Section 2 (Corollary 2) of this write-up.",
+      "canonical_reference": "Mohammad Hossein Amani, Simone Bombari, Marco Mondelli, Rattana Pukdee and Stefano Rini, Sharp asymptotics on the compression of two-layer neural networks, arXiv:2205.08199v4, (10); stated in §2 (Corollary 2) of this work.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact asymptotic compression loss C_W - 2*c*mu_a*z + M^-2 b^T G b with c = 1/(2*pi) and z = (1/M) sum_i b_i."
+      "notes": "Evaluates C - 2 * (1 / (2 * Real.pi)) * mu * ((sum i, b i) / (M : Real)) + ReLUSimplex.energy v b / (M : Real) ^ 2. The definition itself assumes nothing about M, d, C, mu, vector norms v, or coefficients b; at M = 0, Lean's real division by 0 makes both quotients 0 so the expression evaluates to C. The theorem ReLUSimplex.clipped_optimum imposes 2 <= M, 1 <= d, mu != 0, and unit-norm v."
     },
     {
       "decl": "ReLUSimplex.clippedMean",
       "discipline": "stat-ml",
-      "canonical_reference": "Defined by this work in Section 2 (Corollary 2, clipped optimal mean z_p).",
+      "canonical_reference": "Defined by this work (§2, Corollary 2).",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact nearest-point clipping of (1/(2*pi))*mu / simplexEnergy p to [-p*B/M, p*B/M], returning the unclipped optimum when B = infinity."
+      "notes": "Sets y = (1 / (2 * Real.pi)) * mu / ReLUSimplex.simplexEnergy p and r = (p : Real) * B.toReal / (M : Real), returning y when B = top and max (-r) (min r y) otherwise. The definition itself assumes nothing about M, p, mu, or B; if p = 0 or M = 0, Lean's real division by 0 evaluates y or r to 0, while the B = top branch avoids using top.toReal = 0. The theorems ReLUSimplex.clipped_optimum, ReLUSimplex.finite_targets, and ReLUSimplex.sharp_rates impose 2 <= M and 1 <= p (with mu != 0 in ReLUSimplex.clipped_optimum and ReLUSimplex.finite_targets, and mu = 1 in ReLUSimplex.sharp_rates)."
     },
     {
       "decl": "ReLUSimplex.InBox",
       "discipline": "stat-ml",
-      "canonical_reference": "Mohammad Hossein Amani, Simone Bombari, Marco Mondelli, Rattana Pukdee, and Stefano Rini, 'Sharp asymptotics on the compression of two-layer neural networks', arXiv:2205.08199v4 (2022), Assumption (A-b) (bounded second-layer weights); generalized to B in [0, infinity] by this work.",
+      "canonical_reference": "Defined by this work (§2, Corollary 2, and §3, Theorem 3), extending the box constraint (A-b) of Mohammad Hossein Amani, Simone Bombari, Marco Mondelli, Rattana Pukdee and Stefano Rini, Sharp asymptotics on the compression of two-layer neural networks, arXiv:2205.08199v4, with B = infinity.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact symmetric box constraint |b_i| <= B for finite B >= 0, with B = infinity removing the box constraint cleanly. The definition of bestLoss requires this constraint, so every statement about bestLoss uses it too."
+      "notes": "Asserts B = top or (forall i : Fin M, |b i| <= B.toReal) for B : ENNReal and b : Fin M -> Real. The definition itself assumes nothing about M or B; when B = top the left disjunct holds for all b without inspecting top.toReal = 0, and when B = 0 it requires b i = 0 for every i in Fin M."
     },
     {
       "decl": "ReLUSimplex.bestLoss",
       "discipline": "stat-ml",
-      "canonical_reference": "Defined by this work in Section 3 (Theorem 3 Parts 2-3 and Sharpness of the rates), formalizing the infimal realized compression loss of Amani, Bombari, Mondelli, Pukdee, and Rini, 'Sharp asymptotics on the compression of two-layer neural networks', arXiv:2205.08199v4 (2022), eq. (5).",
+      "canonical_reference": "Defined by this work (§3, Theorem 3).",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact infimum of realized loss over unit M-tuples (optionally restricted to simplices via onlySimplex = true for the M = 2 antipodal benchmark) and InBox B b (including B = infinity)."
+      "notes": "Takes the real infimum sInf of ReLUSimplex.loss w a v b over all v : Fin M -> EuclideanSpace Real (Fin d) and b : Fin M -> Real satisfying norm (v i) = 1 for all i, (onlySimplex = true -> ReLUSimplex.Simplex v), and ReLUSimplex.InBox B b. The definition itself assumes nothing about N, d, M, w, a, or B; if the feasible set is empty (for example when d = 0 and M >= 1, or when onlySimplex = true and M - 1 > d), Lean's sInf on an empty set of reals returns 0. Nonemptiness and lower boundedness by 0 hold under the hypotheses of ReLUSimplex.finite_targets and ReLUSimplex.sharp_rates."
     },
     {
       "decl": "ReLUSimplex.loss",
       "discipline": "stat-ml",
-      "canonical_reference": "Mohammad Hossein Amani, Simone Bombari, Marco Mondelli, Rattana Pukdee, and Stefano Rini, 'Sharp asymptotics on the compression of two-layer neural networks', arXiv:2205.08199v4 (2022), Section II, eq. (5); stated in Section 3 (Theorem 3) of this write-up.",
+      "canonical_reference": "Mohammad Hossein Amani, Simone Bombari, Marco Mondelli, Rattana Pukdee and Stefano Rini, Sharp asymptotics on the compression of two-layer neural networks, arXiv:2205.08199v4, §II, (5); stated in §3 (Theorem 3) of this work.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact Gaussian L^2 squared compression loss E_{X ~ N(0, I_d)}[(f_W(X) - f_{V,b}(X))^2] between width-normalized two-layer ReLU networks."
+      "notes": "Evaluates the Bochner integral against ProbabilityTheory.stdGaussian (EuclideanSpace Real (Fin d)) of the squared difference between (sum i, a i * max (inner (w i) X) 0) / (N : Real) and (sum i, b i * max (inner (v i) X) 0) / (M : Real). The definition itself assumes nothing about N, M, d, vector norms, or integrability; at N = 0 or M = 0, Lean's real division by 0 makes the corresponding network output 0, and the Bochner integral returns 0 if the integrand were non-integrable. The theorems ReLUSimplex.finite_targets and ReLUSimplex.sharp_rates impose 2 <= M < N and 1 <= d, and ReLUSimplex.output_mem establishes integrability."
     },
     {
       "decl": "ReLUSimplex.DirectionLaw",
       "discipline": "stat-ml",
-      "canonical_reference": "Roman Vershynin, 'High-Dimensional Probability: An Introduction with Applications in Data Science', Cambridge University Press (2018), Section 2.5 (Definition 2.5.6, sub-Gaussian Orlicz psi_2 norm); Mohammad Hossein Amani, Simone Bombari, Marco Mondelli, Rattana Pukdee, and Stefano Rini, 'Sharp asymptotics on the compression of two-layer neural networks', arXiv:2205.08199v4 (2022), Section II (mean-zero sub-Gaussian unit-sphere weight distribution); stated in Section 3 (Theorem 3) of this write-up.",
+      "canonical_reference": "Vershynin, High-Dimensional Probability, §2.5 (Definition 2.5.6, sub-gaussian norm), and Mohammad Hossein Amani, Simone Bombari, Marco Mondelli, Rattana Pukdee and Stefano Rini, Sharp asymptotics on the compression of two-layer neural networks, arXiv:2205.08199v4, §II–§III; stated in §3 (Theorem 3) of this work.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact unit-sphere centered sub-Gaussian direction law: probability measure on R^d with ||w|| = 1 a.e., mean 0, and uniform projection psi_2 norm <= sigma / sqrt(d) across all unit directions."
+      "notes": "Asserts for a measure W on EuclideanSpace Real (Fin d) and real sigma that W Set.univ = 1, norm w = 1 almost everywhere under W, the Bochner integral of w under W equals 0, and for every unit vector u, sInf {q : Real | 0 < q and integral of exp ((inner u w)^2 / q^2) dW <= 2} <= sigma / Real.sqrt (d : Real). The definition itself assumes nothing about d or sigma; at d = 0, Lean's Real.sqrt 0 = 0 and real division by 0 make the right-hand side 0, while Bochner integrals return 0 if non-integrable and sInf returns 0 on empty or unbounded-below sets. The theorems ReLUSimplex.finite_targets and ReLUSimplex.sharp_rates impose 1 <= d and 0 < sigma (with sigma = 4 in ReLUSimplex.sharp_rates), and ReLUSimplex.DirectionLaw.exp_le establishes nonemptiness and integrability."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "ReLUSimplex.DirectionLaw",
+      "kind": "division_operator",
+      "justification": "Inside the set comprehension, q is constrained by 0 < q so q^2 > 0; for sigma / Real.sqrt d, ReLUSimplex.finite_targets and ReLUSimplex.sharp_rates assume 1 <= d (via 2 <= M and M - 1 <= d or 2 * M <= d), so Real.sqrt d > 0."
+    },
+    {
+      "declaration": "ReLUSimplex.DirectionLaw",
+      "kind": "junk_value_api",
+      "justification": "Under W Set.univ = 1 and norm w = 1 W-a.e., w and exp ((inner u w)^2 / q^2) for q > 0 are bounded and continuous a.e. hence Bochner integrable; the sInf set is bounded below by 0 and nonempty (q = 2 satisfies exp(1/4) <= 2, used in ReLUSimplex.DirectionLaw.exp_le); d >= 1 in all callers guarantees Real.sqrt d > 0."
+    },
+    {
+      "declaration": "ReLUSimplex.Extremal",
+      "kind": "division_operator",
+      "justification": "The reciprocal (p : Real)^(-1) is guarded by 1 <= p in ReLUSimplex.signed_bound, ReLUSimplex.list_equality, and ReLUSimplex.clipped_optimum, so (p : Real) >= 1 > 0."
+    },
+    {
+      "declaration": "ReLUSimplex.Extremal",
+      "kind": "nat_truncating_sub",
+      "justification": "Static-only hit on signed-measure subtraction in MeasureTheory.SignedMeasure (EuclideanSpace Real (Fin d)); no natural-number subtraction occurs in ReLUSimplex.Extremal."
+    },
+    {
+      "declaration": "ReLUSimplex.InBox",
+      "kind": "junk_value_api",
+      "justification": "The left disjunct B = top handles infinite radius explicitly so ENNReal.toReal is never applied to top as a finite bound."
+    },
+    {
+      "declaration": "ReLUSimplex.Simplex",
+      "kind": "division_operator",
+      "justification": "The quotient -1 / ((p : Real) - 1) appears only under i != j on Fin p, which is vacuous for p <= 1 and has (p : Real) - 1 >= 1 > 0 for every p >= 2."
+    },
+    {
+      "declaration": "ReLUSimplex.Simplex",
+      "kind": "nat_truncating_sub",
+      "justification": "Static-only hit on real subtraction ((p : Real) - 1); no natural-number subtraction occurs in ReLUSimplex.Simplex."
+    },
+    {
+      "declaration": "ReLUSimplex.attainment",
+      "kind": "nat_truncating_sub",
+      "justification": "The natural-number subtraction p - 1 in p - 1 <= d is guarded by the explicit hypothesis 1 <= p, preventing underflow."
+    },
+    {
+      "declaration": "ReLUSimplex.bestLoss",
+      "kind": "junk_value_api",
+      "justification": "The feasible set is bounded below by 0 (ReLUSimplex.loss_nonneg) and nonempty whenever 1 <= d and (if onlySimplex = true) M - 1 <= d, which hold in both ReLUSimplex.finite_targets and ReLUSimplex.sharp_rates (where a reference simplex u is in scope)."
+    },
+    {
+      "declaration": "ReLUSimplex.clippedMean",
+      "kind": "division_operator",
+      "justification": "Denominators are 2 * Real.pi > 0, ReLUSimplex.simplexEnergy p > 0 for 1 <= p (ReLUSimplex.simplexEnergy_pos), and (M : Real) >= 2 > 0 under the hypotheses of ReLUSimplex.clipped_optimum, ReLUSimplex.finite_targets, and ReLUSimplex.sharp_rates."
+    },
+    {
+      "declaration": "ReLUSimplex.clippedMean",
+      "kind": "junk_value_api",
+      "justification": "The conditional if B = top then y else max (-r) (min r y) explicitly branches on B = top before using B.toReal, so top.toReal = 0 never affects the value."
+    },
+    {
+      "declaration": "ReLUSimplex.clipped_optimum",
+      "kind": "division_operator",
+      "justification": "Denominators are 2 * Real.pi > 0, (M : Real) >= 2 > 0, and M * z in the atoms weights where z != 0 is explicitly conjoined in the equality characterization."
+    },
+    {
+      "declaration": "ReLUSimplex.clipped_optimum",
+      "kind": "nat_truncating_sub",
+      "justification": "The natural-number subtraction p - 1 in p - 1 <= d is guarded by the explicit hypothesis 1 <= p, preventing underflow."
+    },
+    {
+      "declaration": "ReLUSimplex.finite_targets",
+      "kind": "division_operator",
+      "justification": "All denominators (2, d, N, Real.sqrt N) are strictly positive under the hypotheses 2 <= M, M < N, M - 1 <= d, and the exponent 3 / 2 is real division on positive base t / Real.sqrt N > 0."
+    },
+    {
+      "declaration": "ReLUSimplex.finite_targets",
+      "kind": "junk_value_api",
+      "justification": "Real.sqrt N has N >= 3 > 0; the Bochner integral ∫ a, a ∂P is over a probability measure P with |a| <= A P-a.e. (hence bounded and integrable); Gaussian integrals in ReLUSimplex.loss are integrable by ReLUSimplex.output_mem."
+    },
+    {
+      "declaration": "ReLUSimplex.finite_targets",
+      "kind": "nat_truncating_sub",
+      "justification": "The natural-number subtraction M - 1 in M - 1 <= d is guarded by the explicit hypothesis 2 <= M, preventing underflow."
+    },
+    {
+      "declaration": "ReLUSimplex.frame_objective",
+      "kind": "division_operator",
+      "justification": "R^(-1) is paired with the proved conjunct 0 < R; (ReLUSimplex.simplexEnergy M)^(-1) has ReLUSimplex.simplexEnergy M > 0 by ReLUSimplex.simplexEnergy_pos and 2 <= M; (M : Real)^(-1) has M >= 2 > 0."
+    },
+    {
+      "declaration": "ReLUSimplex.frame_objective",
+      "kind": "nat_truncating_sub",
+      "justification": "The natural-number subtraction M - 1 in d < M - 1 is guarded by the explicit hypothesis 2 <= M, preventing underflow."
+    },
+    {
+      "declaration": "ReLUSimplex.gaussian_energy",
+      "kind": "junk_value_api",
+      "justification": "The squared finite sum of ReLU features is integrable under ProbabilityTheory.stdGaussian (EuclideanSpace Real (Fin d)) by ReLUSimplex.relu_product_integrable and ReLUSimplex.output_mem, so Bochner integral non-integrability junk cannot occur."
+    },
+    {
+      "declaration": "ReLUSimplex.gaussian_kernel",
+      "kind": "junk_value_api",
+      "justification": "The product of two unit ReLU features is integrable under ProbabilityTheory.stdGaussian (EuclideanSpace Real (Fin d)) by ReLUSimplex.relu_product_integrable, avoiding Bochner integral junk values."
+    },
+    {
+      "declaration": "ReLUSimplex.kernel",
+      "kind": "division_operator",
+      "justification": "The sole denominator is 2 * Real.pi > 0."
+    },
+    {
+      "declaration": "ReLUSimplex.kernel",
+      "kind": "junk_value_api",
+      "justification": "In all theorems invoking ReLUSimplex.kernel on inner products of unit vectors, Cauchy-Schwarz gives |inner u v| <= 1 so 1 - t^2 >= 0 and Real.sqrt never evaluates on a negative argument."
+    },
+    {
+      "declaration": "ReLUSimplex.limitLoss",
+      "kind": "division_operator",
+      "justification": "Denominators are 2 * Real.pi > 0, (M : Real) >= 2 > 0, and (M : Real)^2 >= 4 > 0 under the hypothesis 2 <= M in ReLUSimplex.clipped_optimum."
+    },
+    {
+      "declaration": "ReLUSimplex.limitLoss",
+      "kind": "nat_truncating_sub",
+      "justification": "Static-only hit on real subtraction in C - 2 * ...; no natural-number subtraction occurs in ReLUSimplex.limitLoss."
+    },
+    {
+      "declaration": "ReLUSimplex.loss",
+      "kind": "division_operator",
+      "justification": "Denominators (N : Real) and (M : Real) satisfy 2 <= M < N in both ReLUSimplex.finite_targets and ReLUSimplex.sharp_rates, so both are strictly positive."
+    },
+    {
+      "declaration": "ReLUSimplex.loss",
+      "kind": "junk_value_api",
+      "justification": "The squared difference of finite ReLU networks is integrable under ProbabilityTheory.stdGaussian (EuclideanSpace Real (Fin d)) by ReLUSimplex.output_mem, avoiding Bochner integral junk values."
+    },
+    {
+      "declaration": "ReLUSimplex.loss",
+      "kind": "nat_truncating_sub",
+      "justification": "Static-only hit on real subtraction between the two network outputs; no natural-number subtraction occurs in ReLUSimplex.loss."
+    },
+    {
+      "declaration": "ReLUSimplex.positive_weights",
+      "kind": "division_operator",
+      "justification": "(p : Real)^(-1) is guarded by 1 <= p; -1 / ((p : Real) - 1) is guarded by i != j on Fin n with n = p, which is vacuous for p = 1 and has (p : Real) - 1 >= 1 > 0 for p >= 2."
+    },
+    {
+      "declaration": "ReLUSimplex.positive_weights",
+      "kind": "nat_truncating_sub",
+      "justification": "Static-only hit on real subtraction ((p : Real) - 1); no natural-number subtraction occurs in ReLUSimplex.positive_weights."
+    },
+    {
+      "declaration": "ReLUSimplex.sharp_rates",
+      "kind": "division_operator",
+      "justification": "Denominators 200, (d : Real) >= 4, and (N : Real) >= 3 are strictly positive under 2 <= M, M < N, and 2 * M <= d; the real exponent -(3 / 4) is applied to positive base (N : Real) >= 3."
+    },
+    {
+      "declaration": "ReLUSimplex.sharp_rates",
+      "kind": "nat_truncating_sub",
+      "justification": "Static-only hit on real subtraction in loss differences and 1 - 16 / d; no natural-number subtraction occurs in ReLUSimplex.sharp_rates."
+    },
+    {
+      "declaration": "ReLUSimplex.signedIntegral",
+      "kind": "junk_value_api",
+      "justification": "For sphere-supported finite signed measures in ReLUSimplex.signed_bound and ReLUSimplex.attainment, integrability of the bounded continuous ReLUSimplex.kernel and of ReLU features is proved in ReLUSimplex.kernel_integrable and ReLUSimplex.feature_memLp."
+    },
+    {
+      "declaration": "ReLUSimplex.signed_bound",
+      "kind": "junk_value_api",
+      "justification": "The Gaussian L^2 integrability of the signed ReLU feature integral is proved in ReLUSimplex.feature_memLp and ReLUSimplex.signed_gaussian, avoiding Bochner integral junk values."
+    },
+    {
+      "declaration": "ReLUSimplex.simplexEnergy",
+      "kind": "division_operator",
+      "justification": "The p = 1 branch returns 1 / 2 without dividing by (p : Real) - 1; in all theorems invoking ReLUSimplex.simplexEnergy, 1 <= p holds so the else branch has p >= 2, giving (p : Real) >= 2 > 0 and (p : Real) - 1 >= 1 > 0."
+    },
+    {
+      "declaration": "ReLUSimplex.simplexEnergy",
+      "kind": "nat_truncating_sub",
+      "justification": "Static-only hit on real subtraction ((p : Real) - 1); no natural-number subtraction occurs in ReLUSimplex.simplexEnergy."
     }
   ],
   "external_hypotheses": [],

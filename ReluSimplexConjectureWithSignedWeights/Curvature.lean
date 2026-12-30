@@ -20,7 +20,7 @@ noncomputable section
 namespace ReLUSimplex
 open Real Set
 
-/-- The ReLU covariance at zero correlation. -/
+/-- The uncentered product moment of two ReLUs with independent standard Gaussian inputs. -/
 def base : ℝ := 1/(2*π)
 
 /-- The even remainder after subtracting the constant and linear terms. -/

@@ -115,7 +115,10 @@ theorem simplexEnergy_pos {p : ℕ} (hp : 1 ≤ p) : 0 < simplexEnergy p := by
   positivity
 
 /-- Write the simplex value using a supporting line and its diagonal gap.
-This puts the vertex count only in the last denominator. -/
+For a fixed affine minorant, averaging its values on a centered simplex with the
+exact diagonal correction leaves the count only in the denominator of that
+correction. In the displayed identity the line itself passes through the
+p-dependent contact point s. -/
 theorem simplexEnergy_affine {p : ℕ} (hp : 2 ≤ p) (B : ℝ) :
     let s := -1 / ((p : ℝ) - 1)
     simplexEnergy p = kernel s - B*s + (kernel 1 - (kernel s + B*(1-s))) / p := by

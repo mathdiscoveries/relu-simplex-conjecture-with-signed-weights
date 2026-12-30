@@ -1,15 +1,7 @@
 {
   "schema": "reader-checksums-v1",
-  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
   "files": [
-    {
-      "path": ".zenodo.json",
-      "source_sha256": "5130b39395942ebbe3d73857f6ed5175686e9406fc0ad53fbbf501df056d03e6",
-      "source_lines": 100,
-      "reader_sha256": "164a01d3397d7e0adf6c01a2d8f26f9d74babde85efc51d0a38a5654586dedcf",
-      "reader_lines": 125,
-      "summary": "standalone reader metadata export"
-    },
     {
       "path": "CITATION.cff",
       "source_sha256": "8e3e8a4a4ba51889ea5f3e68515b620c733c35e81db6747b2b99d4bb22cb515d",
@@ -20,34 +12,267 @@
     },
     {
       "path": "README.md",
-      "source_sha256": "49b920a4fbf7fe4c0e3e5fcf8d4d23e84c13473fde236e3a59ebab4a75114a7b",
+      "source_sha256": "058303e0d8eb299637936d26b2a5476373b90eb8ebb34038455f8da95a235932",
       "source_lines": 131,
-      "reader_sha256": "f5a2b1c15608abc3a41e63031c3dce595ae2b3c610fc05dbf988306b30959cd6",
+      "reader_sha256": "fd77f50fe584b9792b6b10346c1ad28f5f2e15ee6ab757bda0a83b1ef783e2e4",
       "reader_lines": 133,
       "summary": "reader checksum note added"
     },
     {
+      "path": "ReluSimplexConjectureWithSignedWeights/Atoms.lean",
+      "source_sha256": "4ab099e0c87499668254594f505f33e3d176aeb52fb4752448ae8a19fc46a4e7",
+      "source_lines": 141,
+      "reader_sha256": "4ab099e0c87499668254594f505f33e3d176aeb52fb4752448ae8a19fc46a4e7",
+      "reader_lines": 141,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "6af6120849e986289df46f73d2ac254989735f7311d7c1a4fadbff2523991b17",
+      "dossier_code_sha256": "0cd4ce4a9b26e4b561ad01f2db717d8f629867531ebad809fda88d48ea50efd3",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "ReluSimplexConjectureWithSignedWeights/Clipping.lean",
+      "source_sha256": "959d877398f3f5972e384e4b0c93f6e2c714d63e13e7b08509e317b02a288ed5",
+      "source_lines": 153,
+      "reader_sha256": "959d877398f3f5972e384e4b0c93f6e2c714d63e13e7b08509e317b02a288ed5",
+      "reader_lines": 153,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "5b0637b2338056af4de56277ce613a64caae5a6d561ecfa25de39332c6cc1829",
+      "dossier_code_sha256": "1c6f8caca1eda7bf93066b8c345f8aa37ed53c36ce660877eaefcb124d6cc79f",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "ReluSimplexConjectureWithSignedWeights/Compare.lean",
+      "source_sha256": "0c1f671d81d61e98edcfe2c8212acaac72fde1f162ad15de9f79666756475c23",
+      "source_lines": 351,
+      "reader_sha256": "0c1f671d81d61e98edcfe2c8212acaac72fde1f162ad15de9f79666756475c23",
+      "reader_lines": 351,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "b2e344b63f06dd4895e0306c5035830cb2fa435e727bde525bc5e56ae4395da3",
+      "dossier_code_sha256": "e957e8eabc09ff7c4c64f215f3bf408f48f152e045d829f0c89cf6b90bfb1e78",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "ReluSimplexConjectureWithSignedWeights/Curvature.lean",
+      "source_sha256": "6eb3f8d00fcebb50835d978fce22da9cde2c4ba378b50c351eeadc32bd1e6685",
+      "source_lines": 138,
+      "reader_sha256": "6eb3f8d00fcebb50835d978fce22da9cde2c4ba378b50c351eeadc32bd1e6685",
+      "reader_lines": 138,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "7ef4d0969ebbbae423a3ef2fb30e6ace2484ca27db18fa5320e61543d843dff0",
+      "dossier_code_sha256": "47bdfa351ef9bdd5075d6776dc369a51a98a0cb422c3585c9a9cba17349aae3e",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "ReluSimplexConjectureWithSignedWeights/Geometry.lean",
+      "source_sha256": "b2c68005d9c74c24b6226684dc6b6d5536bcfffab76e14fd026dac6670df3255",
+      "source_lines": 138,
+      "reader_sha256": "b2c68005d9c74c24b6226684dc6b6d5536bcfffab76e14fd026dac6670df3255",
+      "reader_lines": 138,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "e65eae92cf5aa676ce1dfa858a146f031d55c78b97e7e297b75825155eecaf5c",
+      "dossier_code_sha256": "842c32dc7e70fc2abdabcc0b7b96d4a8e8d63c6d024b49750f70fefa8ffbba83",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "ReluSimplexConjectureWithSignedWeights/Kernel.lean",
+      "source_sha256": "f393b713a01587e5b5c13b880b3778ff6ac205a61196b0b3a0d32ef2012ed4d0",
+      "source_lines": 162,
+      "reader_sha256": "f393b713a01587e5b5c13b880b3778ff6ac205a61196b0b3a0d32ef2012ed4d0",
+      "reader_lines": 162,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "83e6dbc94dc1f367933b4bae82114971f04d075e0f6d8809a8f609b3387b8818",
+      "dossier_code_sha256": "b0788dd34b73ffb27538a3a73ffccfab60b6419a7ae57ca3508967013b2c2961",
+      "dossier_doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          95,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "ReluSimplexConjectureWithSignedWeights/Orientation.lean",
+      "source_sha256": "509bac49e670778a4132b5428d8724e65c1a47652b789b8fa6adb1ee17c9ff5f",
+      "source_lines": 105,
+      "reader_sha256": "509bac49e670778a4132b5428d8724e65c1a47652b789b8fa6adb1ee17c9ff5f",
+      "reader_lines": 105,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "27074001bf606ed76c859f90c3fb57dce24008be3564f499e284788fb0ed0a70",
+      "dossier_code_sha256": "0b97caea638b55586285413855d3af44288a32095616c2966f0089fc2360c5b6",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "ReluSimplexConjectureWithSignedWeights/Root.lean",
+      "source_sha256": "b82b54bd147bf47302395e68c367f0092cecb4c82685ee3064145af96eeedd3d",
+      "source_lines": 108,
+      "reader_sha256": "b82b54bd147bf47302395e68c367f0092cecb4c82685ee3064145af96eeedd3d",
+      "reader_lines": 108,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "f2189603ad857c3b8307da4c517247f87b05f2cf2d39f94900572778f3b28ef1",
+      "dossier_code_sha256": "b39b6bfeb9a2c733fc4a0cce232fab66f154a724aaffa5e7bd1eae5da98c3c84",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "ReluSimplexConjectureWithSignedWeights/Signs.lean",
+      "source_sha256": "fe51b094fb01f2c5976ee6c2e48fa5a48f44c6cd75c0e55e6fa9b72c3f484a98",
+      "source_lines": 206,
+      "reader_sha256": "fe51b094fb01f2c5976ee6c2e48fa5a48f44c6cd75c0e55e6fa9b72c3f484a98",
+      "reader_lines": 206,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "39498fde27c8dc96309daf90792d5f28a9ad0b1440e4548457b13bd56a1fc90c",
+      "dossier_code_sha256": "83b6d9daecd8294d8775d7991cbd40e18467a0b5ea418f1327a844002ff56dec",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
       "path": "ReluSimplexConjectureWithSignedWeights/fidelity.json",
-      "source_sha256": "1a009bc0f0ae08dad03883d23865057a11e66701646719a37b9843dade8d3cf3",
-      "source_lines": 502,
-      "reader_sha256": "b1e13a53894d0d3265dcb8acccef0a3c919cd023436d539ff60df97a28c235ae",
-      "reader_lines": 462,
+      "source_sha256": "33827a29e79a01a2c3ba0bc933fbe720ab38ba567735ddc13e14172250612566",
+      "source_lines": 492,
+      "reader_sha256": "77d20516e331bf999ca7f4b8efe68fce8d20971d75474278c2ccd7f73766963b",
+      "reader_lines": 473,
       "summary": "standalone reader metadata export; reader prose normalized"
     },
     {
       "path": "ReluSimplexConjectureWithSignedWeights/receipt.json",
-      "source_sha256": "d3122e75a5cfe31be059c9c34aa08131734662dce06182b1becab40306a6c6d6",
-      "source_lines": 3800,
-      "reader_sha256": "d4bd82ad2f66a13e5b47c5689be2e9aad367f13e96dbc50c4360bab6f5c01369",
-      "reader_lines": 3472,
+      "source_sha256": "f3d5530dae506a5753f36d6b52c9b65ce71dcaccdc7a2256c9b53e7c2cbfb7a5",
+      "source_lines": 3823,
+      "reader_sha256": "53d7289c6c4b8a567d5210b1eab54f304c236042c115a9eb311f0eed1ea3d104",
+      "reader_lines": 3473,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "5bea03da01e0d1d3cbbd1df1acdb9ebf7fcad1e47780abc2f70ba281954eb100",
-      "source_lines": 248,
-      "reader_sha256": "566c0d6d743cae24cd2390a0d101b6e3db44567323d7e3b2dd14064d860bcc33",
-      "reader_lines": 248,
+      "source_sha256": "97644aba3d5b94d227fe0334460eb291d7827c93b8a367246daea1cc829ac98c",
+      "source_lines": 224,
+      "reader_sha256": "0ea8d3d4cbdb7e9edb96b84cb23ef38f55acfa4e82da061fd306c6bca2669a26",
+      "reader_lines": 224,
       "summary": "standalone reader metadata export"
     },
     {

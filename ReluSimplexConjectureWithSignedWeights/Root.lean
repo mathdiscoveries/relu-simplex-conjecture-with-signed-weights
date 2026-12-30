@@ -12,8 +12,9 @@ public import Mathlib.Topology.Order.MonotoneConvergence
 # Positive polynomial approximation of the square-root deficit
 
 Iteration of the quadratic fixed point equation gives polynomials with
-nonnegative coefficients. A positive second moment of the argument yields
-a strict comparison even when its first moment vanishes.
+nonnegative coefficients. For a signed sum on [0,1] with all positive integer
+moments nonnegative, a positive second moment implies strict positivity of the
+sum on the square-root deficit, even if the first moment vanishes.
 -/
 
 @[expose] public section

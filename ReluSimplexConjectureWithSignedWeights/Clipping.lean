@@ -11,8 +11,9 @@ public import Mathlib.Data.Fintype.Fin
 /-!
 # Scalar clipping and a feasible attaining list
 
-Clipping is the metric projection of the unconstrained mean onto the
-feasible interval. Padding a simplex with zero coefficients realizes
+Clipping projects the unconstrained mean onto the symmetric interval of radius
+pB/M used for means aligned with μ. Opposite-sign feasible means can extend
+farther. Padding a simplex with zero coefficients realizes
 the projected mean and the predicted loss at every admissible budget.
 -/
 

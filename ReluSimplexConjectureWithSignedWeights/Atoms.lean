@@ -13,7 +13,8 @@ public import Mathlib.MeasureTheory.VectorMeasure.Decomposition.JordanSub
 
 The two raw sums of positive and negative weights may overlap. Jordan
 subtraction removes the common mass without changing integrals, so the
-list budget also bounds the support size after cancellation.
+list budget also bounds the size of the support of the positive Jordan part
+after cancellation.
 -/
 
 @[expose] public section
